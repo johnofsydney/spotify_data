@@ -38,7 +38,7 @@ top_file=$(ls -1 "$root"/top_tracks_artists_*.md | sort | tail -1)
 
 counted() {
   jq -Rn '[inputs
-    | capture("^(?<n>[0-9]+)x  (?<name>.*)$")
+    | capture("^(?<n>[0-9]+(?:\\.[0-9]+)?)x  (?<name>.*)$")
     | {key: .name, value: (.n | tonumber)}] | from_entries' "$1"
 }
 
@@ -52,13 +52,13 @@ followed=$(jq -Rn '[inputs | select(length > 0)]' "$root/followed_artists.md")
 # Spotify's own top artists (bin/top_artists.py), artist-level rather than
 # per-track, so breadth across a catalogue and long tracks count as listening.
 # A position is worth (51 - rank) / 50 in each window, and the windows blend
-# short 0.5, medium 0.3, long 0.2 into one 0-1 value. A file older than 14 days
-# is ignored rather than trusted.
+# short 0.5, medium 0.5. long_term is excluded: that reach is already `yearly`'s
+# job, at a higher weight, so including it here would double-count the same
+# long-standing favourites. A file older than 14 days is ignored rather than trusted.
 top_artists=$([ -f "$root/top_artists.json" ] && jq --arg cutoff "$(date -v-14d +%F 2>/dev/null || date -d '14 days ago' +%F)" '
   if .fetched < $cutoff then {} else
   [ (.windows.short_term // [] | .[] | {name, v: (0.5 * (51 - .rank) / 50)}),
-    (.windows.medium_term // [] | .[] | {name, v: (0.3 * (51 - .rank) / 50)}),
-    (.windows.long_term // [] | .[] | {name, v: (0.2 * (51 - .rank) / 50)}) ]
+    (.windows.medium_term // [] | .[] | {name, v: (0.5 * (51 - .rank) / 50)}) ]
   | group_by(.name) | map({key: .[0].name, value: ([([.[].v] | add), 1] | min)}) | from_entries end' \
   "$root/top_artists.json" || echo '{}')
 pw=$([ -f "$playlist_weights_file" ] && jq 'map_values(.weight)' "$playlist_weights_file" || echo '{}')
@@ -144,7 +144,7 @@ jq -n -r \
       # rather than only read. They sum to the score.
       | {alltime: (100 * $w.alltime * norm($at; $maxall)),
          yearly: (100 * $w.yearly * norm($yr; $maxyear)),
-         top: (100 * $w.top * norm($t; $maxtop)),
+         top: (100 * $w.top * (if $maxtop > 0 then $t / $maxtop else 0 end)),
          spread: (100 * $w.spread * norm($ps; $maxspread)),
          tracks: (100 * $w.tracks * norm($pt; $maxtracks)),
          followed: (100 * $w.followed * $f),

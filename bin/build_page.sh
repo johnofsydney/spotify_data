@@ -57,9 +57,11 @@ club=$( [ -n "$club_id" ] && [ -f "$root/cache/playlists/$club_id.json" ] &&
 
 # Every distinct album on the club playlist, for the full list at the foot of
 # the page. One row per album, not per track.
+contributors=$([ -f "$root/club_contributors.json" ] && jq -c '.' "$root/club_contributors.json" || echo '{}')
 club_albums=$( [ -n "$club_id" ] && [ -f "$root/cache/playlists/$club_id.json" ] &&
-  jq -c '[.tracks[].album] | unique_by(.id) |
-    map({id, album: .name, artist: (.artists | map(.name) | join(", ")), date: .release_date})' \
+  jq -c --argjson added "$contributors" '[.tracks[].album] | unique_by(.id) |
+    map({id, album: .name, artist: (.artists | map(.name) | join(", ")), date: .release_date,
+         added_by: ($added[.id] // "")})' \
     "$root/cache/playlists/$club_id.json" || echo '[]')
 
 # Spotify ids by artist name, for linking names in every table to the artist's
@@ -240,6 +242,14 @@ table.brk { border-collapse: collapse; font-size: 12px; line-height: 1.25; width
 .brk td b { font-weight: 600; display: block; }
 .brk td .raw { display: block; color: var(--muted); font-size: 10.5px; margin-top: 2px; }
 .brk td.zero b { color: var(--muted); font-weight: 400; }
+.segbar { display: flex; width: 100%; height: 28px; border-radius: 4px; overflow: hidden; margin: 4px 0 10px; }
+.segbar .seg { height: 100%; display: flex; align-items: center; padding-left: 7px; font-size: 11px;
+  font-weight: 600; color: #fff; white-space: nowrap; overflow: hidden; }
+.segbar .seg:focus-visible { outline: 2px solid var(--fg); outline-offset: -2px; z-index: 1; }
+.seglegend { display: flex; flex-wrap: wrap; gap: 6px 16px; margin: 0 0 20px; padding: 0; list-style: none;
+  font-size: 12px; color: var(--muted); }
+.seglegend li { display: flex; align-items: center; gap: 6px; }
+.seglegend .sw { width: 10px; height: 10px; border-radius: 2px; display: inline-block; flex: none; }
 footer { margin-top: 56px; color: var(--muted); font-size: 13px; border-top: 1px solid var(--line); padding-top: 16px; }
 @media (max-width: 560px) {
   .wrap { padding: 32px 16px 64px; }
@@ -316,6 +326,10 @@ and see what it measures; tap again to reverse.</p>
 
 <section id="clubalbums">
 <h2>$club_name: every album</h2>
+<p class="note">By decade of release. Hover or tab through a block for its count
+and share.</p>
+<div class="segbar" id="clubDecades" role="img"></div>
+<ul class="seglegend" id="clubDecadesLegend"></ul>
 <p class="note">Every distinct album on the club playlist, numbered in release
 order. Tap a heading to sort by it; tap again to reverse.</p>
 <div class="tablewrap"><table class="brk" id="clubtable"></table></div>
@@ -740,7 +754,8 @@ render();
     {key: 'n', label: '#', cls: 'pin r', value: a => a.n, asc: true},
     {key: 'album', label: 'Album', cls: 'pin n', value: a => a.album.toLowerCase(), asc: true},
     {key: 'artist', label: 'Artist', cls: 'left', value: a => a.artist.toLowerCase(), asc: true},
-    {key: 'date', label: 'Release date', value: a => a.date || '', asc: true}
+    {key: 'date', label: 'Release date', value: a => a.date || '', asc: true},
+    {key: 'added_by', label: 'Added by', cls: 'left', value: a => a.added_by || '', asc: true}
   ];
   let sort = {key: 'n', asc: true};
   const header = () => '<thead><tr>' + columns.map(c => {
@@ -766,7 +781,8 @@ render();
     '<tr><td class="pin r">' + a.n + '</td>' +
     '<td class="pin n" title="' + esc(a.album) + '">' + esc(a.album) + '</td>' +
     '<td class="left">' + artistLink(a.artist) + '</td>' +
-    '<td>' + esc(a.date || '') + '</td></tr>').join('') + '</tbody>';
+    '<td>' + esc(a.date || '') + '</td>' +
+    '<td class="left">' + esc(a.added_by || '') + '</td></tr>').join('') + '</tbody>';
   const table = document.getElementById('clubtable');
   const render = () => { table.innerHTML = header() + rows(sorted()); };
   table.addEventListener('click', e => {
@@ -777,6 +793,35 @@ render();
     render();
   });
   render();
+}
+
+// Fixed hue per decade (not per rank among decades present), so a decade keeps
+// its color release to release even as older or newer ones appear or drop out.
+{
+  const byDecade = {};
+  clubAlbums.forEach(a => {
+    const year = parseInt((a.date || '').slice(0, 4), 10);
+    if (!year) return;
+    const decade = Math.floor(year / 10) * 10;
+    byDecade[decade] = (byDecade[decade] || 0) + 1;
+  });
+  const decades = Object.keys(byDecade).map(Number).sort((a, b) => a - b);
+  const total = decades.reduce((s, d) => s + byDecade[d], 0);
+  const colorOf = d => 'var(--series-' + (((d / 10) % 8 + 8) % 8 + 1) + ')';
+  const bar = document.getElementById('clubDecades');
+  const legend = document.getElementById('clubDecadesLegend');
+  if (total > 0) {
+    bar.setAttribute('aria-label', 'Albums by decade of release: ' +
+      decades.map(d => d + 's ' + byDecade[d] + ' (' + Math.round(byDecade[d] / total * 100) + '%)').join(', '));
+    bar.innerHTML = decades.map(d => {
+      const n = byDecade[d], pct = n / total * 100, share = Math.round(pct);
+      const label = pct >= 8 ? (d + 's ' + share + '%') : '';
+      return '<div class="seg" style="width:' + pct + '%; background:' + colorOf(d) + '" tabindex="0" ' +
+        'title="' + d + 's: ' + n + ' album' + (n === 1 ? '' : 's') + ' (' + share + '%)">' + esc(label) + '</div>';
+    }).join('');
+    legend.innerHTML = decades.map(d =>
+      '<li><span class="sw" style="background:' + colorOf(d) + '"></span>' + d + 's — ' + byDecade[d] + '</li>').join('');
+  }
 }
 </script>
 </body>

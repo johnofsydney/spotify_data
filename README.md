@@ -164,7 +164,7 @@ the following week to carry rather than aborting the run.
 | `bin/followed_artists.sh` | `followed_artists.md` | Artists I follow. Overwrites. |
 | `bin/liked_tracks_artists.sh` | `liked_tracks_artists.md` | Artists by liked-track count. Overwrites. Not scored — see below. |
 | `bin/top_artists.py` | `top_artists.json` | Spotify's top artists, short, medium and long term, via the Web API with `spotify_player`'s cached token. Skips cleanly if it cannot. |
-| `bin/top_tracks_artists.sh` | `top_tracks_artists_<date>.md` | Artists in my top tracks. Dated, one file per run. |
+| `bin/top_tracks_artists.py` | `top_tracks_artists_<date>.md` | Artists in my top 50 tracks, blended 0.5/0.5 from short-term and medium-term, via the Web API with `spotify_player`'s cached token. Dated, one file per run. |
 | `bin/alltime_artists.sh` | `alltime_artists.md` | Artists in Spotify's "Your All-Time Top Songs". Logs the snapshot id each run. Scored at zero — see below. |
 | `bin/yearly_artists.sh` | `yearly_artists.md` | Artists across every "Your Top Songs &lt;year&gt;" wrap, weighted by recency. Caches; `--force` to refetch. |
 | `bin/playlist_artists.sh` | `playlist_artists.md` | Artists across all playlists. Caches; `--force` to refetch. |
@@ -219,10 +219,10 @@ a single 0-100 score.
 
 | Signal | Column | Weight | What it means |
 | --- | --- | --- | --- |
-| Yearly wraps | `yearly` | 0.50 | Their tracks across every "Your Top Songs &lt;year&gt;" playlist, each year weighted by recency. Ten years of Spotify's own measurement of what I actually played — the deepest evidence in the data, and the signal that gets my reference cases right unprompted. |
-| Top tracks | `top` | 0.25 | How many of my 50 top tracks are theirs. `spotify_player` asks for Spotify's default window, which is **medium term, about six months** (not four weeks, as this table said until November 2026), so it reflects the last half-year rather than *now*. Weighted to keep the chart moving between wraps. |
-| Favourites playlist | `FAV` | 0.125 | Whether they are in a hand-kept favourites playlist — now just Formative Years. The one place I can tell the ranking something the data does not record. |
-| Top artists | `artists` | 0.125 | Spotify's own top 50 artists in three windows (four weeks, six months, a year and more), each position worth (51 − rank) / 50 and the windows blended 0.5 / 0.3 / 0.2. Artist-level, so breadth across a catalogue and long tracks count as listening, which the per-track signals cannot see. Fetched by `bin/top_artists.py` from the Web API with `spotify_player`'s cached login, since the CLI has no top-artists key. |
+| Yearly wraps | `yearly` | 0.40 | Their tracks across every "Your Top Songs &lt;year&gt;" playlist, each year weighted by recency. Ten years of Spotify's own measurement of what I actually played — the deepest evidence in the data, and the signal that gets my reference cases right unprompted. |
+| Top tracks | `top` | 0.20 | How many of my real top 50 tracks are theirs, fetched directly from the Web API in short-term (about four weeks) and medium-term (about six months) and blended 0.5 / 0.5, via `bin/top_tracks_artists.py`. Scored as a straight `count / max` ratio, not square-rooted like the other signals, so a strong showing counts for much more than one or two incidental tracks — this is the one signal where that wider spread is intentional. |
+| Favourites playlist | `FAV` | 0.20 | Whether they are in a hand-kept favourites playlist — now just Formative Years. The one place I can tell the ranking something the data does not record. |
+| Top artists | `artists` | 0.20 | Spotify's own top 50 artists in short-term (four weeks) and medium-term (six months), each position worth (51 − rank) / 50 and the two windows blended 0.5 / 0.5. `long_term` is fetched but excluded from the blend — that reach is already `yearly`'s job, at a higher weight, so folding it in here would double-count the same long-standing favourites. Artist-level, so breadth across a catalogue and long tracks count as listening, which the per-track signals cannot see. Fetched by `bin/top_artists.py` from the Web API with `spotify_player`'s cached login, since the CLI has no top-artists key. |
 | Playlist spread | `spread` | 0.00 | How many *different* playlists hold two or more of their tracks. Off: at 0.18 it let breadth across playlists substitute for actual listening evidence. |
 | Playlist tracks | `tracks` | 0.00 | Track credits across my playlists, capped at `track_cap` (5) per playlist. Off, for the same reason as `spread`: track volume in playlists is a weaker signal than the four above. |
 | Followed | `fol` | 0.00 | Off since 2 November 2026. The aim is to follow every artist I like, and once that is true a follow stops telling liked artists apart: it only docks the ones not followed yet, which is housekeeping, not taste. Half the follows were also ranked below #100. Still exported, and the page lists top-50 artists I do not follow yet. |
@@ -336,13 +336,14 @@ Weights live in `weights.json`, one line per signal, and nowhere else:
 ```json
 {
   "weights": {
-    "yearly": 0.50, "top": 0.25, "spread": 0.00, "favourite": 0.125,
+    "yearly": 0.40, "top": 0.20, "spread": 0.00, "favourite": 0.20,
     "tracks": 0.00, "followed": 0.00, "dedicated": 0.00,
-    "activity": 0.00, "alltime": 0.00, "artists": 0.125
+    "activity": 0.00, "alltime": 0.00, "artists": 0.20
   },
   "tuning": {
     "yearly_half_life_years": 3, "track_cap": 5, "min_playlist_tracks": 3,
-    "dedicated_min_playlist": 5, "dedicated_min_share": 0.5, "activity_years": 3
+    "dedicated_min_playlist": 5, "dedicated_min_share": 0.5, "activity_years": 3,
+    "favourite_taper": 25
   }
 }
 ```
@@ -399,7 +400,7 @@ just collected there, so an artist with one track on it was scoring on the
 strength of a playlist membership rather than a real signal.
 
 It is a floor, not a flat addition: an artist with nothing else going for
-them gets the full 12.5 points; as their score from `yearly`, `top` and
+them gets the full 20 points; as their score from `yearly`, `top` and
 `artists` rises, the favourite bonus tapers off linearly, reaching zero once
 that other score hits `tuning.favourite_taper` (25). Spiritualized and Pink
 Floyd, both flagged and both already scoring well on other evidence, pick up

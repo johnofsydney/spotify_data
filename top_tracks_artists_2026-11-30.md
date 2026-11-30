@@ -1,65 +1,61 @@
-10x  GB3 AU
-10x  Steve Kilbey
-9x  Les Big Byrd
-7x  Neutral Milk Hotel
-4x  Tides From Nebula
-4x  Bon Iver
-3x  Papa M
-3x  Golden Features
-3x  Billy F Gibbons
-3x  The Brian Jonestown Massacre
-2x  Khan
-2x  Carcass
-2x  Night Beats
-2x  King Buffalo
-2x  Perry Farrell
-2x  sleepmakeswaves
-2x  The Fabulous Thunderbirds
-2x  Rromarin
-2x  Nils Frahm
-2x  Eco
-1x  Philippa Nihill
-1x  PROFF
-1x  Beasts Of Bourbon
+6.5x  Neutral Milk Hotel
+4x  Les Big Byrd
+3x  GB3 AU
+3x  Perry Farrell
+3x  Steve Kilbey
+2.5x  Billy F Gibbons
+2x  Mr. Airplane Man
+2x  New Order
+1.5x  Pink Floyd
+1x  Carcass
+1x  Chicane
 1x  Diljit Dosanjh
+1x  Getdown Services
 1x  HIZZY HUNDAL
 1x  Intense
-1x  Elder
-1x  Explosions In The Sky
-1x  Monkey3
-1x  North Mississippi Allstars
-1x  Jimmie Vaughan
-1x  Maserati
-1x  Uncle Acid & The Deadbeats
-1x  Grant McLennan
-1x  Jack Frost
-1x  UNKLE
-1x  Q-Tip
-1x  The Chemical Brothers
-1x  Lord Fascinator
-1x  Spiral Drive
-1x  Mr. Airplane Man
-1x  ZZ Top
-1x  Pink Floyd
-1x  Getdown Services
-1x  The Beatles
-1x  The Confederate Dead
-1x  Sparklehorse
-1x  Silversun Pickups
-1x  Led Zeppelin
 1x  Magic Shoppe
-1x  The Rolling Stones
-1x  Chicane
-1x  Swervedriver
-1x  The Kings Of Frog Island
-1x  New Order
-1x  ANUQRAM
-1x  Second Sine
-1x  Causa Sui
-1x  Daft Punk
-1x  Radiohead
-1x  Jon Hopkins
-1x  Fragma
-1x  Hound Dog Taylor
-1x  Phantogram
-1x  INXS
+1x  Night Beats
+1x  Spiritualized
+1x  The Brian Jonestown Massacre
+1x  UNKLE
+0.5x  Beasts Of Bourbon
+0.5x  Black Lung
+0.5x  Bon Iver
+0.5x  DOPE LEMON
+0.5x  Daphni
+0.5x  Elder
+0.5x  Explosions In The Sky
+0.5x  Francois K
+0.5x  Golden Features
+0.5x  Grant McLennan
+0.5x  Grasscut
+0.5x  Groove Armada
+0.5x  Jack Frost
+0.5x  Jack Tully & The Seers
+0.5x  Jimmie Vaughan
+0.5x  Khan
+0.5x  King Buffalo
+0.5x  Lord Fascinator
+0.5x  Maserati
+0.5x  Monkey3
+0.5x  Mount Hush
+0.5x  North Mississippi Allstars
+0.5x  PROFF
+0.5x  Papa M
+0.5x  Philippa Nihill
+0.5x  Q-Tip
+0.5x  Radiohead
+0.5x  Room Service
+0.5x  Sasquatch
+0.5x  Sparklehorse
+0.5x  Spiral Drive
+0.5x  Sufjan Stevens
+0.5x  The Chemical Brothers
+0.5x  The Confederate Dead
+0.5x  The Lumineers
+0.5x  The Raconteurs
+0.5x  The Stone Roses
+0.5x  Tides From Nebula
+0.5x  Uncle Acid & The Deadbeats
+0.5x  ZZ Top
+0.5x  sleepmakeswaves

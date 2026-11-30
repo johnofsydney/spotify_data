@@ -25,12 +25,13 @@ notify "Starting..."
 
 ./bin/followed_artists.sh
 ./bin/liked_tracks_artists.sh
-./bin/top_tracks_artists.sh
+./bin/top_tracks_artists.py
 # Straight after a spotify_player call, so its cached token is fresh to borrow.
 python3 bin/top_artists.py
 ./bin/alltime_artists.sh
 ./bin/yearly_artists.sh
 ./bin/playlist_artists.sh
+./bin/club_contributors.py
 ./bin/artist_details.sh "${ARTIST_LIMIT:-99999}"
 ./bin/sync_playlist_weights.sh
 ./bin/favourite_artists.sh
