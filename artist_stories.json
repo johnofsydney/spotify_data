@@ -4,50 +4,50 @@
   "label": "The long haul",
   "story": "In 6 of your 10 wraps since 2020, biggest in 2022; still in your top 50 now (2)."
  },
+ "Les Big Byrd": {
+  "archetype": "riding high",
+  "label": "Riding high",
+  "story": "9 of your top 50 now, on top of 4 wraps since 2016."
+ },
  "Taylor Swift": {
   "archetype": "long haul",
   "label": "The long haul",
   "story": "In 5 of your 10 wraps since 2017, biggest in 2023; quiet right now."
  },
- "Les Big Byrd": {
-  "archetype": "riding high",
-  "label": "Riding high",
-  "story": "8 of your top 50 now, on top of 4 wraps since 2016."
- },
- "Eco": {
+ "Chicane": {
   "archetype": "comeback",
   "label": "Back after a gap",
-  "story": "Last in a wrap in 2022, now 3 tracks in your top 50."
+  "story": "Last in a wrap in 2023, now 1 track in your top 50. Up 9 places this week."
+ },
+ "Khan": {
+  "archetype": "rising",
+  "label": "Rising",
+  "story": "First wrap 2025, and 2 tracks in your top 50 now."
  },
  "Perry Farrell": {
   "archetype": "rising",
   "label": "Rising",
   "story": "First wrap 2024, and 2 tracks in your top 50 now."
  },
- "Fuck Buttons": {
-  "archetype": "steady",
-  "label": "A wraps regular",
-  "story": "In 4 of them, most recently 2024."
- },
- "Khan": {
-  "archetype": "rising",
-  "label": "Rising",
-  "story": "First wrap 2025, and 1 track in your top 50 now."
+ "Eco": {
+  "archetype": "comeback",
+  "label": "Back after a gap",
+  "story": "Last in a wrap in 2022, now 2 tracks in your top 50."
  },
  "The Beach Boys": {
   "archetype": "steady",
   "label": "One big year",
   "story": "13 tracks in the 2025 wrap."
  },
- "Papa M": {
+ "Neutral Milk Hotel": {
   "archetype": "binge",
   "label": "A binge",
-  "story": "5 of your top 50 right now, but in only the 2019 wrap. Could fade as fast as it came. In your top 50 7 weeks running, so maybe not a phase."
+  "story": "7 of your top 50 right now, but never in a wrap. Could fade as fast as it came. Up 12 places this week."
  },
  "GB3 AU": {
   "archetype": "binge",
   "label": "A binge",
-  "story": "10 of your top 50 right now, but never in a wrap. Could fade as fast as it came. In your top 50 7 weeks running, so maybe not a phase."
+  "story": "10 of your top 50 right now, but never in a wrap. Could fade as fast as it came. In your top 50 8 weeks running, so maybe not a phase."
  },
  "Paul van Dyk": {
   "archetype": "long haul",
@@ -55,59 +55,49 @@
   "story": "In 6 of your 10 wraps since 2018, biggest in 2024; quiet right now."
  },
  "Tides From Nebula": {
-  "archetype": "riding high",
-  "label": "Riding high",
-  "story": "5 of your top 50 now, on top of 2 wraps since 2018."
+  "archetype": "comeback",
+  "label": "Back after a gap",
+  "story": "Last in a wrap in 2020, now 4 tracks in your top 50."
  },
- "Chicane": {
-  "archetype": "long haul",
-  "label": "The long haul",
-  "story": "In 5 of your 10 wraps since 2016, biggest in 2021; quiet right now."
+ "Papa M": {
+  "archetype": "comeback",
+  "label": "Back after a gap",
+  "story": "Last in a wrap in 2019, now 3 tracks in your top 50."
  },
  "All Them Witches": {
   "archetype": "faded",
   "label": "Faded",
   "story": "Biggest in 2021, not in a wrap since 2022. Kept up here by being among Spotify's top artists for you."
  },
+ "Maserati": {
+  "archetype": "comeback",
+  "label": "Back after a gap",
+  "story": "Last in a wrap in 2020, now 1 track in your top 50."
+ },
  "New Order": {
   "archetype": "rising",
   "label": "Rising",
-  "story": "First wrap 2024, and 1 track in your top 50 now. Down 11 places this week."
- },
- "ZZ Top": {
-  "archetype": "steady",
-  "label": "A wraps regular",
-  "story": "In 2 of them, most recently 2025."
- },
- "Steve Kilbey": {
-  "archetype": "binge",
-  "label": "A binge",
-  "story": "10 of your top 50 right now, but never in a wrap. Could fade as fast as it came. In your top 50 7 weeks running, so maybe not a phase."
+  "story": "First wrap 2024, and 1 track in your top 50 now."
  },
  "The Brian Jonestown Massacre": {
   "archetype": "new",
   "label": "New",
   "story": "3 tracks in your top 50, nothing in the wraps yet."
  },
- "Maserati": {
-  "archetype": "comeback",
-  "label": "Back after a gap",
-  "story": "Last in a wrap in 2020, now 1 track in your top 50."
+ "Steve Kilbey": {
+  "archetype": "binge",
+  "label": "A binge",
+  "story": "10 of your top 50 right now, but never in a wrap. Could fade as fast as it came. In your top 50 8 weeks running, so maybe not a phase."
  },
- "sleepmakeswaves": {
-  "archetype": "comeback",
-  "label": "Back after a gap",
-  "story": "Last in a wrap in 2018, now 2 tracks in your top 50."
- },
- "Neutral Milk Hotel": {
-  "archetype": "new",
-  "label": "New",
-  "story": "3 tracks in your top 50, nothing in the wraps yet."
+ "ZZ Top": {
+  "archetype": "steady",
+  "label": "A wraps regular",
+  "story": "In 2 of them, most recently 2025."
  },
  "Spiritualized": {
   "archetype": "faded",
   "label": "Faded",
-  "story": "Last in a wrap in 2022. Kept up here by being among Spotify's top artists for you. Down 12 places this week."
+  "story": "Last in a wrap in 2022. Kept up here by being among Spotify's top artists for you."
  },
  "The Parks": {
   "archetype": "steady",
@@ -129,30 +119,30 @@
   "label": "Back after a gap",
   "story": "Last in a wrap in 2019, now 2 tracks in your top 50."
  },
- "Booka Shade": {
-  "archetype": "steady",
-  "label": "A wraps regular",
-  "story": "In 4 of them, most recently 2025."
- },
  "Billy F Gibbons": {
   "archetype": "new",
   "label": "New",
   "story": "3 tracks in your top 50, nothing in the wraps yet."
  },
- "Pink Floyd": {
-  "archetype": "new",
-  "label": "New",
-  "story": "1 track in your top 50, nothing in the wraps yet. Down 16 places this week."
+ "Booka Shade": {
+  "archetype": "steady",
+  "label": "A wraps regular",
+  "story": "In 4 of them, most recently 2025."
  },
  "The Chemical Brothers": {
   "archetype": "rising",
   "label": "Rising",
   "story": "First wrap 2024, and 1 track in your top 50 now."
  },
- "Arcade Fire": {
+ "Fuck Buttons": {
   "archetype": "steady",
   "label": "A wraps regular",
-  "story": "In 2 of them, most recently 2024."
+  "story": "In 4 of them, most recently 2024. Down 22 places this week."
+ },
+ "Pink Floyd": {
+  "archetype": "new",
+  "label": "New",
+  "story": "1 track in your top 50, nothing in the wraps yet."
  },
  "Elder": {
   "archetype": "comeback",
@@ -164,6 +154,11 @@
   "label": "One big year",
   "story": "6 tracks in the 2025 wrap."
  },
+ "Arcade Fire": {
+  "archetype": "steady",
+  "label": "A wraps regular",
+  "story": "In 2 of them, most recently 2024."
+ },
  "Greenleaf": {
   "archetype": "long haul",
   "label": "The long haul",
@@ -174,30 +169,30 @@
   "label": "A wraps regular",
   "story": "In 2 of them, most recently 2024."
  },
+ "The Stone Roses": {
+  "archetype": "faded",
+  "label": "Faded",
+  "story": "Biggest in 2016, not in a wrap since 2017. Kept up here by being among Spotify's top artists for you."
+ },
  "Green Lung": {
   "archetype": "steady",
   "label": "One big year",
   "story": "5 tracks in the 2023 wrap."
- },
- "Beasts Of Bourbon": {
-  "archetype": "new",
-  "label": "New",
-  "story": "1 track in your top 50, nothing in the wraps yet."
  },
  "Bon Iver": {
   "archetype": "new",
   "label": "New",
   "story": "4 tracks in your top 50, nothing in the wraps yet."
  },
- "The Stone Roses": {
-  "archetype": "faded",
-  "label": "Faded",
-  "story": "Biggest in 2016, not in a wrap since 2017. Kept up here by your hand-kept favourites playlist. Down 17 places this week."
- },
  "Still Corners": {
   "archetype": "steady",
   "label": "A wraps regular",
   "story": "In 3 of them, most recently 2025."
+ },
+ "sleepmakeswaves": {
+  "archetype": "comeback",
+  "label": "Back after a gap",
+  "story": "Last in a wrap in 2018, now 2 tracks in your top 50. Down 19 places this week."
  },
  "Jon Hopkins": {
   "archetype": "rising",
@@ -222,7 +217,7 @@
  "Led Zeppelin": {
   "archetype": "hand-picked",
   "label": "Hand-picked",
-  "story": "Your favourites playlist is 52% of the score. Down 12 places this week."
+  "story": "Your favourites playlist is 52% of the score."
  },
  "Dusty Springfield": {
   "archetype": "steady",
@@ -234,6 +229,11 @@
   "label": "One big year",
   "story": "12 tracks in the 2020 wrap."
  },
+ "Dinosaur Jr.": {
+  "archetype": "hand-picked",
+  "label": "Hand-picked",
+  "story": "Your favourites playlist is 55% of the score. New to the top 50 this week."
+ },
  "Valley of the Sun": {
   "archetype": "faded",
   "label": "Faded",
@@ -242,17 +242,22 @@
  "Swan Valley Heights": {
   "archetype": "faded",
   "label": "Faded",
-  "story": "Biggest in 2022, not in a wrap since 2023. Kept up here by what you are playing right now. New to the top 50 this week."
- },
- "Carcass": {
-  "archetype": "new",
-  "label": "New",
-  "story": "2 tracks in your top 50, nothing in the wraps yet. New to the top 50 this week."
+  "story": "Biggest in 2022, not in a wrap since 2023. Kept up here by what you are playing right now."
  },
  "Black Sabbath": {
   "archetype": "faded",
   "label": "Faded",
+  "story": "Last in a wrap in 2017. Kept up here by your hand-kept favourites playlist. New to the top 50 this week."
+ },
+ "Underground Lovers": {
+  "archetype": "faded",
+  "label": "Faded",
   "story": "Last in a wrap in 2017. Kept up here by your hand-kept favourites playlist."
+ },
+ "Carcass": {
+  "archetype": "new",
+  "label": "New",
+  "story": "2 tracks in your top 50, nothing in the wraps yet."
  },
  "Kadavar": {
   "archetype": "steady",
@@ -279,6 +284,11 @@
   "label": "One big year",
   "story": "2 tracks in the 2025 wrap."
  },
+ "Cari Cari": {
+  "archetype": "steady",
+  "label": "One big year",
+  "story": "2 tracks in the 2023 wrap."
+ },
  "The Clash": {
   "archetype": "hand-picked",
   "label": "Hand-picked",
@@ -304,30 +314,20 @@
   "label": "One big year",
   "story": "3 tracks in the 2025 wrap."
  },
- "Golden Features": {
-  "archetype": "new",
-  "label": "New",
-  "story": "3 tracks in your top 50, nothing in the wraps yet."
+ "Pixies": {
+  "archetype": "hand-picked",
+  "label": "Hand-picked",
+  "story": "Your favourites playlist is 76% of the score."
  },
  "Nils Frahm": {
   "archetype": "new",
   "label": "New",
   "story": "2 tracks in your top 50, nothing in the wraps yet."
  },
- "Pixies": {
-  "archetype": "hand-picked",
-  "label": "Hand-picked",
-  "story": "Your favourites playlist is 76% of the score."
- },
- "Andy Bell": {
-  "archetype": "faded",
-  "label": "Faded",
-  "story": "Biggest in 2021, not in a wrap since 2022. Kept up here by being among Spotify's top artists for you."
- },
- "Dinosaur Jr.": {
-  "archetype": "hand-picked",
-  "label": "Hand-picked",
-  "story": "Your favourites playlist is 79% of the score."
+ "Mr. Airplane Man": {
+  "archetype": "new",
+  "label": "New",
+  "story": "1 track in your top 50, nothing in the wraps yet."
  },
  "The Cure": {
   "archetype": "hand-picked",
@@ -339,6 +339,11 @@
   "label": "Hand-picked",
   "story": "Your favourites playlist is 79% of the score."
  },
+ "Golden Features": {
+  "archetype": "new",
+  "label": "New",
+  "story": "3 tracks in your top 50, nothing in the wraps yet."
+ },
  "Psychlona": {
   "archetype": "steady",
   "label": "One big year",
@@ -348,6 +353,11 @@
   "archetype": "faded",
   "label": "Faded",
   "story": "Last in a wrap in 2020. Kept up here by what you are playing right now."
+ },
+ "Andy Bell": {
+  "archetype": "faded",
+  "label": "Faded",
+  "story": "Biggest in 2021, not in a wrap since 2022. Kept up here by being among Spotify's top artists for you."
  },
  "Alex M.O.R.P.H.": {
   "archetype": "steady",
@@ -364,30 +374,20 @@
   "label": "One big year",
   "story": "4 tracks in the 2023 wrap."
  },
- "Monomyth": {
-  "archetype": "comeback",
-  "label": "Back after a gap",
-  "story": "Last in a wrap in 2018, now 1 track in your top 50."
- },
  "Maha Sohona": {
   "archetype": "steady",
   "label": "One big year",
   "story": "5 tracks in the 2022 wrap."
  },
+ "Magic Shoppe": {
+  "archetype": "new",
+  "label": "New",
+  "story": "1 track in your top 50, nothing in the wraps yet."
+ },
  "The War On Drugs": {
   "archetype": "steady",
   "label": "A wraps regular",
   "story": "In 2 of them, most recently 2024."
- },
- "Monkey3": {
-  "archetype": "comeback",
-  "label": "Back after a gap",
-  "story": "Last in a wrap in 2020, now 1 track in your top 50."
- },
- "Uncle Acid & The Deadbeats": {
-  "archetype": "comeback",
-  "label": "Back after a gap",
-  "story": "Last in a wrap in 2020, now 1 track in your top 50."
  },
  "Maps": {
   "archetype": "faded",
@@ -404,15 +404,30 @@
   "label": "A wraps regular",
   "story": "In 2 of them, most recently 2024."
  },
- "Jimi Hendrix": {
-  "archetype": "collected",
-  "label": "Collected more than played",
-  "story": "In 0 playlists, and on your favourites list, but never in the wraps."
+ "Uncle Acid & The Deadbeats": {
+  "archetype": "comeback",
+  "label": "Back after a gap",
+  "story": "Last in a wrap in 2020, now 1 track in your top 50."
+ },
+ "Monkey3": {
+  "archetype": "comeback",
+  "label": "Back after a gap",
+  "story": "Last in a wrap in 2020, now 1 track in your top 50."
  },
  "Hannah Peel": {
   "archetype": "steady",
   "label": "A wraps regular",
   "story": "In 3 of them, most recently 2024."
+ },
+ "Jimi Hendrix": {
+  "archetype": "collected",
+  "label": "Collected more than played",
+  "story": "In 0 playlists, and on your favourites list, but never in the wraps."
+ },
+ "Radiohead": {
+  "archetype": "new",
+  "label": "New",
+  "story": "1 track in your top 50, nothing in the wraps yet."
  },
  "Dire Straits": {
   "archetype": "collected",
@@ -434,6 +449,16 @@
   "label": "Collected more than played",
   "story": "In 0 playlists, and on your favourites list, but never in the wraps."
  },
+ "Spacemen 3": {
+  "archetype": "collected",
+  "label": "Collected more than played",
+  "story": "In 0 playlists, and on your favourites list, but never in the wraps."
+ },
+ "The Flaming Lips": {
+  "archetype": "collected",
+  "label": "Collected more than played",
+  "story": "In 4 playlists, and on your favourites list, but never in the wraps."
+ },
  "The Jesus and Mary Chain": {
   "archetype": "collected",
   "label": "Collected more than played",
@@ -454,10 +479,15 @@
   "label": "One big year",
   "story": "9 tracks in the 2019 wrap."
  },
+ "Beasts Of Bourbon": {
+  "archetype": "new",
+  "label": "New",
+  "story": "1 track in your top 50, nothing in the wraps yet."
+ },
  "The Pogues": {
   "archetype": "faded",
   "label": "Faded",
-  "story": "Biggest in 2016, not in a wrap since 2018. Kept up here by being among Spotify's top artists for you."
+  "story": "Biggest in 2016, not in a wrap since 2018. Kept up here by what you are playing right now."
  },
  "Romy": {
   "archetype": "steady",
@@ -489,12 +519,12 @@
   "label": "Faded",
   "story": "Biggest in 2017, not in a wrap since 2018. Kept up here by what you are playing right now."
  },
- "Phantogram": {
+ "The Beatles": {
   "archetype": "new",
   "label": "New",
   "story": "1 track in your top 50, nothing in the wraps yet."
  },
- "The Beatles": {
+ "Phantogram": {
   "archetype": "new",
   "label": "New",
   "story": "1 track in your top 50, nothing in the wraps yet."
@@ -504,15 +534,15 @@
   "label": "Faded",
   "story": "Last in a wrap in 2023. Kept up here by being among Spotify's top artists for you."
  },
- "ATB": {
-  "archetype": "long haul",
-  "label": "The long haul",
-  "story": "In 5 of your 10 wraps since 2016, biggest in 2020; quiet right now."
- },
  "The Rolling Stones": {
   "archetype": "new",
   "label": "New",
   "story": "1 track in your top 50, nothing in the wraps yet."
+ },
+ "ATB": {
+  "archetype": "long haul",
+  "label": "The long haul",
+  "story": "In 5 of your 10 wraps since 2016, biggest in 2020; quiet right now."
  },
  "Rromarin": {
   "archetype": "new",
@@ -539,11 +569,6 @@
   "label": "A wraps regular",
   "story": "In 3 of them, most recently 2024."
  },
- "Silversun Pickups": {
-  "archetype": "new",
-  "label": "New",
-  "story": "1 track in your top 50, nothing in the wraps yet."
- },
  "Solarstone": {
   "archetype": "faded",
   "label": "Faded",
@@ -558,11 +583,6 @@
   "archetype": "steady",
   "label": "One big year",
   "story": "8 tracks in the 2018 wrap."
- },
- "Goat": {
-  "archetype": "steady",
-  "label": "A wraps regular",
-  "story": "In 2 of them, most recently 2025."
  },
  "Long Distance Calling": {
   "archetype": "faded",
@@ -579,12 +599,12 @@
   "label": "A wraps regular",
   "story": "In 2 of them, most recently 2025."
  },
- "North Mississippi Allstars": {
-  "archetype": "new",
-  "label": "New",
-  "story": "1 track in your top 50, nothing in the wraps yet."
+ "Goat": {
+  "archetype": "steady",
+  "label": "A wraps regular",
+  "story": "In 2 of them, most recently 2025."
  },
- "Room Service": {
+ "The Kings Of Frog Island": {
   "archetype": "new",
   "label": "New",
   "story": "1 track in your top 50, nothing in the wraps yet."
@@ -594,30 +614,20 @@
   "label": "A wraps regular",
   "story": "In 2 of them, most recently 2024."
  },
+ "The Confederate Dead": {
+  "archetype": "new",
+  "label": "New",
+  "story": "1 track in your top 50, nothing in the wraps yet."
+ },
  "Midlake": {
   "archetype": "steady",
   "label": "One big year",
   "story": "1 track in the 2024 wrap."
  },
- "The Kings Of Frog Island": {
-  "archetype": "new",
-  "label": "New",
-  "story": "1 track in your top 50, nothing in the wraps yet."
- },
  "Black Rainbows": {
   "archetype": "steady",
   "label": "A wraps regular",
   "story": "In 2 of them, most recently 2024."
- },
- "Weedpecker": {
-  "archetype": "steady",
-  "label": "One big year",
-  "story": "1 track in the 2025 wrap."
- },
- "Cari Cari": {
-  "archetype": "steady",
-  "label": "One big year",
-  "story": "2 tracks in the 2023 wrap."
  },
  "Moderat": {
   "archetype": "steady",
@@ -644,10 +654,10 @@
   "label": "A wraps regular",
   "story": "In 2 of them, most recently 2025."
  },
- "Daft Punk": {
-  "archetype": "new",
-  "label": "New",
-  "story": "1 track in your top 50, nothing in the wraps yet."
+ "Weedpecker": {
+  "archetype": "steady",
+  "label": "One big year",
+  "story": "1 track in the 2025 wrap."
  },
  "Fenech-Soler": {
   "archetype": "steady",
@@ -659,17 +669,27 @@
   "label": "New",
   "story": "1 track in your top 50, nothing in the wraps yet."
  },
- "INXS": {
-  "archetype": "new",
-  "label": "New",
-  "story": "1 track in your top 50, nothing in the wraps yet."
- },
  "Earthless": {
   "archetype": "faded",
   "label": "Faded",
   "story": "Biggest in 2019, not in a wrap since 2023. Kept up here by what you are playing right now."
  },
+ "INXS": {
+  "archetype": "new",
+  "label": "New",
+  "story": "1 track in your top 50, nothing in the wraps yet."
+ },
+ "Daft Punk": {
+  "archetype": "new",
+  "label": "New",
+  "story": "1 track in your top 50, nothing in the wraps yet."
+ },
  "Explosions In The Sky": {
+  "archetype": "new",
+  "label": "New",
+  "story": "1 track in your top 50, nothing in the wraps yet."
+ },
+ "Silversun Pickups": {
   "archetype": "new",
   "label": "New",
   "story": "1 track in your top 50, nothing in the wraps yet."
@@ -679,10 +699,10 @@
   "label": "A wraps regular",
   "story": "In 2 of them, most recently 2024."
  },
- "Holy Holy": {
-  "archetype": "faded",
-  "label": "Faded",
-  "story": "Biggest in 2016, not in a wrap since 2017. Kept up here by being among Spotify's top artists for you."
+ "North Mississippi Allstars": {
+  "archetype": "new",
+  "label": "New",
+  "story": "1 track in your top 50, nothing in the wraps yet."
  },
  "Adam Sobiech": {
   "archetype": "steady",
@@ -914,22 +934,17 @@
   "label": "One big year",
   "story": "1 track in the 2024 wrap."
  },
- "Estiva": {
-  "archetype": "steady",
-  "label": "One big year",
-  "story": "1 track in the 2023 wrap."
- },
  "Self Esteem": {
   "archetype": "faded",
   "label": "Faded",
   "story": "Last in a wrap in 2020. Kept up here by being among Spotify's top artists for you."
  },
- "ANUQRAM": {
-  "archetype": "new",
-  "label": "New",
-  "story": "1 track in your top 50, nothing in the wraps yet."
+ "Estiva": {
+  "archetype": "steady",
+  "label": "One big year",
+  "story": "1 track in the 2023 wrap."
  },
- "Dead Kennedys": {
+ "ANUQRAM": {
   "archetype": "new",
   "label": "New",
   "story": "1 track in your top 50, nothing in the wraps yet."
@@ -1010,16 +1025,6 @@
   "story": "1 track in your top 50, nothing in the wraps yet."
  },
  "Spiral Drive": {
-  "archetype": "new",
-  "label": "New",
-  "story": "1 track in your top 50, nothing in the wraps yet."
- },
- "The Clockworks": {
-  "archetype": "new",
-  "label": "New",
-  "story": "1 track in your top 50, nothing in the wraps yet."
- },
- "The House of Love": {
   "archetype": "new",
   "label": "New",
   "story": "1 track in your top 50, nothing in the wraps yet."
@@ -1349,11 +1354,6 @@
   "label": "Faded",
   "story": "Last in a wrap in 2018. Kept up here by what you are playing right now."
  },
- "The Cruel Sea": {
-  "archetype": "steady",
-  "label": "Steady",
-  "story": "Mostly on being among Spotify's top artists for you."
- },
  "Sensible Soccers": {
   "archetype": "faded",
   "label": "Faded",
@@ -1369,10 +1369,10 @@
   "label": "Faded",
   "story": "Last in a wrap in 2021. Kept up here by what you are playing right now."
  },
- "hubris.": {
-  "archetype": "steady",
-  "label": "One big year",
-  "story": "2 tracks in the 2018 wrap."
+ "Holy Holy": {
+  "archetype": "faded",
+  "label": "Faded",
+  "story": "Biggest in 2016, not in a wrap since 2017. Kept up here by what you are playing right now."
  },
  "The xx": {
   "archetype": "faded",
@@ -1654,16 +1654,6 @@
   "label": "One big year",
   "story": "3 tracks in the 2018 wrap."
  },
- "Underground Lovers": {
-  "archetype": "faded",
-  "label": "Faded",
-  "story": "Last in a wrap in 2017. Kept up here by what you are playing right now."
- },
- "Kings of Leon": {
-  "archetype": "steady",
-  "label": "One big year",
-  "story": "2 tracks in the 2016 wrap."
- },
  "Vessels": {
   "archetype": "faded",
   "label": "Faded",
@@ -1779,11 +1769,6 @@
   "label": "One big year",
   "story": "1 track in the 2022 wrap."
  },
- "The Church": {
-  "archetype": "steady",
-  "label": "Steady",
-  "story": "Mostly on being among Spotify's top artists for you."
- },
  "Flight of the Conchords": {
   "archetype": "steady",
   "label": "One big year",
@@ -1844,6 +1829,11 @@
   "label": "One big year",
   "story": "1 track in the 2021 wrap."
  },
+ "hubris.": {
+  "archetype": "steady",
+  "label": "One big year",
+  "story": "2 tracks in the 2018 wrap."
+ },
  "Itch-E & Scratch-E": {
   "archetype": "steady",
   "label": "One big year",
@@ -1884,6 +1874,11 @@
   "label": "One big year",
   "story": "1 track in the 2021 wrap."
  },
+ "Monomyth": {
+  "archetype": "steady",
+  "label": "One big year",
+  "story": "2 tracks in the 2018 wrap."
+ },
  "Orkidea": {
   "archetype": "steady",
   "label": "One big year",
@@ -1919,10 +1914,10 @@
   "label": "One big year",
   "story": "3 tracks in the 2016 wrap."
  },
- "Sufjan Stevens": {
+ "Kings of Leon": {
   "archetype": "steady",
-  "label": "Steady",
-  "story": "Mostly on being among Spotify's top artists for you."
+  "label": "One big year",
+  "story": "2 tracks in the 2016 wrap."
  },
  "LITE": {
   "archetype": "faded",
@@ -1934,12 +1929,7 @@
   "label": "Faded",
   "story": "Last in a wrap in 2018. Kept up here by what you are playing right now."
  },
- "Television": {
-  "archetype": "steady",
-  "label": "Steady",
-  "story": "Mostly on being among Spotify's top artists for you."
- },
- "Traveling Wilburys": {
+ "Sufjan Stevens": {
   "archetype": "steady",
   "label": "Steady",
   "story": "Mostly on being among Spotify's top artists for you."
@@ -2084,17 +2074,17 @@
   "label": "One big year",
   "story": "1 track in the 2020 wrap."
  },
+ "Television": {
+  "archetype": "steady",
+  "label": "Steady",
+  "story": "Mostly on being among Spotify's top artists for you."
+ },
  "The Boo Radleys": {
   "archetype": "faded",
   "label": "Faded",
   "story": "Last in a wrap in 2017. Kept up here by what you are playing right now."
  },
- "Elliott Smith": {
-  "archetype": "steady",
-  "label": "Steady",
-  "story": "Mostly on being among Spotify's top artists for you."
- },
- "Them Crooked Vultures": {
+ "Traveling Wilburys": {
   "archetype": "steady",
   "label": "Steady",
   "story": "Mostly on being among Spotify's top artists for you."
@@ -2234,7 +2224,12 @@
   "label": "One big year",
   "story": "1 track in the 2019 wrap."
  },
- "Dappled Cities": {
+ "Elliott Smith": {
+  "archetype": "steady",
+  "label": "Steady",
+  "story": "Mostly on being among Spotify's top artists for you."
+ },
+ "Them Crooked Vultures": {
   "archetype": "steady",
   "label": "Steady",
   "story": "Mostly on being among Spotify's top artists for you."
@@ -2314,11 +2309,6 @@
   "label": "One big year",
   "story": "1 track in the 2018 wrap."
  },
- "Thy Art Is Murder": {
-  "archetype": "steady",
-  "label": "Steady",
-  "story": "Mostly on being among Spotify's top artists for you."
- },
  "The Postal Service": {
   "archetype": "steady",
   "label": "Steady",
@@ -2330,6 +2320,11 @@
   "story": "Mostly on being among Spotify's top artists for you."
  },
  "Michael Jackson": {
+  "archetype": "steady",
+  "label": "Steady",
+  "story": "Mostly on being among Spotify's top artists for you."
+ },
+ "The Warlocks": {
   "archetype": "steady",
   "label": "Steady",
   "story": "Mostly on being among Spotify's top artists for you."
@@ -2405,11 +2400,6 @@
   "story": "Mostly on being among Spotify's top artists for you."
  },
  "Slumberhaze": {
-  "archetype": "steady",
-  "label": "Steady",
-  "story": "Mostly on being among Spotify's top artists for you."
- },
- "Colourbox": {
   "archetype": "steady",
   "label": "Steady",
   "story": "Mostly on being among Spotify's top artists for you."
@@ -2544,6 +2534,16 @@
   "label": "One big year",
   "story": "1 track in the 2016 wrap."
  },
+ "DOPE LEMON": {
+  "archetype": "steady",
+  "label": "Steady",
+  "story": "Mostly on being among Spotify's top artists for you."
+ },
+ "Colourbox": {
+  "archetype": "steady",
+  "label": "Steady",
+  "story": "Mostly on being among Spotify's top artists for you."
+ },
  "Robert Plant": {
   "archetype": "steady",
   "label": "Steady",
@@ -2569,6 +2569,16 @@
   "label": "Steady",
   "story": "Mostly on being among Spotify's top artists for you."
  },
+ "Room Service": {
+  "archetype": "steady",
+  "label": "Steady",
+  "story": "Mostly on being among Spotify's top artists for you."
+ },
+ "The Cruel Sea": {
+  "archetype": "steady",
+  "label": "Steady",
+  "story": "Mostly on being among Spotify's top artists for you."
+ },
  "Daphni": {
   "archetype": "steady",
   "label": "Steady",
@@ -2579,17 +2589,22 @@
   "label": "Steady",
   "story": "Mostly on being among Spotify's top artists for you."
  },
+ "Ozric Tentacles": {
+  "archetype": "steady",
+  "label": "Steady",
+  "story": "Mostly on being among Spotify's top artists for you."
+ },
  "Sasquatch": {
   "archetype": "steady",
   "label": "Steady",
   "story": "Mostly on being among Spotify's top artists for you."
  },
- "Powderfinger": {
+ "Van She": {
   "archetype": "steady",
   "label": "Steady",
   "story": "Mostly on being among Spotify's top artists for you."
  },
- "You Am I": {
+ "Megadeth": {
   "archetype": "steady",
   "label": "Steady",
   "story": "Mostly on being among Spotify's top artists for you."
@@ -2604,27 +2619,17 @@
   "label": "Steady",
   "story": "Mostly on being among Spotify's top artists for you."
  },
- "The Raconteurs": {
+ "Essáy": {
   "archetype": "steady",
   "label": "Steady",
   "story": "Mostly on being among Spotify's top artists for you."
  },
- "Megadeth": {
+ "The Church": {
   "archetype": "steady",
   "label": "Steady",
   "story": "Mostly on being among Spotify's top artists for you."
  },
- "The Confederate Dead": {
-  "archetype": "steady",
-  "label": "Steady",
-  "story": "Mostly on being among Spotify's top artists for you."
- },
- "Tim Montana": {
-  "archetype": "steady",
-  "label": "Steady",
-  "story": "Mostly on being among Spotify's top artists for you."
- },
- "Slayer": {
+ "Powderfinger": {
   "archetype": "steady",
   "label": "Steady",
   "story": "Mostly on being among Spotify's top artists for you."
@@ -2824,12 +2829,22 @@
   "label": "A wraps regular",
   "story": "In 0 of them, most recently None."
  },
+ "Dappled Cities": {
+  "archetype": "steady",
+  "label": "A wraps regular",
+  "story": "In 0 of them, most recently None."
+ },
  "Darksoft": {
   "archetype": "steady",
   "label": "A wraps regular",
   "story": "In 0 of them, most recently None."
  },
  "Daturah": {
+  "archetype": "steady",
+  "label": "A wraps regular",
+  "story": "In 0 of them, most recently None."
+ },
+ "Dead Kennedys": {
   "archetype": "steady",
   "label": "A wraps regular",
   "story": "In 0 of them, most recently None."
@@ -3249,11 +3264,6 @@
   "label": "A wraps regular",
   "story": "In 0 of them, most recently None."
  },
- "Magic Shoppe": {
-  "archetype": "steady",
-  "label": "A wraps regular",
-  "story": "In 0 of them, most recently None."
- },
  "Mara Balls": {
   "archetype": "steady",
   "label": "A wraps regular",
@@ -3554,11 +3564,6 @@
   "label": "A wraps regular",
   "story": "In 0 of them, most recently None."
  },
- "Spacemen 3": {
-  "archetype": "steady",
-  "label": "A wraps regular",
-  "story": "In 0 of them, most recently None."
- },
  "Spencer Brown": {
   "archetype": "steady",
   "label": "A wraps regular",
@@ -3624,6 +3629,11 @@
   "label": "A wraps regular",
   "story": "In 0 of them, most recently None."
  },
+ "The Clockworks": {
+  "archetype": "steady",
+  "label": "A wraps regular",
+  "story": "In 0 of them, most recently None."
+ },
  "The Comet Is Coming": {
   "archetype": "steady",
   "label": "A wraps regular",
@@ -3644,11 +3654,6 @@
   "label": "A wraps regular",
   "story": "In 0 of them, most recently None."
  },
- "The Flaming Lips": {
-  "archetype": "steady",
-  "label": "A wraps regular",
-  "story": "In 0 of them, most recently None."
- },
  "The Go! Team": {
   "archetype": "steady",
   "label": "A wraps regular",
@@ -3665,6 +3670,11 @@
   "story": "In 0 of them, most recently None."
  },
  "The Horrors": {
+  "archetype": "steady",
+  "label": "A wraps regular",
+  "story": "In 0 of them, most recently None."
+ },
+ "The House of Love": {
   "archetype": "steady",
   "label": "A wraps regular",
   "story": "In 0 of them, most recently None."
@@ -3805,6 +3815,11 @@
   "story": "In 0 of them, most recently None."
  },
  "Yo La Tengo": {
+  "archetype": "steady",
+  "label": "A wraps regular",
+  "story": "In 0 of them, most recently None."
+ },
+ "You Am I": {
   "archetype": "steady",
   "label": "A wraps regular",
   "story": "In 0 of them, most recently None."

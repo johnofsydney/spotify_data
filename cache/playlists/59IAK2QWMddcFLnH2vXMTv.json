@@ -5,7 +5,7 @@
     "name": "Folkish",
     "desc": "",
     "current_folder_id": 0,
-    "snapshot_id": "AAAAAm6PjcJC5hORsxC4AClnFHCaugpZ"
+    "snapshot_id": "AAAAA9VSjSsIKbp2UvNog8lwuN5+q6r/"
   },
   "tracks": [
     {
@@ -33,6 +33,34 @@
       "duration": {
         "secs": 219,
         "nanos": 267000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "0DwClY2t9YAWHBROMIgrXb",
+      "name": "Ho Hey",
+      "artists": [
+        {
+          "id": "16oZKvXb6WkQlVAjwo2Wbg",
+          "name": "The Lumineers"
+        }
+      ],
+      "album": {
+        "id": "2MTEiVNgRgIvVIrJAqHNBu",
+        "release_date": "2012-04-03",
+        "name": "The Lumineers",
+        "artists": [
+          {
+            "id": "16oZKvXb6WkQlVAjwo2Wbg",
+            "name": "The Lumineers"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 163,
+        "nanos": 133000000
       },
       "explicit": false
     }

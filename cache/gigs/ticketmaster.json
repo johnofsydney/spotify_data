@@ -1,694 +1,6 @@
 [
  {
   "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17k_fM",
-  "start": "2026-11-23T19:00:00+11:00",
-  "date": "2026-11-23",
-  "time": "19:00",
-  "venue": "The Vanguard",
-  "venue_id": "KovZpZA6JkkA",
-  "address": "42 King St, Newtown",
-  "suburb": "Newtown",
-  "acts": [
-   {
-    "name": "Allegra Krieger",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/allegra-krieger-usa-/199537",
-  "free": false,
-  "title": "Allegra Krieger (USA)"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17k_pp",
-  "start": "2026-11-26T19:00:00+11:00",
-  "date": "2026-11-26",
-  "time": "19:00",
-  "venue": "Lansdowne Hotel",
-  "venue_id": "KovZ917ApQf",
-  "address": "2-6 City Rd, Chippendale, Sydney",
-  "suburb": "Sydney",
-  "acts": [
-   {
-    "name": "Caroline Rose",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/caroline-rose-usa-/199596",
-  "free": false,
-  "title": "Caroline Rose (USA)"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17k4bd",
-  "start": "2026-11-26T19:00:00+11:00",
-  "date": "2026-11-26",
-  "time": "19:00",
-  "venue": "Liberty Hall",
-  "venue_id": "KovZ917Acfp",
-  "address": "Entertainment Quarter, Building 220, Moore Park",
-  "suburb": "Moore Park",
-  "acts": [
-   {
-    "name": "MICO",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/mico/195603",
-  "free": false,
-  "title": "MICO"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17kpOE",
-  "start": "2026-11-26T19:00:00+11:00",
-  "date": "2026-11-26",
-  "time": "19:00",
-  "venue": "The Roundhouse UNSW",
-  "venue_id": "KovZpZAadIlA",
-  "address": "University of New South Wales, Kensington",
-  "suburb": "Kensington",
-  "acts": [
-   {
-    "name": "MICO",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/mico-venue-upgrade/196827",
-  "free": false,
-  "title": "MICO | VENUE UPGRADE"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17Fv-J",
-  "start": "2026-11-26T21:00:00+11:00",
-  "date": "2026-11-26",
-  "time": "21:00",
-  "venue": "ivy Sydney",
-  "venue_id": "KovZ917ARtW",
-  "address": "330 George Street, Sydney",
-  "suburb": "Sydney",
-  "acts": [
-   {
-    "name": "ivy Thursdays",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/ivy-thursdays-26th-november/201866",
-  "free": false,
-  "title": "ivy Thursdays - 26th November"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17k9jb",
-  "start": "2026-11-27T18:00:00+11:00",
-  "date": "2026-11-27",
-  "time": "18:00",
-  "venue": "Tumbalong Park",
-  "venue_id": "KovZpZA6JvFA",
-  "address": "Darling Harbour",
-  "suburb": "Darling Harbour",
-  "acts": [
-   {
-    "name": "Kool & the Gang",
-    "billing": "headline"
-   },
-   {
-    "name": "Sister Sledge",
-    "billing": "support"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/forma-pres-kool-the-gang-sister-sledge-ft-sledgendary-darling-harbour-tumbalong-park/197718",
-  "free": false,
-  "title": "FORMA pres. Kool & The Gang + Sister Sledge ft. Sledgendary - Darling Harbour, Tumbalong Park"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17kba_",
-  "start": "2026-11-27T19:00:00+11:00",
-  "date": "2026-11-27",
-  "time": "19:00",
-  "venue": "Oxford Art Factory",
-  "venue_id": "KovZpaovYe",
-  "address": "38-46 Oxford St, Sydney",
-  "suburb": "Sydney",
-  "acts": [
-   {
-    "name": "Sly Withers",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/sly-withers-tbh-album-tour/198259",
-  "free": false,
-  "title": "SLY WITHERS - TBH ALBUM TOUR"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17FZaP",
-  "start": "2026-11-27T19:00:00+11:00",
-  "date": "2026-11-27",
-  "time": "19:00",
-  "venue": "The Vanguard",
-  "venue_id": "KovZpZA6JkkA",
-  "address": "42 King St, Newtown",
-  "suburb": "Newtown",
-  "acts": [
-   {
-    "name": "ECHT!",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/echt-bel-special-guest-haztet/200265",
-  "free": false,
-  "title": "ECHT! (BEL) + special guest Haztet"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17FZ70",
-  "start": "2026-11-27T19:00:00+11:00",
-  "date": "2026-11-27",
-  "time": "19:00",
-  "venue": "The Whalers at Mosman Club",
-  "venue_id": "KovZ917AVLS",
-  "address": "719 Military Rd, Mossman",
-  "suburb": "Mossman",
-  "acts": [
-   {
-    "name": "Live Baby Live",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/live-baby-live-the-inxs-tribute-show/200124",
-  "free": false,
-  "title": "Live Baby Live - The INXS Tribute Show "
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17k_jU",
-  "start": "2026-11-27T19:30:00+11:00",
-  "date": "2026-11-27",
-  "time": "19:30",
-  "venue": "Lansdowne Hotel",
-  "venue_id": "KovZ917ApQf",
-  "address": "2-6 City Rd, Chippendale, Sydney",
-  "suburb": "Sydney",
-  "acts": [
-   {
-    "name": "JACOTÉNE",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/jacot-ne-australia-headline-tour/199736",
-  "free": false,
-  "title": "Jacoténe Australia Headline Tour"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17kbrk",
-  "start": "2026-11-27T19:30:00+11:00",
-  "date": "2026-11-27",
-  "time": "19:30",
-  "venue": "Liberty Hall",
-  "venue_id": "KovZ917Acfp",
-  "address": "Entertainment Quarter, Building 220, Moore Park",
-  "suburb": "Moore Park",
-  "acts": [
-   {
-    "name": "Neophyte",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/dedication-1-0/198786",
-  "free": false,
-  "title": "Dedication 1.0 "
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17k9GK",
-  "start": "2026-11-27T19:30:00+11:00",
-  "date": "2026-11-27",
-  "time": "19:30",
-  "venue": "Bridge Hotel",
-  "venue_id": "KovZ917AaY0",
-  "address": "119 Victoria Rd, Rozelle",
-  "suburb": "Rozelle",
-  "acts": [
-   {
-    "name": "Don't Change - Ultimate INXS",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/don-t-change-ultimate-inxs-tribute-get-kicked-tour/197313",
-  "free": false,
-  "title": "Don't Change - Ultimate INXS Tribute Get Kicked Tour"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17kbjk",
-  "start": "2026-11-27T19:30:00+11:00",
-  "date": "2026-11-27",
-  "time": "19:30",
-  "venue": "Beach Road Hotel - Bondi",
-  "venue_id": "KovZ917AVMB",
-  "address": "71 Beach Road, Bondi Beach",
-  "suburb": "Bondi Beach",
-  "acts": [
-   {
-    "name": "The Black Seeds",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/the-black-seeds-australian-tour-beach-road-bondi/198706",
-  "free": false,
-  "title": "The Black Seeds - Australian Tour @ Beach Road, Bondi"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17kbbU",
-  "start": "2026-11-27T20:00:00+11:00",
-  "date": "2026-11-27",
-  "time": "20:00",
-  "venue": "Plaza Hotel Sydney",
-  "venue_id": "KovZ917ASRQ",
-  "address": "600 George St, Sydney",
-  "suburb": "Sydney",
-  "acts": [
-   {
-    "name": "VTSS",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/vtss/198636",
-  "free": false,
-  "title": "VTSS"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17Fea9",
-  "start": "2026-11-27T21:00:00+11:00",
-  "date": "2026-11-27",
-  "time": "21:00",
-  "venue": "Chinese Laundry",
-  "venue_id": "KovZ917ARtD",
-  "address": "111 Sussex Street, Sydney",
-  "suburb": "Sydney",
-  "acts": [
-   {
-    "name": "Chinese Laundry",
-    "billing": "headline"
-   },
-   {
-    "name": "Andre Zimmer",
-    "billing": "support"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/chinese-laundry-invites-c-est-la-vie-feat-blasha-allatt-andre-zimmer-partigirl/202257",
-  "free": false,
-  "title": "Chinese Laundry Invites C'EST LA VIE FEAT. BLASHA & ALLATT + ANDRE ZIMMER + PARTIGIRL"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17k_JZ",
-  "start": "2026-11-27T21:00:00+11:00",
-  "date": "2026-11-27",
-  "time": "21:00",
-  "venue": "Manning Bar",
-  "venue_id": "KovZpaoZVe",
-  "address": "Manning Rd, Camperdown",
-  "suburb": "Camperdown",
-  "acts": [
-   {
-    "name": "Honey Dijon",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/honey-dijon/199980",
-  "free": false,
-  "title": "HONEY DIJON"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17FvjY",
-  "start": "2026-11-27T21:30:00+11:00",
-  "date": "2026-11-27",
-  "time": "21:30",
-  "venue": "ivy Sydney",
-  "venue_id": "KovZ917ARtW",
-  "address": "330 George Street, Sydney",
-  "suburb": "Sydney",
-  "acts": [
-   {
-    "name": "WAO Superclub",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/fri-27-nov-int-guest-dj-anime-wao-superclub/201730",
-  "free": false,
-  "title": "FRI 27 NOV - INT GUEST DJ ANIME @ WAO SUPERCLUB"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17k9ov",
-  "start": "2026-11-28T14:00:00+11:00",
-  "date": "2026-11-28",
-  "time": "14:00",
-  "venue": "ivy Sydney",
-  "venue_id": "KovZ917ARtW",
-  "address": "330 George Street, Sydney",
-  "suburb": "Sydney",
-  "acts": [
-   {
-    "name": "Lee Burridge",
-    "billing": "headline"
-   },
-   {
-    "name": "Double Touch",
-    "billing": "support"
-   },
-   {
-    "name": "Lost Desert",
-    "billing": "support"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/all-day-i-dream-of-australia-sydney/197441",
-  "free": false,
-  "title": "All Day I Dream of Australia | Sydney"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17k9j-",
-  "start": "2026-11-28T15:00:00+11:00",
-  "date": "2026-11-28",
-  "time": "15:00",
-  "venue": "Tumbalong Park",
-  "venue_id": "KovZpZA6JvFA",
-  "address": "Darling Harbour",
-  "suburb": "Darling Harbour",
-  "acts": [
-   {
-    "name": "Anjunadeep",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/anjunadeep-open-air-sydney-darling-harbour-tumbalong-park/197721",
-  "free": false,
-  "title": "Anjunadeep Open Air Sydney - Darling Harbour, Tumbalong Park"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17kpro",
-  "start": "2026-11-28T17:00:00+11:00",
-  "date": "2026-11-28",
-  "time": "17:00",
-  "venue": "Manning Bar",
-  "venue_id": "KovZpaoZVe",
-  "address": "Manning Rd, Camperdown",
-  "suburb": "Camperdown",
-  "acts": [
-   {
-    "name": "Nina Kraviz",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/nina-kraviz/196791",
-  "free": false,
-  "title": "NINA KRAVIZ"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "1AvGZ_3GkDd5gFi",
-  "start": "2026-11-28T18:00:00+11:00",
-  "date": "2026-11-28",
-  "time": "18:00",
-  "venue": "Sydney Opera House - Forecourt",
-  "venue_id": "KovZpZAaAtlA",
-  "address": "Bennelong Point (Near Circular Quay), Sydney",
-  "suburb": "Sydney",
-  "acts": [
-   {
-    "name": "Australian Crawl",
-    "billing": "headline"
-   },
-   {
-    "name": "Boom Crash Opera",
-    "billing": "support"
-   },
-   {
-    "name": "On The Steps",
-    "billing": "support"
-   }
-  ],
-  "url": "https://www.ticketmaster.com.au/australian-crawl-sydney-28-11-2026/event/1300652EC32F522C",
-  "free": false,
-  "title": "Australian Crawl"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17k9G4",
-  "start": "2026-11-28T19:30:00+11:00",
-  "date": "2026-11-28",
-  "time": "19:30",
-  "venue": "Bridge Hotel",
-  "venue_id": "KovZ917AaY0",
-  "address": "119 Victoria Rd, Rozelle",
-  "suburb": "Rozelle",
-  "acts": [
-   {
-    "name": "Don't Change - Ultimate INXS",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/don-t-change-ultimate-inxs-tribute-get-kicked-tour/197315",
-  "free": false,
-  "title": "Don't Change - Ultimate INXS Tribute Get Kicked Tour"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17k9Gx",
-  "start": "2026-11-28T19:30:00+11:00",
-  "date": "2026-11-28",
-  "time": "19:30",
-  "venue": "Selina's at Coogee Bay Hotel",
-  "venue_id": "KovZ917AcQJ",
-  "address": "253 Coogee Bay Rd, Coogee",
-  "suburb": "Coogee",
-  "acts": [
-   {
-    "name": "Piti Fernandez",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/piti-fern-ndez/197322",
-  "free": false,
-  "title": "PITI FERNÁNDEZ"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17Fe4M",
-  "start": "2026-11-28T21:00:00+11:00",
-  "date": "2026-11-28",
-  "time": "21:00",
-  "venue": "Chinese Laundry",
-  "venue_id": "KovZ917ARtD",
-  "address": "111 Sussex Street, Sydney",
-  "suburb": "Sydney",
-  "acts": [
-   {
-    "name": "Chinese Laundry",
-    "billing": "headline"
-   },
-   {
-    "name": "HABIBI HOUSE MAFIA",
-    "billing": "support"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/chinese-laundry-invites-habibi-house-mafia-all-night-long-strange-cadence-ft-goose-ep-launch-/202577",
-  "free": false,
-  "title": "Chinese Laundry Invites HABIBI HOUSE MAFIA [ALL NIGHT LONG] + STRANGE CADENCE FT GOOSE [EP LAUNCH]"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "1AvGZ_8Gknxfw4A",
-  "start": "2026-11-28T21:00:00+11:00",
-  "date": "2026-11-28",
-  "time": "21:00",
-  "venue": "Sydney Event Centre",
-  "venue_id": "KovZ917Aflf",
-  "address": "80 Pyrmont Street, Pyrmont",
-  "suburb": "Pyrmont",
-  "acts": [
-   {
-    "name": "Kadim Al Sahir",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.ticketmaster.com.au/kadim-al-sahir-pyrmont-28-11-2026/event/1300650AA2532545",
-  "free": false,
-  "title": "Kadim Al Sahir"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17kbqo",
-  "start": "2026-11-28T22:00:00+11:00",
-  "date": "2026-11-28",
-  "time": "22:00",
-  "venue": "ivy Sydney",
-  "venue_id": "KovZ917ARtW",
-  "address": "330 George Street, Sydney",
-  "suburb": "Sydney",
-  "acts": [
-   {
-    "name": "TSHA",
-    "billing": "headline"
-   },
-   {
-    "name": "ABOVE",
-    "billing": "support"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/above-nov-28-ft-tsha/198751",
-  "free": false,
-  "title": "Above - Nov 28 ft. TSHA"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17kpCo",
-  "start": "2026-11-29T15:00:00+11:00",
-  "date": "2026-11-29",
-  "time": "15:00",
-  "venue": "Liberty Hall",
-  "venue_id": "KovZ917Acfp",
-  "address": "Entertainment Quarter, Building 220, Moore Park",
-  "suburb": "Moore Park",
-  "acts": [
-   {
-    "name": "Kerri Chandler",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/kerri-chandler-live-hybrid-/196391",
-  "free": false,
-  "title": "Kerri Chandler (LIVE HYBRID)"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17k9jx",
-  "start": "2026-11-29T16:00:00+11:00",
-  "date": "2026-11-29",
-  "time": "16:00",
-  "venue": "Tumbalong Park",
-  "venue_id": "KovZpZA6JvFA",
-  "address": "Darling Harbour",
-  "suburb": "Darling Harbour",
-  "acts": [
-   {
-    "name": "Pacific Avenue",
-    "billing": "headline"
-   },
-   {
-    "name": "Lime Cordiale",
-    "billing": "support"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/forma-pres-lime-cordiale-pacific-avenue-more-darling-harbour-tumbalong-park/197722",
-  "free": false,
-  "title": "FORMA pres. Lime Cordiale + Pacific Avenue & more - Darling Harbour, Tumbalong Park"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "1AvGZ_4GklngtcW",
-  "start": "2026-11-29T18:00:00+11:00",
-  "date": "2026-11-29",
-  "time": "18:00",
-  "venue": "Sydney Opera House - Forecourt",
-  "venue_id": "KovZpZAaAtlA",
-  "address": "Bennelong Point (Near Circular Quay), Sydney",
-  "suburb": "Sydney",
-  "acts": [
-   {
-    "name": "Pub Choir",
-    "billing": "headline"
-   },
-   {
-    "name": "On The Steps",
-    "billing": "support"
-   }
-  ],
-  "url": "https://www.ticketmaster.com.au/ausify-presents-pub-choirs-ultimate-pda-sydney-29-11-2026/event/1300655AEAD69B7D",
-  "free": false,
-  "title": "Ausify Presents Pub Choir's Ultimate PDA, ft. AYO"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17k9Gp",
-  "start": "2026-11-29T18:00:00+11:00",
-  "date": "2026-11-29",
-  "time": "18:00",
-  "venue": "Bridge Hotel",
-  "venue_id": "KovZ917AaY0",
-  "address": "119 Victoria Rd, Rozelle",
-  "suburb": "Rozelle",
-  "acts": [
-   {
-    "name": "Don't Change - Ultimate INXS",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/don-t-change-ultimate-inxs-tribute-get-kicked-tour/197316",
-  "free": false,
-  "title": "Don't Change - Ultimate INXS Tribute Get Kicked Tour"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17k9vJ",
-  "start": "2026-11-29T19:00:00+11:00",
-  "date": "2026-11-29",
-  "time": "19:00",
-  "venue": "The Roundhouse UNSW",
-  "venue_id": "KovZpZAadIlA",
-  "address": "University of New South Wales, Kensington",
-  "suburb": "Kensington",
-  "acts": [
-   {
-    "name": "Albatross",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/albatross-ibtidaa-live-in-sydney/197066",
-  "free": false,
-  "title": "ALBATROSS “IBTIDAA”  LIVE IN SYDNEY"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17kbCk",
-  "start": "2026-11-29T20:00:00+11:00",
-  "date": "2026-11-29",
-  "time": "20:00",
-  "venue": "Manning Bar",
-  "venue_id": "KovZpaoZVe",
-  "address": "Manning Rd, Camperdown",
-  "suburb": "Camperdown",
-  "acts": [
-   {
-    "name": "Buckshot",
-    "billing": "headline"
-   },
-   {
-    "name": "Sidney Phillips",
-    "billing": "support"
-   },
-   {
-    "name": "Oscar18",
-    "billing": "support"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/buckshot-with-sidney-phillips-and-oscar18/198386",
-  "free": false,
-  "title": "BUCKSHOT with Sidney Phillips and Oscar18 "
- },
- {
-  "source": "ticketmaster",
   "source_id": "177Yv0G62UTbJx2",
   "start": "2026-11-30T19:00:00+11:00",
   "date": "2026-11-30",
@@ -714,6 +26,26 @@
   "url": "https://www.ticketmaster.com.au/ann-wilson-tripsitter-the-voice-of-sydney-30-11-2026/event/130064FDBF62688F",
   "free": false,
   "title": "ANN WILSON & TRIPSITTER - The Voice Of Heart"
+ },
+ {
+  "source": "ticketmaster",
+  "source_id": "ZFwVzcymWZ17k_fM",
+  "start": "2026-11-30T19:00:00+11:00",
+  "date": "2026-11-30",
+  "time": "19:00",
+  "venue": "The Vanguard",
+  "venue_id": "KovZpZA6JkkA",
+  "address": "42 King St, Newtown",
+  "suburb": "Newtown",
+  "acts": [
+   {
+    "name": "Allegra Krieger",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.moshtix.com.au/v2/event/date-change-allegra-krieger-usa-/199537",
+  "free": false,
+  "title": "DATE CHANGE | Allegra Krieger (USA)"
  },
  {
   "source": "ticketmaster",
@@ -777,6 +109,10 @@
    {
     "name": "James Blake",
     "billing": "headline"
+   },
+   {
+    "name": "On The Steps",
+    "billing": "support"
    }
   ],
   "url": "https://www.ticketmaster.com.au/james-blake-sydney-02-12-2026/event/130064C2A4B22C87",
@@ -1195,9 +531,9 @@
     "billing": "headline"
    }
   ],
-  "url": "https://www.moshtix.com.au/v2/event/chinese-laundry-invites-levos-all-night-long-more-tba/202628",
+  "url": "https://www.moshtix.com.au/v2/event/chinese-laundry-invites-merel-helderman-nl-levos-all-night-long-more-tba/202628",
   "free": false,
-  "title": "Chinese Laundry Invites LEVOS [ALL NIGHT LONG] + MORE TBA"
+  "title": "Chinese Laundry Invites MEREL HELDERMAN [NL] + LEVOS [ALL NIGHT LONG] + MORE TBA"
  },
  {
   "source": "ticketmaster",
@@ -1226,9 +562,9 @@
  {
   "source": "ticketmaster",
   "source_id": "ZFwVzcymWZ17k9rF",
-  "start": "2026-12-05T23:00:00+11:00",
+  "start": "2026-12-05T22:00:00+11:00",
   "date": "2026-12-05",
-  "time": "23:00",
+  "time": "22:00",
   "venue": "Oxford Art Factory",
   "venue_id": "KovZpaovYe",
   "address": "38-46 Oxford St, Sydney",
@@ -1705,26 +1041,6 @@
  },
  {
   "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17FeO3",
-  "start": "2026-12-11T21:30:00+11:00",
-  "date": "2026-12-11",
-  "time": "21:30",
-  "venue": "ivy Sydney",
-  "venue_id": "KovZ917ARtW",
-  "address": "330 George Street, Sydney",
-  "suburb": "Sydney",
-  "acts": [
-   {
-    "name": "WAO Superclub",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/fri-11-dec-wao-black-chapter-11-wao-superclub/202812",
-  "free": false,
-  "title": "FRI 11 DEC - WAO BLACK CHAPTER 11 @ WAO SUPERCLUB"
- },
- {
-  "source": "ticketmaster",
   "source_id": "ZFwVzcymWZ17FvQ_",
   "start": "2026-12-11T23:00:00+11:00",
   "date": "2026-12-11",
@@ -1869,26 +1185,6 @@
  },
  {
   "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17FvuY",
-  "start": "2026-12-12T19:30:00+11:00",
-  "date": "2026-12-12",
-  "time": "19:30",
-  "venue": "Lansdowne Hotel",
-  "venue_id": "KovZ917ApQf",
-  "address": "2-6 City Rd, Chippendale, Sydney",
-  "suburb": "Sydney",
-  "acts": [
-   {
-    "name": "Lucy Gray",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/lucy-gray-sydney/201370",
-  "free": false,
-  "title": "LUCY GRAY: Sydney"
- },
- {
-  "source": "ticketmaster",
   "source_id": "ZFwVzcymWZ17kb7y",
   "start": "2026-12-12T19:30:00+11:00",
   "date": "2026-12-12",
@@ -2002,6 +1298,26 @@
   "url": "https://www.moshtix.com.au/v2/event/cotto-all-night-long/199945",
   "free": false,
   "title": "COTTO ALL NIGHT LONG"
+ },
+ {
+  "source": "ticketmaster",
+  "source_id": "ZFwVzcymWZ17FeZs",
+  "start": "2026-12-13T19:00:00+11:00",
+  "date": "2026-12-13",
+  "time": "19:00",
+  "venue": "The Vanguard",
+  "venue_id": "KovZpZA6JkkA",
+  "address": "42 King St, Newtown",
+  "suburb": "Newtown",
+  "acts": [
+   {
+    "name": "Mowgli",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.moshtix.com.au/v2/event/mowgli/202031",
+  "free": false,
+  "title": "Mowgli"
  },
  {
   "source": "ticketmaster",
@@ -2150,6 +1466,26 @@
   "url": "https://www.moshtix.com.au/v2/event/the-gnomes/201093",
   "free": false,
   "title": "The Gnomes"
+ },
+ {
+  "source": "ticketmaster",
+  "source_id": "ZFwVzcymWZ17Fvbs",
+  "start": "2026-12-17T19:30:00+11:00",
+  "date": "2026-12-17",
+  "time": "19:30",
+  "venue": "The Vanguard",
+  "venue_id": "KovZpZA6JkkA",
+  "address": "42 King St, Newtown",
+  "suburb": "Newtown",
+  "acts": [
+   {
+    "name": "Sakr",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.moshtix.com.au/v2/event/sakr/201631",
+  "free": false,
+  "title": "Sakr"
  },
  {
   "source": "ticketmaster",
@@ -2845,6 +2181,26 @@
  },
  {
   "source": "ticketmaster",
+  "source_id": "ZFwVzcymWZ17FZut",
+  "start": "2027-01-16T22:00:00+11:00",
+  "date": "2027-01-16",
+  "time": "22:00",
+  "venue": "ivy Sydney",
+  "venue_id": "KovZ917ARtW",
+  "address": "330 George Street, Sydney",
+  "suburb": "Sydney",
+  "acts": [
+   {
+    "name": "Tobiahs",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.moshtix.com.au/v2/event/one-hit-gustavo-ft-tobiahs/200369",
+  "free": false,
+  "title": "One Hit & Gustavo ft. Tobiahs"
+ },
+ {
+  "source": "ticketmaster",
   "source_id": "ZFwVzcymWZ17Fvrk",
   "start": "2027-01-17T16:30:00+11:00",
   "date": "2027-01-17",
@@ -3093,6 +2449,26 @@
  },
  {
   "source": "ticketmaster",
+  "source_id": "ZFwVzcymWZ17Fvk7",
+  "start": "2027-01-23T14:00:00+11:00",
+  "date": "2027-01-23",
+  "time": "14:00",
+  "venue": "Sydney Portugal Community Club",
+  "venue_id": "KovZ917AVLg",
+  "address": "100 Marrickville Road, Marrickville",
+  "suburb": "Marrickville",
+  "acts": [
+   {
+    "name": "Bella Claxton",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.moshtix.com.au/v2/event/bella-claxton-sydney-/201184",
+  "free": false,
+  "title": "Bella Claxton [Sydney]"
+ },
+ {
+  "source": "ticketmaster",
   "source_id": "ZFwVzcymWZ17Fek7",
   "start": "2027-01-23T15:00:00+11:00",
   "date": "2027-01-23",
@@ -3290,6 +2666,26 @@
   "url": "https://www.ticketmaster.com.au/joe-jackson-australian-nz-tour-sydney-29-01-2027/event/130064DDDE695CCA",
   "free": false,
   "title": "Joe Jackson Australian & NZ Tour"
+ },
+ {
+  "source": "ticketmaster",
+  "source_id": "ZFwVzcymWZ17FeOF",
+  "start": "2027-01-30T21:00:00+11:00",
+  "date": "2027-01-30",
+  "time": "21:00",
+  "venue": "ivy Sydney",
+  "venue_id": "KovZ917ARtW",
+  "address": "330 George Street, Sydney",
+  "suburb": "Sydney",
+  "acts": [
+   {
+    "name": "Andre Soueid",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.moshtix.com.au/v2/event/andre-soueid-presents-the-11-11-tour-ivy-sydney/202808",
+  "free": false,
+  "title": "Andre Soueid presents the 11:11 Tour - Ivy Sydney"
  },
  {
   "source": "ticketmaster",
@@ -4789,6 +4185,26 @@
  },
  {
   "source": "ticketmaster",
+  "source_id": "ZFwVzcymWZ17Fer4",
+  "start": "2027-03-12T19:00:00+11:00",
+  "date": "2027-03-12",
+  "time": "19:00",
+  "venue": "Oxford Art Factory",
+  "venue_id": "KovZpaovYe",
+  "address": "38-46 Oxford St, Sydney",
+  "suburb": "Sydney",
+  "acts": [
+   {
+    "name": "Rules",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.moshtix.com.au/v2/event/rules-as-soon-as-i-get-home-/202795",
+  "free": false,
+  "title": "RULES - 'AS SOON AS I GET HOME'"
+ },
+ {
+  "source": "ticketmaster",
   "source_id": "ZFwVzcymWZ17Fe77",
   "start": "2027-03-12T21:00:00+11:00",
   "date": "2027-03-12",
@@ -5377,6 +4793,26 @@
  },
  {
   "source": "ticketmaster",
+  "source_id": "ZFwVzcymWZ17Fvr4",
+  "start": "2027-04-09T19:00:00+10:00",
+  "date": "2027-04-09",
+  "time": "19:00",
+  "venue": "The Vanguard",
+  "venue_id": "KovZpZA6JkkA",
+  "address": "42 King St, Newtown",
+  "suburb": "Newtown",
+  "acts": [
+   {
+    "name": "Mahalia Barnes",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.moshtix.com.au/v2/event/mahalia-barnes-the-soul-mates-the-revival-tour-night-1-/201795",
+  "free": false,
+  "title": "Mahalia Barnes + The Soul Mates - The Revival Tour *NIGHT 1*"
+ },
+ {
+  "source": "ticketmaster",
   "source_id": "ZFwVzcymWZ17Feox",
   "start": "2027-04-09T19:30:00+10:00",
   "date": "2027-04-09",
@@ -5414,6 +4850,46 @@
   "url": "https://www.moshtix.com.au/v2/event/ted-mulry-gang-50-years-of-rock-n-roll-/201017",
   "free": false,
   "title": "Ted Mulry Gang - \"50 Years of Rock N Roll\""
+ },
+ {
+  "source": "ticketmaster",
+  "source_id": "ZFwVzcymWZ17Fvr9",
+  "start": "2027-04-10T19:00:00+10:00",
+  "date": "2027-04-10",
+  "time": "19:00",
+  "venue": "The Vanguard",
+  "venue_id": "KovZpZA6JkkA",
+  "address": "42 King St, Newtown",
+  "suburb": "Newtown",
+  "acts": [
+   {
+    "name": "Mahalia Barnes",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.moshtix.com.au/v2/event/mahalia-barnes-the-soul-mates-the-revival-tour-night-2-/201797",
+  "free": false,
+  "title": "Mahalia Barnes + The Soul Mates - The Revival Tour *NIGHT 2*"
+ },
+ {
+  "source": "ticketmaster",
+  "source_id": "1AKZk4YGkdqhHUh",
+  "start": "2027-04-15T20:00:00+10:00",
+  "date": "2027-04-15",
+  "time": "20:00",
+  "venue": "State Theatre, Sydney",
+  "venue_id": "KovZpa8Qie",
+  "address": "49 Market Street, Sydney",
+  "suburb": "Sydney",
+  "acts": [
+   {
+    "name": "Diana Krall",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.ticketmaster.com.au/diana-krall-australia-new-zealand-tour-sydney-15-04-2027/event/13006570DD6FCD9B",
+  "free": false,
+  "title": "Diana Krall | Australia & New Zealand Tour 2027"
  },
  {
   "source": "ticketmaster",
@@ -5514,6 +4990,26 @@
   "url": "https://www.moshtix.com.au/v2/event/anika-de-/195764",
   "free": false,
   "title": "ANIKA (DE)"
+ },
+ {
+  "source": "ticketmaster",
+  "source_id": "ZFwVzcymWZ17FeOV",
+  "start": "2027-04-29T19:30:00+10:00",
+  "date": "2027-04-29",
+  "time": "19:30",
+  "venue": "Oxford Art Factory",
+  "venue_id": "KovZpaovYe",
+  "address": "38-46 Oxford St, Sydney",
+  "suburb": "Sydney",
+  "acts": [
+   {
+    "name": "Maddie Zahm",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.moshtix.com.au/v2/event/maddie-zahm-everything-all-the-time-australian-tour/202834",
+  "free": false,
+  "title": "Maddie Zahm 'Everything All The Time' Australian Tour"
  },
  {
   "source": "ticketmaster",
@@ -5657,6 +5153,26 @@
  },
  {
   "source": "ticketmaster",
+  "source_id": "ZFwVzcymWZ17FejY",
+  "start": "2027-05-22T19:00:00+10:00",
+  "date": "2027-05-22",
+  "time": "19:00",
+  "venue": "Oxford Art Factory",
+  "venue_id": "KovZpaovYe",
+  "address": "38-46 Oxford St, Sydney",
+  "suburb": "Sydney",
+  "acts": [
+   {
+    "name": "Reliqa",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.moshtix.com.au/v2/event/reliqa-high-risk-thoughts-tour-sydney/202730",
+  "free": false,
+  "title": "Reliqa | High Risk Thoughts Tour | Sydney "
+ },
+ {
+  "source": "ticketmaster",
   "source_id": "1AvGZ_pGkS-aT1X",
   "start": "2027-05-22T19:30:00+10:00",
   "date": "2027-05-22",
@@ -5694,6 +5210,46 @@
   "url": "https://www.moshtix.com.au/v2/event/men-without-hats-you-can-dance-if-you-want-tour/200249",
   "free": false,
   "title": "MEN WITHOUT HATS | You Can Dance If You Want Tour"
+ },
+ {
+  "source": "ticketmaster",
+  "source_id": "ZFwVzcymWZ17Fe_S",
+  "start": "2027-05-29T19:00:00+10:00",
+  "date": "2027-05-29",
+  "time": "19:00",
+  "venue": "Metro Theatre",
+  "venue_id": "KovZpafHUe",
+  "address": "624 George Street, Sydney",
+  "suburb": "Sydney",
+  "acts": [
+   {
+    "name": "Baby Lasagna",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.moshtix.com.au/v2/event/baby-lasagna-end-the-party-tour-sydney/202673",
+  "free": false,
+  "title": "Baby Lasagna | End The Party Tour | Sydney"
+ },
+ {
+  "source": "ticketmaster",
+  "source_id": "1AKZk4MGkd37lYR",
+  "start": "2027-07-17T19:30:00+10:00",
+  "date": "2027-07-17",
+  "time": "19:30",
+  "venue": "State Theatre, Sydney",
+  "venue_id": "KovZpa8Qie",
+  "address": "49 Market Street, Sydney",
+  "suburb": "Sydney",
+  "acts": [
+   {
+    "name": "Leo Sayer",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.ticketmaster.com.au/leo-sayer-thunder-down-underagain-2027-sydney-17-07-2027/event/13006577D212BC2F",
+  "free": false,
+  "title": "Leo Sayer Thunder Down Under...Again! 2027 Tour"
  },
  {
   "source": "ticketmaster",

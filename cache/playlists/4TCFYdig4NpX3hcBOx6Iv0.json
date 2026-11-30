@@ -5,7 +5,7 @@
     "name": "Modern Indie",
     "desc": "",
     "current_folder_id": 0,
-    "snapshot_id": "AAAAGXp68aP91fhCo6tQSJjniEQO7WuO"
+    "snapshot_id": "AAAAGykDCjGvq89IuApe0Zq0ZMwMrIoU"
   },
   "tracks": [
     {
@@ -673,6 +673,62 @@
       "duration": {
         "secs": 166,
         "nanos": 200000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "4y8uJaZMG8z1UgPg3ov549",
+      "name": "An Empty Cartridge",
+      "artists": [
+        {
+          "id": "60iO2Q2Y86BXH2slA0u73N",
+          "name": "Magic Shoppe"
+        }
+      ],
+      "album": {
+        "id": "3ECbl4pOlF2kgppItQTvFt",
+        "release_date": "2024-06-21",
+        "name": "Down The Wych Elm",
+        "artists": [
+          {
+            "id": "60iO2Q2Y86BXH2slA0u73N",
+            "name": "Magic Shoppe"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 173,
+        "nanos": 67000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "5qXN6C5CIp1t9VoLoElSQ2",
+      "name": "Jelly Jelly",
+      "artists": [
+        {
+          "id": "0ey6crPk5fXQWkq21iPTMV",
+          "name": "Cari Cari"
+        }
+      ],
+      "album": {
+        "id": "1bxsj4yWFEJAmNIk2arifd",
+        "release_date": "2022-09-16",
+        "name": "Welcome To Kookoo Island",
+        "artists": [
+          {
+            "id": "0ey6crPk5fXQWkq21iPTMV",
+            "name": "Cari Cari"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 160,
+        "nanos": 0
       },
       "explicit": false
     }

@@ -5,7 +5,7 @@
     "name": "Formative Years",
     "desc": "Seeded by spotify_data from formative.txt; add to it freely.",
     "current_folder_id": 0,
-    "snapshot_id": "AAAAE5JTKpKngp4eNRZdS9rASnr6L4es"
+    "snapshot_id": "AAAAFkRUgoH4qTlmVeOd88XaL0WuBcX6"
   },
   "tracks": [
     {
@@ -509,6 +509,90 @@
       "duration": {
         "secs": 309,
         "nanos": 106000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "6LCJoQG6NOlowkR2Agyunq",
+      "name": "Losing Touch With My Mind",
+      "artists": [
+        {
+          "id": "1ZOlVrZ2MtNSY9LcFYklDB",
+          "name": "Spacemen 3"
+        }
+      ],
+      "album": {
+        "id": "7FSQqsjvQnFTHkz54vvwEF",
+        "release_date": "2018",
+        "name": "Taking Drugs To Make Music To Take Drugs To (Remastered)",
+        "artists": [
+          {
+            "id": "1ZOlVrZ2MtNSY9LcFYklDB",
+            "name": "Spacemen 3"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 316,
+        "nanos": 813000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "2deDfMCViUXhr1wGrppNbe",
+      "name": "Promenade",
+      "artists": [
+        {
+          "id": "2vJJ54Fm8loT4abayMYgRi",
+          "name": "Underground Lovers"
+        }
+      ],
+      "album": {
+        "id": "353p5IPVV0wt0rtNqzqPfI",
+        "release_date": "1992-10-26",
+        "name": "Leaves me Blind",
+        "artists": [
+          {
+            "id": "2vJJ54Fm8loT4abayMYgRi",
+            "name": "Underground Lovers"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 271,
+        "nanos": 160000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "0ccCwNzXvr1Yoz91vKz31Z",
+      "name": "Yoshimi Battles the Pink Robots, Pt. 1",
+      "artists": [
+        {
+          "id": "16eRpMNXSQ15wuJoeqguaB",
+          "name": "The Flaming Lips"
+        }
+      ],
+      "album": {
+        "id": "49LA20VMk65fQyEaIzYdvf",
+        "release_date": "2002-05-13",
+        "name": "Yoshimi Battles the Pink Robots",
+        "artists": [
+          {
+            "id": "16eRpMNXSQ15wuJoeqguaB",
+            "name": "The Flaming Lips"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 287,
+        "nanos": 506000000
       },
       "explicit": false
     }

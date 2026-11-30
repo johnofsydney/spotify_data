@@ -5,7 +5,7 @@
     "name": "BO Discover Weekly",
     "desc": "",
     "current_folder_id": 0,
-    "snapshot_id": "AAAECAzzpD480hfJiIyLfDgY+QsivNYU"
+    "snapshot_id": "AAAECjgc6v8kBfcB6rm7aSkESp4jWgKD"
   },
   "tracks": [
     {
@@ -28117,6 +28117,62 @@
       "duration": {
         "secs": 312,
         "nanos": 826000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "3wWc47YS5Esh0bMBK76tHT",
+      "name": "Sun Sinking Low",
+      "artists": [
+        {
+          "id": "6rDUd9tXAjOceaW2oc9ISP",
+          "name": "Mr. Airplane Man"
+        }
+      ],
+      "album": {
+        "id": "0wEAMFrOaeqFuz3QcV4Xz7",
+        "release_date": "2002-01-01",
+        "name": "Moanin'",
+        "artists": [
+          {
+            "id": "6rDUd9tXAjOceaW2oc9ISP",
+            "name": "Mr. Airplane Man"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 208,
+        "nanos": 422000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "4y8uJaZMG8z1UgPg3ov549",
+      "name": "An Empty Cartridge",
+      "artists": [
+        {
+          "id": "60iO2Q2Y86BXH2slA0u73N",
+          "name": "Magic Shoppe"
+        }
+      ],
+      "album": {
+        "id": "3ECbl4pOlF2kgppItQTvFt",
+        "release_date": "2024-06-21",
+        "name": "Down The Wych Elm",
+        "artists": [
+          {
+            "id": "60iO2Q2Y86BXH2slA0u73N",
+            "name": "Magic Shoppe"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 173,
+        "nanos": 67000000
       },
       "explicit": false
     }

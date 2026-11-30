@@ -2,13 +2,13 @@
 79x  Dusty Springfield
 77x  God Is An Astronaut
 70x  The Brian Jonestown Massacre
+57x  Maserati
 54x  Booka Shade
 53x  Spiritualized
 51x  White Lies
 50x  LCD Soundsystem
 49x  ZZ Top
 48x  Maps
-48x  Maserati
 46x  Black Sabbath
 45x  New Order
 43x  Jon Hopkins
@@ -21,10 +21,11 @@
 34x  Noel Gallagher's High Flying Birds
 32x  Primal Scream
 31x  Causa Sui
+31x  Chicane
 31x  The Raveonettes
+30x  The Flaming Lips
 29x  sleepmakeswaves
 29x  The Fall
-29x  The Flaming Lips
 29x  The Stone Roses
 29x  Tides From Nebula
 27x  65daysofstatic
@@ -41,8 +42,8 @@
 25x  Shpongle
 25x  The Beach Boys
 24x  Doves
+24x  GHOSTWOMAN
 24x  Les Big Byrd
-23x  GHOSTWOMAN
 23x  Röyksopp
 23x  The Go-Betweens
 23x  Tuber
@@ -56,7 +57,6 @@
 21x  Mattiel
 21x  Public Service Broadcasting
 21x  UNKLE
-20x  Chicane
 20x  Dead Kennedys
 20x  Editors
 20x  Leftfield
@@ -101,6 +101,7 @@
 15x  The Jesus and Mary Chain
 15x  Them Crooked Vultures
 15x  Tor
+15x  Underground Lovers
 15x  You Am I
 14x  Death From Above 1979
 14x  Elliott Smith
@@ -109,7 +110,6 @@
 14x  Sufjan Stevens
 14x  Taylor Swift
 14x  The House of Love
-14x  Underground Lovers
 14x  YOTTO
 13x  Daniel Avery
 13x  Explosions In The Sky
@@ -176,6 +176,7 @@
 9x  A Place To Bury Strangers
 9x  All India Radio
 9x  Binary Finary
+9x  Cari Cari
 9x  Chain
 9x  Chromatics
 9x  David Holmes
@@ -249,7 +250,6 @@
 7x  Archive
 7x  Beck
 7x  Ben Lukas Boysen
-7x  Cari Cari
 7x  Caribou
 7x  Caspian
 7x  Chris Bekker
@@ -269,6 +269,7 @@
 7x  Le Matos
 7x  Leech
 7x  Maceo Plex
+7x  Magic Shoppe
 7x  Maha Sohona
 7x  Martha Reeves & The Vandellas
 7x  Matt Berry
@@ -292,6 +293,7 @@
 7x  The KVB
 7x  The Smashing Pumpkins
 7x  The Strokes
+7x  The Thrillseekers
 7x  The Twilight Sad
 7x  Torche
 7x  Tricky
@@ -366,7 +368,6 @@
 6x  The Kills
 6x  The Ocean
 6x  The Pineapple Thief
-6x  The Thrillseekers
 6x  The xx
 6x  Tommy Guerrero
 6x  Tropical Fuck Storm
@@ -457,6 +458,7 @@
 5x  Minami Deutsch
 5x  Moderat
 5x  Mowree
+5x  Moya Brennan
 5x  múm
 5x  Nathan Micay
 5x  Nation of Language
@@ -630,7 +632,6 @@
 4x  Louis Armstrong
 4x  Luna
 4x  Lycii
-4x  Magic Shoppe
 4x  Major Parkinson
 4x  Marconi Union
 4x  Mark Kozelek & Jimmy LaValle
@@ -684,6 +685,7 @@
 4x  Sleepy Sun
 4x  Sneaker Pimps
 4x  Solomon Grey
+4x  Spacemen 3
 4x  Spoon
 4x  Squid
 4x  SQÜRL
@@ -978,7 +980,6 @@
 3x  Moscoman
 3x  Moskva-Kassiopeya
 3x  Motrik
-3x  Moya Brennan
 3x  Mutoid Man
 3x  Nathan Fake
 3x  Neil Cowley
@@ -1056,7 +1057,6 @@
 3x  sombr
 3x  Songs: Ohia
 3x  Soulsavers
-3x  Spacemen 3
 3x  Spaceslug
 3x  Sparks
 3x  Spurv
@@ -1265,6 +1265,7 @@
 2x  Brendon Moeller
 2x  Brian Campeau
 2x  Bruce Soord
+2x  Bryan Adams
 2x  Bryce Dessner
 2x  Built To Spill
 2x  BurningTapes
@@ -3540,6 +3541,7 @@
 1x  juns
 1x  Just Her
 1x  Justin Timberlake
+1x  Justine Suissa
 1x  Jörkk Mechenbier
 1x  Júníus Meyvant
 1x  K.D.A.P.
@@ -4038,6 +4040,7 @@
 1x  mouse on the keys
 1x  Movulango
 1x  Mr Jukes
+1x  Mr. Airplane Man
 1x  Mrs. Piss
 1x  Mt.
 1x  Mt. Wolf
@@ -4901,6 +4904,7 @@
 1x  The Colorist Orchestra
 1x  The Commands
 1x  The Company Band
+1x  The Confederate Dead
 1x  The Contours
 1x  The Creation
 1x  The Creatures
@@ -4975,6 +4979,7 @@
 1x  The Longcut
 1x  The Lounge Society
 1x  The Lovin' Spoonful
+1x  The Lumineers
 1x  The Lunar Effect
 1x  The Madison
 1x  The Magician

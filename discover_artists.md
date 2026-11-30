@@ -1,152 +1,152 @@
    #  score  votes  artist                           recommended by
 ---- ------  -----  -------------------------------- --------------
-   1    222      9  Mount Hush                       King Buffalo, Khan, Tuber
-   2    192     13  The Raconteurs                   Silversun Pickups, TV On The Radio, The Dandy Warhols
-   3    177     10  The Confederate Dead             The Dharma Chain, GHOSTWOMAN, New Candys
-   4    164     11  JES                              Paul van Dyk, Chicane, BT
-   5    162      8  Sasquatch                        Greenleaf, Valley of the Sun, The Heavy Eyes
-   6    153      8  The Police                       Pink Floyd, The Cure, U2
-   7    153      7  Mantra Machine                   Causa Sui, Tuber, Monkey3
-   8    147      8  The Spyrals                      Night Beats, GHOSTWOMAN, New Candys
-   9    136      5  Red Hot Chili Peppers            Pink Floyd, Pixies, Kings of Leon
-  10    120      8  Cristoph                         Booka Shade, YOTTO, Jerome Isma-Ae
-  11    117      7  Jamie xx                         Barry Can't Swim, Kelly Lee Owens, Underworld
-  12    112      4  Depeche Mode                     New Order, The Cure, Joy Division
-  13    112      7  Empire Of The Sun                Kings of Leon, Phantogram, Fred again..
-  14    109      5  Guns N' Roses                    Black Sabbath, Pink Floyd, Metallica
-  15    106      4  Belle and Sebastian              Spiritualized, The Flaming Lips, Yo La Tengo
-  16    106      4  Steppenwolf                      ZZ Top, Led Zeppelin, Jimi Hendrix
-  17    106      4  The Who                          ZZ Top, Led Zeppelin, Jimi Hendrix
-  18    105      3  The Postal Service               LCD Soundsystem, The Flaming Lips, Silversun Pickups
-  19    102      4  The White Stripes                Pixies, Caesars, The Clash
-  20    102      6  Alice In Chains                  Black Sabbath, The Smashing Pumpkins, Metallica
-  21     99      4  Rocket Mike                      Beyond The Wizards Sleeve, Mattiel, The Limiñanas
-  22     99      7  The Vines                        The Dandy Warhols, Death From Above 1979, Black Rebel Motorcycle Club
-  23     98      5  The Doors                        Pink Floyd, Led Zeppelin, Jimi Hendrix
-  24     97      8  Jack White                       Death From Above 1979, Black Rebel Motorcycle Club, The Kills
-  25     97      6  Pantera                          Black Sabbath, Metallica, Slayer
-  26     96      5  Soundgarden                      Black Sabbath, The Smashing Pumpkins, Metallica
-  27     96      5  Rage Against The Machine         Black Sabbath, Dropkick Murphys, Metallica
-  28     94      5  Ocean Colour Scene               The Stone Roses, Primal Scream, The Jam
-  29     94      7  Dosem                            Estiva, Durante, Sasha
-  30     94      7  Lykke Li                         Phantogram, Fred again.., The xx
-  31     92      4  Van Halen                        ZZ Top, Led Zeppelin, Iron Maiden
-  32     92      5  The Auras                        The Dharma Chain, New Candys, Magic Shoppe
-  33     92      3  America                          The Beach Boys, Pink Floyd, Dire Straits
-  34     91      5  Ambrose Kenny-Smith              GIFT, Spiral Drive, Lord Fascinator
-  35     91      9  Marsh                            YOTTO, Durante, Trilucid
-  36     90      3  Roy Orbison                      Dusty Springfield, The Beach Boys, Dion
-  37     89      4  The Human League                 New Order, INXS, Talking Heads
-  38     87      5  Public Image Ltd.                The Jesus and Mary Chain, The Church, The Fall
-  39     87      5  Harry Styles                     Taylor Swift, Tame Impala, Robyn
-  40     86      4  YENISEI                          Tides From Nebula, Exxasens, hubris.
-  41     86      4  Mauro Picotto                    Paul van Dyk, Binary Finary, Cosmic Gate
-  42     85      6  The Lumineers                    Kings of Leon, Bon Iver, Florence + The Machine
-  43     85      4  The Libertines                   The Stone Roses, Noel Gallagher's High Flying Birds, The Coral
-  44     85      5  Weezer                           Pixies, The Strokes, The Smashing Pumpkins
-  45     85      6  Betty Everett                    The Marvelettes, The Crystals, The Supremes
-  46     85      4  Embrace                          Noel Gallagher's High Flying Birds, Doves, Elbow
-  47     85      4  Three 'N One                     Paul van Dyk, Binary Finary, Fragma
-  48     82      2  Grasscut                         Fuck Buttons, Maps
-  49     82      4  Alex Ebert                       Mattiel, Daniel Norgren, Junip
-  50     81      6  Otis Rush                        Jimmie Vaughan, Hound Dog Taylor, Muddy Waters
-  51     81      5  Kodomo                           Tycho, Ulrich Schnauss, Yppah
-  52     81      3  Basement Jaxx                    The Chemical Brothers, Underworld, The Prodigy
-  53     81      2  Crazy Town                       The Chemical Brothers, Caesars
-  54     81      2  White Town                       The Chemical Brothers, Caesars
-  55     81      6  The Von Bondies                  Death From Above 1979, Black Rebel Motorcycle Club, The Dead Weather
-  56     81      2  Vampire Weekend                  LCD Soundsystem, Arcade Fire
-  57     81      4  Blondie                          The Cure, The Clash, Talking Heads
-  58     80      5  Daryl Hall & John Oates          The Beach Boys, Talking Heads, Stevie Wonder
-  59     79      5  Liset Alea                       Booka Shade, Cubicolor, Kaktus Einarsson
-  60     78      3  Lenny Kravitz                    Kings of Leon, U2, INXS
-  61     77      2  Boston                           ZZ Top, Led Zeppelin
-  62     76      9  LTN                              Estiva, Trilucid, ANUQRAM
-  63     76      4  Trailer Trash Tracys             Maps, The Raveonettes, Porcelain Raft
-  64     76      4  The Kooks                        Noel Gallagher's High Flying Birds, Kings of Leon, Jake Bugg
-  65     76      5  Red Desert                       The Heavy Eyes, Swan Valley Heights, The Atomic Bitchwax
-  66     76      5  Albert Collins                   The Fabulous Thunderbirds, Jimmie Vaughan, Muddy Waters
-  67     76      5  Buddy Guy                        The Fabulous Thunderbirds, Jimmie Vaughan, Muddy Waters
-  68     75      7  Nils Hoffmann                    YOTTO, Kidnap, Klangkarussell
-  69     75      8  Parallel Voices                  Jon Gurd, Trilucid, Yeadon
-  70     75      8  Felix Raphael                    Kidnap, Cubicolor, Kaktus Einarsson
-  71     74      4  Bad Liquor Pond                  Night Beats, Magic Shoppe, Black Market Karma
-  72     74      5  De La Soul                       Caesars, Tame Impala, The Stranglers
-  73     74      2  Free                             ZZ Top, Jimi Hendrix
-  74     74      2  Steve Miller Band                ZZ Top, Jimi Hendrix
-  75     73      4  Brasstronaut                     Beyond The Wizards Sleeve, Matthew E. White, Pumarosa
-  76     73      5  Peter Bjorn and John             Caesars, The xx, Supergrass
-  77     73      4  Class Actress                    The Raveonettes, Ladytron, POLIÇA
-  78     72      4  KISS                             Black Sabbath, Metallica, Iron Maiden
-  79     72      3  The Replacements                 Dinosaur Jr., The Jesus and Mary Chain, Sonic Youth
-  80     71      5  Pavel Dovgal                     Rival Consoles, Polynation, Tor
-  81     71      3  The Cranberries                  The Cure, U2, The Smiths
-  82     70      4  Wilco                            The Flaming Lips, Yo La Tengo, My Morning Jacket
-  83     70      4  DjRUM                            Daniel Avery, Rival Consoles, Floating Points
-  84     70      5  The Maccabees                    Doves, Elbow, The Horrors
-  85     69      3  Agoria                           Booka Shade, WhoMadeWho, Maceo Plex
-  86     69      3  Mousey                           The Dharma Chain, José Junior, Golden Bug
-  87     69      2  Liam Gallagher                   The Stone Roses, Noel Gallagher's High Flying Birds
-  88     69      3  Dead Ghosts                      Night Beats, Ty Segall, Thee Oh Sees
-  89     69      2  The Animals                      Black Sabbath, The Clash
-  90     69      3  The Groovy Nobody                GHOSTWOMAN, Spiral Drive, Hollow Ship
-  91     68      2  Ultra Naté                      The Chemical Brothers, Faithless
-  92     68      4  Mokhov                           Tycho, Ulrich Schnauss, Yppah
-  93     68      3  Iron & Wine                      The National, Bon Iver, Phosphorescent
-  94     68      2  Boys Noize                       The Chemical Brothers, Soulwax
-  95     67      6  Enamour                          YOTTO, Durante, Cubicolor
-  96     67      5  Junior Wells                     Jimmie Vaughan, Hound Dog Taylor, John Lee Hooker
-  97     67      2  Tom Petty                        ZZ Top, The Rolling Stones
-  98     67      3  Guitar Shorty                    Billy F Gibbons, The Fabulous Thunderbirds, Jimmie Vaughan
-  99     67      4  Miley Cyrus                      Taylor Swift, Robyn, Dua Lipa
- 100     66      3  Bruce Springsteen                U2, The Pogues, Dire Straits
- 101     66      5  Lady Gaga                        Taylor Swift, Dua Lipa, Lana Del Rey
- 102     66      2  Kid Francescoli                  Röyksopp, Still Corners
- 103     66      5  Albert King                      Jimmie Vaughan, Muddy Waters, John Lee Hooker
- 104     66      5  T-Bone Walker                    Jimmie Vaughan, Muddy Waters, John Lee Hooker
- 105     65      5  Neneh Cherry                     The Dandy Warhols, Björk, The Prodigy
- 106     65      4  1-800 GIRLS                      HAAi, Kelly Lee Owens, O'Flynn
- 107     65      5  Willie Dixon                     Hound Dog Taylor, Muddy Waters, John Lee Hooker
- 108     65      5  Wolfmother                       Dropkick Murphys, Queens of the Stone Age, The Black Keys
- 109     64      5  Jan Johnston                     Sasha, BT, Solarstone
- 110     63      4  The Crooked Rugs                 José Junior, Hollow Ship, Fomies
- 111     63      4  Hazemaze                         Orchid, Swan Valley Heights, Black Rainbows
- 112     63      5  Rainbows Are Free                Orchid, The Atomic Bitchwax, The Kings Of Frog Island
- 113     63      5  Arctic Monkeys                   The Strokes, Tame Impala, The Smiths
- 114     63      4  Daniel Kandi                     Eco, Kyau & Albert, Orkidea
- 115     62      3  Buffalo Springfield              Dusty Springfield, Jimi Hendrix, Lou Reed
- 116     62      4  School Of Seven Bells            Maps, POLIÇA, Porcelain Raft
- 117     62      4  Young Galaxy                     Maps, POLIÇA, Porcelain Raft
- 118     62      3  Ariana Grande                    Taylor Swift, Dua Lipa, Lana Del Rey
- 119     62      3  Selena Gomez                     Taylor Swift, Dua Lipa, Lana Del Rey
- 120     62      4  Airwave                          Eco, Chris Bekker, Fred Baker
- 121     61      4  Billie Eilish                    Taylor Swift, Lana Del Rey, Imogen Heap
- 122     61      5  The Rapture                      The Kills, The Go! Team, Digitalism
- 123     61      3  System Of A Down                 Black Sabbath, Metallica, Ozzy Osbourne
- 124     61      2  Bob Seger                        ZZ Top, Steve Earle
- 125     61      2  Jonas Lundqvist                  Les Big Byrd, Kite
- 126     61      2  Kylie Minogue                    The Chemical Brothers, Robyn
- 127     61      5  Poppy Baskcomb                   Clementine Douglas, Chris Lake, Gorgon City
- 128     60      4  Carved Into the Sun              Exxasens, hubris., Meniscus
- 129     60      7  Susana                           Solarstone, Andrew Rayel, Cosmic Gate
- 130     60      4  Mees Salomé                     Estiva, YOTTO, Jerome Isma-Ae
- 131     60      4  Andrew Bird                      Junip, Midlake, My Morning Jacket
- 132     60      3  DOPE LEMON                       Still Corners, Cari Cari, Khruangbin
- 133     59      4  Fontella Bass                    The Marvelettes, The Supremes, Martha Reeves & The Vandellas
- 134     59      2  A Swarm Of The Sun               Tides From Nebula, Exxasens
- 135     58      2  Counting Crows                   Kings of Leon, U2
- 136     58      5  Two Door Cinema Club             CHVRCHES, The Strokes, MGMT
- 137     58      3  The Blue Aeroplanes              Steve Kilbey, The House of Love, Grant McLennan
- 138     58      3  Blossoms                         Noel Gallagher's High Flying Birds, Johnny Marr, Jake Bugg
- 139     58      3  Billy Joel                       The Beach Boys, The Beatles, Tammi Terrell
- 140     58      4  Hole                             Sonic Youth, The Smashing Pumpkins, The Breeders
- 141     57      2  Justin Bieber                    Taylor Swift, Post Malone
- 142     57      3  Sammy Virji                      Barry Can't Swim, Fred again.., Dom Dolla
- 143     57      3  Shepparton Airplane              The Dharma Chain, Fomies, Motrik
- 144     57      3  The Vaccines                     White Lies, The Coral, Jake Bugg
- 145     57      3  Lilys                            Swervedriver, Ride, Pia Fraus
- 146     57      3  Colbey                           GHOSTWOMAN, Magic Shoppe, World News
- 147     57      3  Katy Perry                       Taylor Swift, Dua Lipa, Adele
- 148     56      3  Elkka                            HAAi, Kelly Lee Owens, Daphni
- 149     56      4  Capital Cities                   Caesars, Gotye, MGMT
- 150     56      1  Billy Squier                     ZZ Top
+   1    161      9  Mount Hush                       King Buffalo, Khan, All Them Witches
+   2    124     10  JES                              Chicane, Paul van Dyk, Andain
+   3     99      8  The Police                       Pink Floyd, The Clash, U2
+   4     83      8  The Spyrals                      Night Beats, GHOSTWOMAN, Magic Shoppe
+   5     79      6  Sasquatch                        Greenleaf, Valley of the Sun, The Atomic Bitchwax
+   6     73      5  The Doors                        Pink Floyd, Led Zeppelin, Jimi Hendrix
+   7     71      6  Mantra Machine                   Causa Sui, Maha Sohona, Monkey3
+   8     69      6  Harry Styles                     Taylor Swift, Robyn, Lana Del Rey
+   9     66      5  Lady Gaga                        Taylor Swift, Dua Lipa, Lana Del Rey
+  10     66      3  America                          The Beach Boys, Pink Floyd, Dire Straits
+  11     66      4  Steppenwolf                      ZZ Top, Led Zeppelin, Jimi Hendrix
+  12     66      4  The Who                          ZZ Top, Led Zeppelin, Jimi Hendrix
+  13     64      4  Miley Cyrus                      Taylor Swift, Robyn, Dua Lipa
+  14     60      4  Billie Eilish                    Taylor Swift, Lana Del Rey, Sufjan Stevens
+  15     60      3  Ariana Grande                    Taylor Swift, Dua Lipa, Lana Del Rey
+  16     60      5  Red Hot Chili Peppers            Pink Floyd, Led Zeppelin, Pixies
+  17     60      3  Selena Gomez                     Taylor Swift, Dua Lipa, Lana Del Rey
+  18     57      4  Airwave                          Eco, Fred Baker, Chris Bekker
+  19     56      3  Katy Perry                       Taylor Swift, Dua Lipa, Adele
+  20     56      4  Wilco                            Neutral Milk Hotel, The Flaming Lips, Sparklehorse
+  21     56      4  Daniel Kandi                     Eco, Kyau & Albert, Duderstadt
+  22     53      2  Nalin & Kane                     Chicane, Fragma
+  23     53      2  Chappell Roan                    Taylor Swift, Florence + The Machine
+  24     53      2  Justin Bieber                    Taylor Swift, Post Malone
+  25     53      3  Roy Orbison                      The Beach Boys, Dusty Springfield, Dion
+  26     52      2  Olivia Rodrigo                   Taylor Swift, Lana Del Rey
+  27     52      6  Cristoph                         Booka Shade, Spada, R Plus
+  28     52      7  Susana                           Solarstone, Christian Burns, Andrew Rayel
+  29     52      7  LTN                              Trilucid, Estiva, ANUQRAM
+  30     52      3  Depeche Mode                     New Order, The Cure, Joy Division
+  31     52      4  Mauro Picotto                    Paul van Dyk, Fragma, Cosmic Gate
+  32     52      4  Three 'N One                     Paul van Dyk, Fragma, YORK
+  33     50      3  Menno de Jong                    Eco, Fred Baker, Duderstadt
+  34     50      4  Red Desert                       Swan Valley Heights, The Atomic Bitchwax, The Heavy Eyes
+  35     49      3  Static Blue                      Eco, Duderstadt, Elevation
+  36     49      3  Guns N' Roses                    Pink Floyd, Black Sabbath, Metallica
+  37     48      3  Vadim Zhukov                     Eco, Chris Bekker, En-Motion
+  38     48      4  Jamie xx                         Barry Can't Swim, Romy, Moderat
+  39     48      3  Billy Joel                       The Beach Boys, The Beatles, Tammi Terrell
+  40     48      3  Anske                            Eco, Chris Bekker, Siskin
+  41     48      1  Avantgardet                      Les Big Byrd
+  42     48      1  Dolce                            Les Big Byrd
+  43     48      1  Jonas Lundqvist                  Les Big Byrd
+  44     48      1  Mattias Alkberg                  Les Big Byrd
+  45     48      1  Samling                          Les Big Byrd
+  46     48      1  Stefan Missios                   Les Big Byrd
+  47     48      1  Svart katt                       Les Big Byrd
+  48     48      1  The Plan                         Les Big Byrd
+  49     48      1  Vasas flora och fauna            Les Big Byrd
+  50     48      1  Vit Päls                        Les Big Byrd
+  51     48      1  Zander Nord                      Les Big Byrd
+  52     48      1  [ingenting]                      Les Big Byrd
+  53     47      2  Geese                            Neutral Milk Hotel, LCD Soundsystem
+  54     46      1  Ashe                             Taylor Swift
+  55     46      1  Conan Gray                       Taylor Swift
+  56     46      1  Demi Lovato                      Taylor Swift
+  57     46      1  Gracie Abrams                    Taylor Swift
+  58     46      1  One Direction                    Taylor Swift
+  59     46      1  Sabrina Carpenter                Taylor Swift
+  60     46      1  Tate McRae                       Taylor Swift
+  61     46      4  The Replacements                 Dinosaur Jr., The Jesus and Mary Chain, Sonic Youth
+  62     46      6  Parallel Voices                  Trilucid, ANUQRAM, PROFF
+  63     45      6  MXV                              Trilucid, ANUQRAM, PROFF
+  64     45      5  The Auras                        Magic Shoppe, New Candys, The Confederate Dead
+  65     44      3  Bad Liquor Pond                  Night Beats, Magic Shoppe, The Confederate Dead
+  66     44      6  Dim3nsion                        Eugenio Tokarev, M.I.K.E. Push, Cari
+  67     44      4  Hazemaze                         Swan Valley Heights, Orchid, Black Rainbows
+  68     44      6  Ghostbeat                        Trilucid, ANUQRAM, PROFF
+  69     44      2  George Harrison                  The Beach Boys, The Beatles
+  70     43      6  Daxson                           Eugenio Tokarev, M.I.K.E. Push, Dj T.H.
+  71     43      6  Betty Everett                    The Marvelettes, The Chiffons, The Crystals
+  72     43      3  Rocket Mike                      Beyond The Wizards Sleeve, Mattiel, The Limiñanas
+  73     43      6  Orjan Nilsen                     Christian Burns, Andrew Rayel, Ferry Corsten
+  74     43      3  Belle and Sebastian              Spiritualized, The Flaming Lips, Sparklehorse
+  75     43      6  Dosem                            Estiva, PROFF, My Friend
+  76     43      6  ReOrder                          Eugenio Tokarev, M.I.K.E. Push, Andrew Rayel
+  77     42      2  Adam Nickey                      Eco, Duderstadt
+  78     42      2  Gal Abutbul                      Eco, Duderstadt
+  79     42      2  Mike Shiver                      Eco, Duderstadt
+  80     42      3  The White Stripes                The Clash, Pixies, Caesars
+  81     42      3  Derek & The Dominos              Led Zeppelin, Jimi Hendrix, Dire Straits
+  82     42      2  Boston                           ZZ Top, Led Zeppelin
+  83     42      2  Van Halen                        ZZ Top, Led Zeppelin
+  84     41      2  The Greenhornes                  The Brian Jonestown Massacre, Mattiel
+  85     41      5  Weezer                           Pixies, The Smiths, The Strokes
+  86     41      6  Roger Shah                       Solarstone, Andrew Rayel, Aly & Fila
+  87     41      6  RAM                              Cari, Andrew Rayel, Aly & Fila
+  88     41      3  Adrian Borland                   Steve Kilbey, Jack Frost, Grant McLennan
+  89     41      3  Guy Chadwick                     Steve Kilbey, Jack Frost, Grant McLennan
+  90     41      3  Marty Willson-Piper              Steve Kilbey, Jack Frost, Grant McLennan
+  91     41      3  Daryl Hall & John Oates          The Beach Boys, Marvin Gaye, Tammi Terrell
+  92     41      5  Lykke Li                         Phantogram, Robyn, Florence + The Machine
+  93     41      3  The Cranberries                  U2, The Cure, The Smiths
+  94     40      3  Guitar Shorty                    Billy F Gibbons, The Fabulous Thunderbirds, Jimmie Vaughan
+  95     40      4  The Libertines                   The Stone Roses, Noel Gallagher's High Flying Birds, The Coral
+  96     40      4  Rainbows Are Free                The Atomic Bitchwax, Orchid, The Kings Of Frog Island
+  97     40      2  Aelyn                            Eco, Alex Sonata
+  98     40      6  Empire Of The Sun                Phantogram, Daft Punk, MGMT
+  99     39      4  Liset Alea                       Booka Shade, R Plus, Amelia Fox
+ 100     39      3  Deathchant                       Green Lung, Slomosa, Graveyard
+ 101     39      4  Soundgarden                      Black Sabbath, Metallica, Beck
+ 102     39      3  Bruce Springsteen                U2, Dire Straits, The Pogues
+ 103     38      3  Nico                             Neutral Milk Hotel, Elliott Smith, Fiona Apple
+ 104     38      2  Free                             ZZ Top, Jimi Hendrix
+ 105     38      2  Steve Miller Band                ZZ Top, Jimi Hendrix
+ 106     37      5  L.GU.                            Estiva, ANUQRAM, My Friend
+ 107     37      5  Pete K                           ANUQRAM, PROFF, My Friend
+ 108     37      3  YENISEI                          Tides From Nebula, Exxasens, hubris.
+ 109     37      5  A.r.d.i.                         Exouler, Dj T.H., Cari
+ 110     36      4  Psychic Bloom                    Magic Shoppe, New Candys, The Confederate Dead
+ 111     36      2  Tom Petty                        ZZ Top, The Rolling Stones
+ 112     36      3  The Postal Service               LCD Soundsystem, The Flaming Lips, Silversun Pickups
+ 113     36      6  Nils Hoffmann                    Spada, R Plus, Kidnap
+ 114     36      4  Ambrose Kenny-Smith              GIFT, Hollow Ship, Lord Fascinator
+ 115     36      3  Brasstronaut                     Beyond The Wizards Sleeve, Boxed In, Matthew E. White
+ 116     36      2  Cameron Winter                   Neutral Milk Hotel, Elliott Smith
+ 117     36      2  Carissa's Wierd                  Neutral Milk Hotel, Elliott Smith
+ 118     36      2  The Microphones                  Neutral Milk Hotel, Elliott Smith
+ 119     36      3  Alex Ebert                       Mattiel, Daniel Norgren, Junip
+ 120     35      2  Vampire Weekend                  Arcade Fire, LCD Soundsystem
+ 121     35      5  Alessandra Roncone               Exouler, Cari, Talla 2XLC
+ 122     35      5  XiJaro & Pitch                   Dj T.H., Cari, Talla 2XLC
+ 123     35      5  Foster The People                Caesars, Daft Punk, MGMT
+ 124     35      1  Jacknife Lee                     Perry Farrell
+ 125     35      1  Tone Of Arc                      Perry Farrell
+ 126     35      2  The Devlins                      Columbia Mills, Wings of Desire
+ 127     35      2  The EMC                          Columbia Mills, Wings of Desire
+ 128     35      2  Them Fleurs                      Columbia Mills, Wings of Desire
+ 129     35      2  Wrest                            Columbia Mills, Wings of Desire
+ 130     35      5  Marsh                            Trilucid, PROFF, Durante
+ 131     34      4  Anjunadeep                       Rromarin, ANUQRAM, Second Sine
+ 132     34      2  The Human League                 New Order, INXS
+ 133     34      2  Crazy Town                       The Chemical Brothers, Caesars
+ 134     34      2  Grasscut                         Fuck Buttons, Maps
+ 135     34      2  Jayda G                          Barry Can't Swim, Romy
+ 136     34      2  LP Giobbi                        Barry Can't Swim, Romy
+ 137     34      2  White Town                       The Chemical Brothers, Caesars
+ 138     34      1  DJ Eco                           Eco
+ 139     34      1  EDU                              Eco
+ 140     34      1  Future Disciple                  Eco
+ 141     34      1  Hazem Beltagui                   Eco
+ 142     34      1  Parker & Hanson                  Eco
+ 143     34      3  Meltt                            Still Corners, Doombird, Yumi Zouma
+ 144     33      4  Colbey                           GHOSTWOMAN, Magic Shoppe, Room Service
+ 145     33      2  Iron & Wine                      Bon Iver, The National
+ 146     33      3  The Groovy Nobody                GHOSTWOMAN, Hollow Ship, Spiral Drive
+ 147     33      4  Ben Howard                       The National, Nick Mulvey, The Tallest Man On Earth
+ 148     33      2  Andy White                       Steve Kilbey, Grant McLennan
+ 149     33      2  Crystal Set                      Steve Kilbey, Jack Frost
+ 150     33      2  David J                          Steve Kilbey, Jack Frost

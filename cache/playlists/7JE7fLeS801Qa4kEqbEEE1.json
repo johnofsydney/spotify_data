@@ -5,7 +5,7 @@
     "name": "Sparse Guitars",
     "desc": "",
     "current_folder_id": 0,
-    "snapshot_id": "AAAAIdW8CfCn4HuVQOtuONZM6MSGaOEg"
+    "snapshot_id": "AAAAIv7NTxrEl4kmSYnbAUR5WfJgw+vT"
   },
   "tracks": [
     {
@@ -851,6 +851,34 @@
         "nanos": 373000000
       },
       "explicit": false
+    },
+    {
+      "id": "3S1fsqAI2wseDq6JcpamoY",
+      "name": "The End of a Gun",
+      "artists": [
+        {
+          "id": "4IEpQR24sUgq6BQw2MdZIy",
+          "name": "GHOSTWOMAN"
+        }
+      ],
+      "album": {
+        "id": "0QT2yndJqhKN66VQ1WLSXf",
+        "release_date": "2023-01-20",
+        "name": "Anne, If",
+        "artists": [
+          {
+            "id": "4IEpQR24sUgq6BQw2MdZIy",
+            "name": "GHOSTWOMAN"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 191,
+        "nanos": 451000000
+      },
+      "explicit": true
     }
   ]
 }

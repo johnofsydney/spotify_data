@@ -29,6 +29,7 @@ ids=$(jq -s -r --argjson f "$followed_ids" --argjson t "$top_ids" --argjson a "$
 fetched=0
 reused=0
 missing=0
+failed=0
 while read -r name; do
   id=$(jq -r --arg n "$name" '.[$n].id // empty' <<< "$ids")
   if [ -z "$id" ]; then
@@ -40,9 +41,14 @@ while read -r name; do
     reused=$((reused + 1))
     continue
   fi
-  timeout 60 spotify_player get item -i "$id" artist > "$file.tmp"
+  if ! timeout 60 spotify_player get item -i "$id" artist > "$file.tmp"; then
+    echo "artist details: $name ($id) failed, skipping" >&2
+    rm -f "$file.tmp"
+    failed=$((failed + 1))
+    continue
+  fi
   mv "$file.tmp" "$file"
   fetched=$((fetched + 1))
 done < <(tail -n +3 "$ranked" | head -n "$limit" | sed 's/^ *[0-9]* *[0-9.]*  //; s/ \{2,\}[0-9].*$//')
 
-echo "artists: $fetched fetched, $reused cached, $missing without an id"
+echo "artists: $fetched fetched, $reused cached, $missing without an id, $failed failed"

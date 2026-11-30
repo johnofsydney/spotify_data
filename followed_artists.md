@@ -11,13 +11,18 @@ Arcade Fire
 Arrowhead
 ATB
 Barry Can't Swim
+Beasts Of Bourbon
 Beyond The Wizards Sleeve
+Billy F Gibbons
 Black Sabbath
+Bon Iver
 Booka Shade
 Brown Sabbath
 Brown Spirits
 Caesars
 Cam Cole
+Carcass
+Cari Cari
 Causa Sui
 Chicane
 CHVRCHES
@@ -26,6 +31,7 @@ Coroner
 Darksoft
 Diljit Dosanjh
 Doctor Smoke
+DOPE LEMON
 Dusty Springfield
 Eco
 Elder
@@ -81,6 +87,7 @@ Lord Fascinator
 Lorelle Meets The Obsolete
 Louis Tillett
 Lowrider
+Magic Shoppe
 Maha Sohona
 Maps
 Mars in Ruin
@@ -99,6 +106,7 @@ Mothership
 Motrik
 MY BABY
 Neuman
+Neutral Milk Hotel
 New Candys
 New Order
 Night Beats
@@ -141,12 +149,14 @@ Spacemen 3
 Spiral Drive
 Spiritualized
 Stella Rose
+Steve Kilbey
 Still Corners
 Swan Valley Heights
 Swervedriver
 Taylor Swift
 Technicolor Skies
 The Bamboos
+The Beach Boys
 The Blackwater Fever
 The Brian Jonestown Massacre
 The Budos Band

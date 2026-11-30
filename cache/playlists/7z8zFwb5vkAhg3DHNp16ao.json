@@ -5,7 +5,7 @@
     "name": "Elderly Gents Album Club",
     "desc": "",
     "current_folder_id": 0,
-    "snapshot_id": "AAAAmHTozR3ND8dqIpYfibLtOJuTd9qT"
+    "snapshot_id": "AAAAmiVn7kFw5/bhSBe5kWhMXDbN+Tsm"
   },
   "tracks": [
     {
@@ -22821,6 +22821,590 @@
       "duration": {
         "secs": 594,
         "nanos": 66000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "2fZV4zIAJfc7BsJP2m1QaM",
+      "name": "San Angeles",
+      "artists": [
+        {
+          "id": "4qQyS8N0BHNkGQRi8xsha8",
+          "name": "Maserati"
+        }
+      ],
+      "album": {
+        "id": "49n5nQpTpAef8yCQm1ZAUT",
+        "release_date": "2012-02-10",
+        "name": "Maserati VII",
+        "artists": [
+          {
+            "id": "4qQyS8N0BHNkGQRi8xsha8",
+            "name": "Maserati"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 395,
+        "nanos": 80000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "3epXNl7xuHSWJ8k0LCdo4d",
+      "name": "Martin Rev",
+      "artists": [
+        {
+          "id": "4qQyS8N0BHNkGQRi8xsha8",
+          "name": "Maserati"
+        }
+      ],
+      "album": {
+        "id": "49n5nQpTpAef8yCQm1ZAUT",
+        "release_date": "2012-02-10",
+        "name": "Maserati VII",
+        "artists": [
+          {
+            "id": "4qQyS8N0BHNkGQRi8xsha8",
+            "name": "Maserati"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 495,
+        "nanos": 960000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "73BzMMSY8RM9GHvBwn3Qu6",
+      "name": "The Eliminator",
+      "artists": [
+        {
+          "id": "4qQyS8N0BHNkGQRi8xsha8",
+          "name": "Maserati"
+        }
+      ],
+      "album": {
+        "id": "49n5nQpTpAef8yCQm1ZAUT",
+        "release_date": "2012-02-10",
+        "name": "Maserati VII",
+        "artists": [
+          {
+            "id": "4qQyS8N0BHNkGQRi8xsha8",
+            "name": "Maserati"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 233,
+        "nanos": 973000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "2mGaGU8NimcRJYNKz2EIT8",
+      "name": "Flashback",
+      "artists": [
+        {
+          "id": "4qQyS8N0BHNkGQRi8xsha8",
+          "name": "Maserati"
+        }
+      ],
+      "album": {
+        "id": "49n5nQpTpAef8yCQm1ZAUT",
+        "release_date": "2012-02-10",
+        "name": "Maserati VII",
+        "artists": [
+          {
+            "id": "4qQyS8N0BHNkGQRi8xsha8",
+            "name": "Maserati"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 151,
+        "nanos": 186000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "0I3VLxaXhIoD9AkambTIFU",
+      "name": "Abracadabracab",
+      "artists": [
+        {
+          "id": "4qQyS8N0BHNkGQRi8xsha8",
+          "name": "Maserati"
+        }
+      ],
+      "album": {
+        "id": "49n5nQpTpAef8yCQm1ZAUT",
+        "release_date": "2012-02-10",
+        "name": "Maserati VII",
+        "artists": [
+          {
+            "id": "4qQyS8N0BHNkGQRi8xsha8",
+            "name": "Maserati"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 641,
+        "nanos": 893000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "7fziKUwbEqysgVixZ5eed5",
+      "name": "Solar Exodus",
+      "artists": [
+        {
+          "id": "4qQyS8N0BHNkGQRi8xsha8",
+          "name": "Maserati"
+        }
+      ],
+      "album": {
+        "id": "49n5nQpTpAef8yCQm1ZAUT",
+        "release_date": "2012-02-10",
+        "name": "Maserati VII",
+        "artists": [
+          {
+            "id": "4qQyS8N0BHNkGQRi8xsha8",
+            "name": "Maserati"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 408,
+        "nanos": 706000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "5ql8gs2fpogczBstEytIpw",
+      "name": "Lunar Drift",
+      "artists": [
+        {
+          "id": "4qQyS8N0BHNkGQRi8xsha8",
+          "name": "Maserati"
+        }
+      ],
+      "album": {
+        "id": "49n5nQpTpAef8yCQm1ZAUT",
+        "release_date": "2012-02-10",
+        "name": "Maserati VII",
+        "artists": [
+          {
+            "id": "4qQyS8N0BHNkGQRi8xsha8",
+            "name": "Maserati"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 230,
+        "nanos": 840000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "0ysZRGKvfVldcfPACLL2mH",
+      "name": "Earth-Like",
+      "artists": [
+        {
+          "id": "4qQyS8N0BHNkGQRi8xsha8",
+          "name": "Maserati"
+        }
+      ],
+      "album": {
+        "id": "49n5nQpTpAef8yCQm1ZAUT",
+        "release_date": "2012-02-10",
+        "name": "Maserati VII",
+        "artists": [
+          {
+            "id": "4qQyS8N0BHNkGQRi8xsha8",
+            "name": "Maserati"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 252,
+        "nanos": 800000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "5OCONsdekn4AbeMBIl1DQR",
+      "name": "San Tropea",
+      "artists": [
+        {
+          "id": "4qQyS8N0BHNkGQRi8xsha8",
+          "name": "Maserati"
+        }
+      ],
+      "album": {
+        "id": "49n5nQpTpAef8yCQm1ZAUT",
+        "release_date": "2012-02-10",
+        "name": "Maserati VII",
+        "artists": [
+          {
+            "id": "4qQyS8N0BHNkGQRi8xsha8",
+            "name": "Maserati"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 427,
+        "nanos": 560000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "3sNaX9joRvQ51WxxASIqrZ",
+      "name": "Overture",
+      "artists": [
+        {
+          "id": "5GxyeQagayzZOg4UwffQlD",
+          "name": "Chicane"
+        }
+      ],
+      "album": {
+        "id": "43emUhd1UyqYFrOEWcx6Sr",
+        "release_date": "2013-11-22",
+        "name": "Behind The Sun (2013 Deluxe Version)",
+        "artists": [
+          {
+            "id": "5GxyeQagayzZOg4UwffQlD",
+            "name": "Chicane"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 214,
+        "nanos": 0
+      },
+      "explicit": false
+    },
+    {
+      "id": "5OpOrJqJEuXkkhxzUTXiLR",
+      "name": "Low Sun",
+      "artists": [
+        {
+          "id": "5GxyeQagayzZOg4UwffQlD",
+          "name": "Chicane"
+        }
+      ],
+      "album": {
+        "id": "43emUhd1UyqYFrOEWcx6Sr",
+        "release_date": "2013-11-22",
+        "name": "Behind The Sun (2013 Deluxe Version)",
+        "artists": [
+          {
+            "id": "5GxyeQagayzZOg4UwffQlD",
+            "name": "Chicane"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 420,
+        "nanos": 840000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "443jJ9JZQmnMBGn2ZhNYxK",
+      "name": "No Ordinary Morning",
+      "artists": [
+        {
+          "id": "5GxyeQagayzZOg4UwffQlD",
+          "name": "Chicane"
+        }
+      ],
+      "album": {
+        "id": "43emUhd1UyqYFrOEWcx6Sr",
+        "release_date": "2013-11-22",
+        "name": "Behind The Sun (2013 Deluxe Version)",
+        "artists": [
+          {
+            "id": "5GxyeQagayzZOg4UwffQlD",
+            "name": "Chicane"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 309,
+        "nanos": 160000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "3WD8EamJ01z0Q1GJo5c6Oe",
+      "name": "Saltwater",
+      "artists": [
+        {
+          "id": "5GxyeQagayzZOg4UwffQlD",
+          "name": "Chicane"
+        },
+        {
+          "id": "3ZvmmlF8EMEpnnK90jfuJv",
+          "name": "Moya Brennan"
+        }
+      ],
+      "album": {
+        "id": "43emUhd1UyqYFrOEWcx6Sr",
+        "release_date": "2013-11-22",
+        "name": "Behind The Sun (2013 Deluxe Version)",
+        "artists": [
+          {
+            "id": "5GxyeQagayzZOg4UwffQlD",
+            "name": "Chicane"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 597,
+        "nanos": 496000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "7DlHbOy37g2tv6IbvdLXjM",
+      "name": "Halcyon",
+      "artists": [
+        {
+          "id": "5GxyeQagayzZOg4UwffQlD",
+          "name": "Chicane"
+        }
+      ],
+      "album": {
+        "id": "43emUhd1UyqYFrOEWcx6Sr",
+        "release_date": "2013-11-22",
+        "name": "Behind The Sun (2013 Deluxe Version)",
+        "artists": [
+          {
+            "id": "5GxyeQagayzZOg4UwffQlD",
+            "name": "Chicane"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 598,
+        "nanos": 428000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "7LmG4gBYF7T53JVfgVVFKy",
+      "name": "Autumn Tactics",
+      "artists": [
+        {
+          "id": "5GxyeQagayzZOg4UwffQlD",
+          "name": "Chicane"
+        },
+        {
+          "id": "6UKSvQC8EQZUOKtUaj5uCj",
+          "name": "Justine Suissa"
+        }
+      ],
+      "album": {
+        "id": "43emUhd1UyqYFrOEWcx6Sr",
+        "release_date": "2013-11-22",
+        "name": "Behind The Sun (2013 Deluxe Version)",
+        "artists": [
+          {
+            "id": "5GxyeQagayzZOg4UwffQlD",
+            "name": "Chicane"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 295,
+        "nanos": 798000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "5a4ZUF1aFZ21ukZUGIo6jz",
+      "name": "Overlap",
+      "artists": [
+        {
+          "id": "5GxyeQagayzZOg4UwffQlD",
+          "name": "Chicane"
+        }
+      ],
+      "album": {
+        "id": "43emUhd1UyqYFrOEWcx6Sr",
+        "release_date": "2013-11-22",
+        "name": "Behind The Sun (2013 Deluxe Version)",
+        "artists": [
+          {
+            "id": "5GxyeQagayzZOg4UwffQlD",
+            "name": "Chicane"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 276,
+        "nanos": 173000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "6xjHl59gsJXF03GgkBcv8e",
+      "name": "Don't Give Up",
+      "artists": [
+        {
+          "id": "5GxyeQagayzZOg4UwffQlD",
+          "name": "Chicane"
+        },
+        {
+          "id": "3Z02hBLubJxuFJfhacLSDc",
+          "name": "Bryan Adams"
+        }
+      ],
+      "album": {
+        "id": "43emUhd1UyqYFrOEWcx6Sr",
+        "release_date": "2013-11-22",
+        "name": "Behind The Sun (2013 Deluxe Version)",
+        "artists": [
+          {
+            "id": "5GxyeQagayzZOg4UwffQlD",
+            "name": "Chicane"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 516,
+        "nanos": 640000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "2EiXyFa1K8S1aBVVcXkqHe",
+      "name": "Saltwater - The Thrillseekers Remix",
+      "artists": [
+        {
+          "id": "5GxyeQagayzZOg4UwffQlD",
+          "name": "Chicane"
+        },
+        {
+          "id": "3ZvmmlF8EMEpnnK90jfuJv",
+          "name": "Moya Brennan"
+        },
+        {
+          "id": "1RYDKWzJnJtbTPYNsDswD5",
+          "name": "The Thrillseekers"
+        }
+      ],
+      "album": {
+        "id": "43emUhd1UyqYFrOEWcx6Sr",
+        "release_date": "2013-11-22",
+        "name": "Behind The Sun (2013 Deluxe Version)",
+        "artists": [
+          {
+            "id": "5GxyeQagayzZOg4UwffQlD",
+            "name": "Chicane"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 410,
+        "nanos": 760000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "6h9ormkqATO8PgyoCpYKu1",
+      "name": "Andromeda",
+      "artists": [
+        {
+          "id": "5GxyeQagayzZOg4UwffQlD",
+          "name": "Chicane"
+        }
+      ],
+      "album": {
+        "id": "43emUhd1UyqYFrOEWcx6Sr",
+        "release_date": "2013-11-22",
+        "name": "Behind The Sun (2013 Deluxe Version)",
+        "artists": [
+          {
+            "id": "5GxyeQagayzZOg4UwffQlD",
+            "name": "Chicane"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 395,
+        "nanos": 953000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "3cAJeIORogKPWImQeWFOdG",
+      "name": "Don't Give Up (Reboot)",
+      "artists": [
+        {
+          "id": "5GxyeQagayzZOg4UwffQlD",
+          "name": "Chicane"
+        },
+        {
+          "id": "3Z02hBLubJxuFJfhacLSDc",
+          "name": "Bryan Adams"
+        }
+      ],
+      "album": {
+        "id": "43emUhd1UyqYFrOEWcx6Sr",
+        "release_date": "2013-11-22",
+        "name": "Behind The Sun (2013 Deluxe Version)",
+        "artists": [
+          {
+            "id": "5GxyeQagayzZOg4UwffQlD",
+            "name": "Chicane"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 542,
+        "nanos": 343000000
       },
       "explicit": false
     }

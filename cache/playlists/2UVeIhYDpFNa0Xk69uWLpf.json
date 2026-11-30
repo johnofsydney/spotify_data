@@ -5,7 +5,7 @@
     "name": "Modern Psychedelia",
     "desc": "",
     "current_folder_id": 0,
-    "snapshot_id": "AAAADXWjMp8pjZwTr0vymSGSFagvF4pN"
+    "snapshot_id": "AAAAD6Mf8by1Rn5Jt+DfXTd6E42ZNX5I"
   },
   "tracks": [
     {
@@ -329,6 +329,62 @@
       "duration": {
         "secs": 204,
         "nanos": 807000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "2a65MWkc3bmIiWfbEZYE5i",
+      "name": "Redhead",
+      "artists": [
+        {
+          "id": "60iO2Q2Y86BXH2slA0u73N",
+          "name": "Magic Shoppe"
+        }
+      ],
+      "album": {
+        "id": "5EwYbJJkg8Q8SyhGcXIEFN",
+        "release_date": "2016-02-05",
+        "name": "Interstellar Car Crash",
+        "artists": [
+          {
+            "id": "60iO2Q2Y86BXH2slA0u73N",
+            "name": "Magic Shoppe"
+          }
+        ],
+        "typ": "single",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 289,
+        "nanos": 445000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "2RW7whAMPfeopTFj9Oq4Q3",
+      "name": "You're So High (When You, Cry)",
+      "artists": [
+        {
+          "id": "5Nu7E1g3TYTdB4LuX7qvtu",
+          "name": "The Confederate Dead"
+        }
+      ],
+      "album": {
+        "id": "1DCQEUR5Auri0wwtCuuRKv",
+        "release_date": "2012-10-29",
+        "name": "It Was Meant To Happen",
+        "artists": [
+          {
+            "id": "5Nu7E1g3TYTdB4LuX7qvtu",
+            "name": "The Confederate Dead"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 291,
+        "nanos": 612000000
       },
       "explicit": false
     }

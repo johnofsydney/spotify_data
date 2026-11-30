@@ -1,10 +1,52 @@
 {
- "generated": "2026-11-23",
+ "generated": "2026-11-30",
  "first_run": false,
- "horizon": "2027-01-18",
- "pending_acts": 1444,
- "listed": 949,
- "new": [],
+ "horizon": "2027-01-25",
+ "pending_acts": 1446,
+ "listed": 804,
+ "new": [
+  {
+   "key": "2027-09-11-carcass",
+   "start": "2027-09-11T20:00:00+10:00",
+   "date": "2027-09-11",
+   "time": "20:00",
+   "venue": "Liberty Hall",
+   "suburb": "Moore Park",
+   "address": "Building 220, The Entertainment Quarter, Moore Park",
+   "free": false,
+   "links": [
+    {
+     "source": "sydneymusic",
+     "url": "https://ticketmaster.evyy.net/c/6123356/1958987/23905?u=https%3A%2F%2Fwww.moshtix.com.au%2Fv2%2Fevent%2Fcarcass-uk-putrefying-down-under-w-brujeria-usa%2F195387&partnerpropertyid=6900038&MediaPartnerPropertyId=6900038"
+    },
+    {
+     "source": "ticketmaster",
+     "url": "https://www.moshtix.com.au/v2/event/carcass-uk-putrefying-down-under-w-brujeria-usa-/195387"
+    }
+   ],
+   "title": "Carcass (UK)",
+   "acts": [
+    {
+     "name": "Carcass (UK)",
+     "kind": "known",
+     "id": "5lhaM01nwvsMZpmPY2HVER",
+     "guess": false,
+     "score": 15.7,
+     "rank": 52,
+     "billing": "headline"
+    },
+    {
+     "name": "Brujeria (USA)",
+     "kind": "pending",
+     "id": null,
+     "guess": false,
+     "billing": "support"
+    }
+   ],
+   "score": 15.7,
+   "new": true
+  }
+ ],
  "coming": [
   {
    "key": "2026-12-03-uncle-acid-and-the-deadbeats",
@@ -28,8 +70,8 @@
      "kind": "known",
      "id": "16PcI6JjJuUfPlsX8Ffvfl",
      "guess": false,
-     "score": 14.1,
-     "rank": 234,
+     "score": 12.8,
+     "rank": 82,
      "billing": "headline"
     },
     {
@@ -37,109 +79,13 @@
      "kind": "known",
      "id": "58HjcrZgkKUaldPPK7BuDX",
      "guess": false,
-     "score": 34.7,
-     "rank": 33,
+     "score": 35.6,
+     "rank": 5,
      "billing": "support"
     }
    ],
-   "score": 38.9
+   "score": 39.4
   },
-  {
-   "key": "2026-12-01-dandy-warhols",
-   "start": "2026-12-01T20:00:00+11:00",
-   "date": "2026-12-01",
-   "time": "20:00",
-   "venue": "Enmore Theatre",
-   "suburb": "Newtown",
-   "address": "128 Enmore Rd, Newtown",
-   "free": false,
-   "links": [
-    {
-     "source": "sydneymusic",
-     "url": "https://ticketekau.pxf.io/c/6123356/1070554/13713?u=https%3A%2F%2Fpremier.ticketek.com.au%2Fshows%2Fshow.aspx%3Fsh%3DDANWAR26&partnerpropertyid=6900038&MediaPartnerPropertyId=6900038"
-    }
-   ],
-   "title": "The Dandy Warhols (USA)",
-   "acts": [
-    {
-     "name": "The Dandy Warhols (USA)",
-     "kind": "known",
-     "id": "7siPLyFwRFYQkKgWKJ5Sod",
-     "guess": false,
-     "score": 18.2,
-     "rank": 152,
-     "billing": "headline"
-    },
-    {
-     "name": "Nice Biscuit",
-     "kind": "similar",
-     "id": "1HDNxhUcc8y6JukY45KHyv",
-     "guess": false,
-     "score": 2.5,
-     "via": [
-      "Elephant Stone",
-      "The Orb"
-     ],
-     "billing": "support"
-    }
-   ],
-   "score": 18.9
-  },
-  {
-   "key": "2026-12-01-rise-against",
-   "start": "2026-12-01T18:00:00+11:00",
-   "date": "2026-12-01",
-   "time": "18:00",
-   "venue": "Sydney Opera House Forecourt",
-   "suburb": "Sydney",
-   "address": "Bennelong Point, Sydney",
-   "free": false,
-   "links": [
-    {
-     "source": "sydneymusic",
-     "url": "https://www.sydneyoperahouse.com/on-the-steps/rise-against"
-    },
-    {
-     "source": "ticketmaster",
-     "url": "https://www.ticketmaster.com.au/rise-against-sydney-01-12-2026/event/130064A58E822523"
-    }
-   ],
-   "title": "Rise Against (USA)",
-   "acts": [
-    {
-     "name": "Rise Against (USA)",
-     "kind": "similar",
-     "id": "6Wr3hh341P84m3EI8qdn9O",
-     "guess": false,
-     "score": 2.6,
-     "via": [
-      "Dropkick Murphys"
-     ],
-     "billing": "headline"
-    },
-    {
-     "name": "Dropkick Murphys (USA)",
-     "kind": "known",
-     "id": "7w9jdhcgHNdiPeNPUoFSlx",
-     "guess": false,
-     "score": 14.5,
-     "rank": 225,
-     "billing": "support"
-    },
-    {
-     "name": "Haywire (USA)",
-     "kind": "similar",
-     "id": "04UHjiysTQ6iyzWdvlA4wl",
-     "guess": true,
-     "score": 0.0,
-     "via": [],
-     "billing": "support"
-    }
-   ],
-   "score": 15.3
-  }
- ],
- "later": [
   {
    "key": "2027-01-21-dinosaur-jr",
    "start": "2027-01-21T20:00:00+11:00",
@@ -162,470 +108,15 @@
      "kind": "known",
      "id": "267VY6GX5LyU5c9M85ECZQ",
      "guess": false,
-     "score": 28.6,
-     "rank": 56,
-     "billing": "headline"
-    }
-   ],
-   "score": 28.6
-  },
-  {
-   "key": "2027-01-23-foreverafter",
-   "start": "2027-01-23T17:00:00+11:00",
-   "date": "2027-01-23",
-   "time": "17:00",
-   "venue": "Carriageworks",
-   "suburb": "Eveleigh",
-   "address": "245 Wilson St, Eveleigh",
-   "free": false,
-   "links": [
-    {
-     "source": "sydneymusic",
-     "url": "https://carriageworks.com.au/events/foreverafter/"
-    }
-   ],
-   "title": "Foreverafter",
-   "acts": [
-    {
-     "name": "Foreverafter",
-     "kind": "pending",
-     "id": null,
-     "guess": false,
-     "billing": "headline"
-    },
-    {
-     "name": "The Presets",
-     "kind": "pending",
-     "id": null,
-     "guess": false,
-     "billing": "support"
-    },
-    {
-     "name": "Cut Copy",
-     "kind": "known",
-     "id": "4EENT7N7rCBwrddM3s0vFS",
-     "guess": false,
-     "score": 6,
-     "rank": 605,
-     "billing": "support"
-    },
-    {
-     "name": "Ladyhawke (NZ)",
-     "kind": "known",
-     "id": "5TfnQ0Ai1cEbKY5katFK14",
-     "guess": false,
-     "score": 22.4,
-     "rank": 104,
-     "billing": "support"
-    },
-    {
-     "name": "Bag Raiders",
-     "kind": "pending",
-     "id": null,
-     "guess": false,
-     "billing": "support"
-    },
-    {
-     "name": "Bang Gang DJs",
-     "kind": "pending",
-     "id": null,
-     "guess": false,
-     "billing": "support"
-    },
-    {
-     "name": "Fukhed",
-     "kind": "pending",
-     "id": null,
-     "guess": false,
-     "billing": "support"
-    }
-   ],
-   "score": 24.2
-  },
-  {
-   "key": "2027-01-23-public-image-ltd",
-   "start": "2027-01-23T20:00:00+11:00",
-   "date": "2027-01-23",
-   "time": "20:00",
-   "venue": "Enmore Theatre",
-   "suburb": "Newtown",
-   "address": "128 Enmore Rd, Newtown",
-   "free": false,
-   "links": [
-    {
-     "source": "sydneymusic",
-     "url": "https://ticketekau.pxf.io/c/6123356/1070554/13713?u=https%3A%2F%2Fpremier.ticketek.com.au%2Fshows%2Fshow.aspx%3Fsh%3DPUBIMLTD27&partnerpropertyid=6900038&MediaPartnerPropertyId=6900038"
-    }
-   ],
-   "title": "Public Image Ltd (UK)",
-   "acts": [
-    {
-     "name": "Public Image Ltd (UK)",
-     "kind": "discovery",
-     "id": "70MMkLXtue3Edj3RJhJkYp",
-     "guess": false,
-     "score": 15.7,
-     "via": [
-      "The Jesus and Mary Chain",
-      "The Church",
-      "The Fall"
-     ],
-     "billing": "headline"
-    }
-   ],
-   "score": 15.7
-  },
-  {
-   "key": "2027-01-30-human-league",
-   "start": "2027-01-30T20:00:00+11:00",
-   "date": "2027-01-30",
-   "time": "20:00",
-   "venue": "Enmore Theatre",
-   "suburb": "Newtown",
-   "address": "128 Enmore Rd, Newtown",
-   "free": false,
-   "links": [
-    {
-     "source": "sydneymusic",
-     "url": "https://ticketekau.pxf.io/c/6123356/1070554/13713?u=https%3A%2F%2Fpremier.ticketek.com.au%2Fshows%2Fshow.aspx%3Fsh%3DTHLEAGUE27&partnerpropertyid=6900038&MediaPartnerPropertyId=6900038"
-    }
-   ],
-   "title": "The Human League (UK)",
-   "acts": [
-    {
-     "name": "The Human League (UK)",
-     "kind": "discovery",
-     "id": "1aX2dmV8XoHYCOQRxjPESG",
-     "guess": false,
-     "score": 16.0,
-     "via": [
-      "New Order",
-      "INXS",
-      "Talking Heads"
-     ],
-     "billing": "headline"
-    }
-   ],
-   "score": 16.0
-  },
-  {
-   "key": "2027-01-31-human-league",
-   "start": "2027-01-31T20:00:00+11:00",
-   "date": "2027-01-31",
-   "time": "20:00",
-   "venue": "Enmore Theatre",
-   "suburb": "Newtown",
-   "address": "128 Enmore Rd, Newtown",
-   "free": false,
-   "links": [
-    {
-     "source": "sydneymusic",
-     "url": "https://ticketekau.pxf.io/c/6123356/1070554/13713?u=https%3A%2F%2Fpremier.ticketek.com.au%2Fshows%2Fshow.aspx%3Fsh%3DTHLEAGUE27&partnerpropertyid=6900038&MediaPartnerPropertyId=6900038"
-    }
-   ],
-   "title": "The Human League (UK)",
-   "acts": [
-    {
-     "name": "The Human League (UK)",
-     "kind": "discovery",
-     "id": "1aX2dmV8XoHYCOQRxjPESG",
-     "guess": false,
-     "score": 16.0,
-     "via": [
-      "New Order",
-      "INXS",
-      "Talking Heads"
-     ],
-     "billing": "headline"
-    }
-   ],
-   "score": 16.0
-  },
-  {
-   "key": "2027-02-20-strokes",
-   "start": "2027-02-20T16:15:00+11:00",
-   "date": "2027-02-20",
-   "time": "16:15",
-   "venue": "Centennial Park",
-   "suburb": "Centennial Park",
-   "address": "Centennial Park, Centennial Park",
-   "free": false,
-   "links": [
-    {
-     "source": "sydneymusic",
-     "url": "https://ticketmaster.evyy.net/c/6123356/1958987/23905?u=https%3A%2F%2Fwww.moshtix.com.au%2Fv2%2Fevent%2Fthe-strokes-reality-awaits%2F200274&partnerpropertyid=6900038&MediaPartnerPropertyId=6900038"
-    },
-    {
-     "source": "ticketmaster",
-     "url": "https://www.moshtix.com.au/v2/event/the-strokes-reality-awaits/200274"
-    }
-   ],
-   "title": "The Strokes (USA)",
-   "acts": [
-    {
-     "name": "The Strokes (USA)",
-     "kind": "known",
-     "id": "0epOFNiUfyON9EYx7Tpr6V",
-     "guess": false,
-     "score": 18.3,
-     "rank": 150,
-     "billing": "headline"
-    },
-    {
-     "name": "Beck (USA)",
-     "kind": "known",
-     "id": "3vbKDsSS70ZX9D2OcvbZmS",
-     "guess": false,
-     "score": 11.1,
-     "rank": 363,
-     "billing": "support"
-    },
-    {
-     "name": "Courtney Barnett",
-     "kind": "similar",
-     "id": "4OOlG5eBXSkSAAEeKjJb5Y",
-     "guess": true,
-     "score": 3.5,
-     "via": [
-      "Ty Segall",
-      "Parquet Courts"
-     ],
-     "billing": "support"
-    },
-    {
-     "name": "Promiseland (USA)",
-     "kind": "pending",
-     "id": null,
-     "guess": false,
-     "billing": "support"
-    }
-   ],
-   "score": 22.7
-  },
-  {
-   "key": "2027-02-28-kings-of-leon",
-   "start": "2027-02-28T16:15:00+11:00",
-   "date": "2027-02-28",
-   "time": "16:15",
-   "venue": "Centennial Park",
-   "suburb": "Centennial Park",
-   "address": "Centennial Park, Centennial Park",
-   "free": false,
-   "links": [
-    {
-     "source": "sydneymusic",
-     "url": "https://ticketmaster.evyy.net/c/6123356/1958987/23905?u=https%3A%2F%2Fmoshtix.com.au%2Fv2%2Fevent%2Fkings-of-leon%2F201554&partnerpropertyid=6900038&MediaPartnerPropertyId=6900038"
-    },
-    {
-     "source": "ticketmaster",
-     "url": "https://www.moshtix.com.au/v2/event/kings-of-leon/201554"
-    }
-   ],
-   "title": "Kings of Leon (USA)",
-   "acts": [
-    {
-     "name": "Kings of Leon (USA)",
-     "kind": "known",
-     "id": "2qk9voo8llSGYcZ6xrBzKx",
-     "guess": false,
-     "score": 30.5,
+     "score": 16.1,
      "rank": 47,
      "billing": "headline"
-    },
-    {
-     "name": "Ocean Alley",
-     "kind": "pending",
-     "id": null,
-     "guess": false,
-     "billing": "support"
     }
    ],
-   "score": 30.5
-  },
-  {
-   "key": "2027-03-03-underworld",
-   "start": "2027-03-03T20:00:00+11:00",
-   "date": "2027-03-03",
-   "time": "20:00",
-   "venue": "Hordern Pavilion",
-   "suburb": "Moore Park",
-   "address": "1 Driver Ave, Moore Park",
-   "free": false,
-   "links": [
-    {
-     "source": "sydneymusic",
-     "url": "https://thehordern.com.au/event/underworld/"
-    }
-   ],
-   "title": "Underworld (UK)",
-   "acts": [
-    {
-     "name": "Underworld (UK)",
-     "kind": "known",
-     "id": "1PXHzxRDiLnjqNrRn2Xbsa",
-     "guess": false,
-     "score": 19.1,
-     "rank": 139,
-     "billing": "headline"
-    }
-   ],
-   "score": 19.1
-  },
-  {
-   "key": "2027-03-06-sasha",
-   "start": "2027-03-06T17:00:00+11:00",
-   "date": "2027-03-06",
-   "time": "17:00",
-   "venue": "White Bay Power Station",
-   "suburb": "Rozelle",
-   "address": "Robert St, Rozelle",
-   "free": false,
-   "links": [
-    {
-     "source": "ticketmaster",
-     "url": "https://www.moshtix.com.au/v2/event/tmrw-music-pres-sasha-john-digweed-sydney/200332"
-    }
-   ],
-   "title": "TMRW Music pres. SASHA & JOHN DIGWEED, Sydney",
-   "acts": [
-    {
-     "name": "Sasha",
-     "kind": "known",
-     "id": "6u4jLGLPuarS3i2XWHVxoS",
-     "guess": false,
-     "score": 17.9,
-     "rank": 157,
-     "billing": "headline"
-    },
-    {
-     "name": "John Digweed",
-     "kind": "pending",
-     "id": null,
-     "guess": false,
-     "billing": "support"
-    },
-    {
-     "name": "Sasha & John Digweed",
-     "kind": "pending",
-     "id": null,
-     "guess": false,
-     "billing": "support"
-    }
-   ],
-   "score": 17.9
-  },
-  {
-   "key": "2027-03-07-clementine-douglas",
-   "start": "2027-03-07T14:00:00+11:00",
-   "date": "2027-03-07",
-   "time": "14:00",
-   "venue": "The Beresford and Hill Street Laneway",
-   "suburb": "Surry Hills",
-   "address": "354 Bourke St, Surry Hills",
-   "free": false,
-   "links": [
-    {
-     "source": "ticketmaster",
-     "url": "https://www.moshtix.com.au/v2/event/laneway/200936"
-    }
-   ],
-   "title": "Laneway",
-   "acts": [
-    {
-     "name": "Clementine Douglas",
-     "kind": "known",
-     "id": "4DWuml4Jf6K81b5rAPwMb6",
-     "guess": false,
-     "score": 17.3,
-     "rank": 170,
-     "billing": "headline"
-    },
-    {
-     "name": "Tara Kumar",
-     "kind": "pending",
-     "id": null,
-     "guess": false,
-     "billing": "support"
-    },
-    {
-     "name": "Jimi the Kween",
-     "kind": "pending",
-     "id": null,
-     "guess": false,
-     "billing": "support"
-    }
-   ],
-   "score": 17.3
-  },
-  {
-   "key": "2027-03-07-avalanches",
-   "start": "2027-03-07T18:00:00+11:00",
-   "date": "2027-03-07",
-   "time": "18:00",
-   "venue": "Sydney Opera House Forecourt",
-   "suburb": "Sydney",
-   "address": "Bennelong Point, Sydney",
-   "free": false,
-   "links": [
-    {
-     "source": "sydneymusic",
-     "url": "https://www.sydneyoperahouse.com/contemporary-music/avalanches"
-    }
-   ],
-   "title": "The Avalanches",
-   "acts": [
-    {
-     "name": "The Avalanches",
-     "kind": "pending",
-     "id": null,
-     "guess": false,
-     "billing": "headline"
-    },
-    {
-     "name": "HAAi",
-     "kind": "known",
-     "id": "0pkLgeB9j465x1QB2kRoy4",
-     "guess": false,
-     "score": 29.8,
-     "rank": 50,
-     "billing": "support"
-    }
-   ],
-   "score": 29.8
-  },
-  {
-   "key": "2027-03-11-midlake",
-   "start": "2027-03-11T20:00:00+11:00",
-   "date": "2027-03-11",
-   "time": "20:00",
-   "venue": "Manning Bar",
-   "suburb": "Camperdown",
-   "address": "a18 Manning Rd, Camperdown",
-   "free": false,
-   "links": [
-    {
-     "source": "sydneymusic",
-     "url": "https://ticketmaster.evyy.net/c/6123356/1958987/23905?u=https%3A%2F%2Fwww.moshtix.com.au%2Fv2%2Fevent%2Fmidlake-australian-tour%2F201815&partnerpropertyid=6900038&MediaPartnerPropertyId=6900038"
-    },
-    {
-     "source": "ticketmaster",
-     "url": "https://www.moshtix.com.au/v2/event/midlake-australian-tour/201815"
-    }
-   ],
-   "title": "Midlake (USA)",
-   "acts": [
-    {
-     "name": "Midlake (USA)",
-     "kind": "known",
-     "id": "4YsP5zmteLQ7etNjHAOu30",
-     "guess": false,
-     "score": 17.6,
-     "rank": 163,
-     "billing": "headline"
-    }
-   ],
-   "score": 17.6
-  },
+   "score": 16.1
+  }
+ ],
+ "later": [
   {
    "key": "2027-05-14-elder",
    "start": "2027-05-14T20:00:00+10:00",
@@ -652,8 +143,8 @@
      "kind": "known",
      "id": "1687IqXRdWmbRshgn194tT",
      "guess": false,
-     "score": 32.4,
-     "rank": 39,
+     "score": 20.4,
+     "rank": 30,
      "billing": "headline"
     },
     {
@@ -661,572 +152,56 @@
      "kind": "known",
      "id": "58HjcrZgkKUaldPPK7BuDX",
      "guess": false,
-     "score": 34.7,
-     "rank": 33,
+     "score": 35.6,
+     "rank": 5,
      "billing": "support"
     }
    ],
-   "score": 44.4
+   "score": 41.7
+  },
+  {
+   "key": "2027-09-11-carcass",
+   "start": "2027-09-11T20:00:00+10:00",
+   "date": "2027-09-11",
+   "time": "20:00",
+   "venue": "Liberty Hall",
+   "suburb": "Moore Park",
+   "address": "Building 220, The Entertainment Quarter, Moore Park",
+   "free": false,
+   "links": [
+    {
+     "source": "sydneymusic",
+     "url": "https://ticketmaster.evyy.net/c/6123356/1958987/23905?u=https%3A%2F%2Fwww.moshtix.com.au%2Fv2%2Fevent%2Fcarcass-uk-putrefying-down-under-w-brujeria-usa%2F195387&partnerpropertyid=6900038&MediaPartnerPropertyId=6900038"
+    },
+    {
+     "source": "ticketmaster",
+     "url": "https://www.moshtix.com.au/v2/event/carcass-uk-putrefying-down-under-w-brujeria-usa-/195387"
+    }
+   ],
+   "title": "Carcass (UK)",
+   "acts": [
+    {
+     "name": "Carcass (UK)",
+     "kind": "known",
+     "id": "5lhaM01nwvsMZpmPY2HVER",
+     "guess": false,
+     "score": 15.7,
+     "rank": 52,
+     "billing": "headline"
+    },
+    {
+     "name": "Brujeria (USA)",
+     "kind": "pending",
+     "id": null,
+     "guess": false,
+     "billing": "support"
+    }
+   ],
+   "score": 15.7,
+   "new": true
   }
  ],
  "nodata": [
-  {
-   "key": "2026-11-25-3o",
-   "start": "2026-11-25T20:00:00+11:00",
-   "date": "2026-11-25",
-   "time": "20:00",
-   "venue": "Eight O'Clock Sharp",
-   "suburb": "Newtown",
-   "address": "280A King St, Newtown",
-   "free": false,
-   "links": [
-    {
-     "source": "sydneymusic",
-     "url": "https://events.humanitix.com/3-o-at-eight-o-clock-sharp"
-    }
-   ],
-   "title": "3’O",
-   "acts": [
-    {
-     "name": "3’O",
-     "kind": "unmatched",
-     "id": null,
-     "guess": false,
-     "billing": "headline"
-    }
-   ],
-   "score": null
-  },
-  {
-   "key": "2026-11-26-aaron-blakey-4tet",
-   "start": "2026-11-26T19:30:00+11:00",
-   "date": "2026-11-26",
-   "time": "19:30",
-   "venue": "Botany View Hotel",
-   "suburb": "Newtown",
-   "address": "597 King St, Newtown",
-   "free": true,
-   "links": [
-    {
-     "source": "sydneymusic",
-     "url": "https://botanyviewhotel.com.au/event/1AEQVI"
-    }
-   ],
-   "title": "Aaron Blakey 4tet",
-   "acts": [
-    {
-     "name": "Aaron Blakey 4tet",
-     "kind": "unmatched",
-     "id": null,
-     "guess": false,
-     "billing": "headline"
-    }
-   ],
-   "score": null
-  },
-  {
-   "key": "2026-11-27-sultry-and-sample",
-   "start": "2026-11-27T12:00:00+11:00",
-   "date": "2026-11-27",
-   "time": "12:00",
-   "venue": "Tumbalong Park",
-   "suburb": "Sydney",
-   "address": "Tumbalong Park, 11 Harbour St, Sydney",
-   "free": true,
-   "links": [
-    {
-     "source": "sydneymusic",
-     "url": "https://formapresents.com.au/program/"
-    }
-   ],
-   "title": "Sultry & Sample",
-   "acts": [
-    {
-     "name": "Sultry & Sample",
-     "kind": "unmatched",
-     "id": null,
-     "guess": false,
-     "billing": "headline"
-    }
-   ],
-   "score": null
-  },
-  {
-   "key": "2026-11-27-parallel-spring-series-3",
-   "start": "2026-11-27T19:00:00+11:00",
-   "date": "2026-11-27",
-   "time": "19:00",
-   "venue": "The Grifter Brewing Co.",
-   "suburb": "Marrickville",
-   "address": "1/391 Enmore Road, Marrickville",
-   "free": true,
-   "links": [
-    {
-     "source": "sydneymusic",
-     "url": "https://events.humanitix.com/copy-of-parallel-spring-series-3"
-    }
-   ],
-   "title": "Parallel Spring Series #3",
-   "acts": [
-    {
-     "name": "Parallel Spring Series #3",
-     "kind": "unmatched",
-     "id": null,
-     "guess": false,
-     "billing": "headline"
-    },
-    {
-     "name": "Disco Dora",
-     "kind": "unmatched",
-     "id": null,
-     "guess": false,
-     "billing": "support"
-    },
-    {
-     "name": "Lily FM",
-     "kind": "unmatched",
-     "id": null,
-     "guess": false,
-     "billing": "support"
-    },
-    {
-     "name": "2mandeep",
-     "kind": "unmatched",
-     "id": null,
-     "guess": false,
-     "billing": "support"
-    }
-   ],
-   "score": null
-  },
-  {
-   "key": "2026-11-27-di-bird-sextet",
-   "start": "2026-11-27T20:00:00+11:00",
-   "date": "2026-11-27",
-   "time": "20:00",
-   "venue": "Church St Studios",
-   "suburb": "Camperdown",
-   "address": "62-68 Church St, Camperdown",
-   "free": false,
-   "links": [
-    {
-     "source": "sydneymusic",
-     "url": "https://events.humanitix.com/di-bird-sextet-everything-i-love"
-    }
-   ],
-   "title": "Di Bird Sextet",
-   "acts": [
-    {
-     "name": "Di Bird Sextet",
-     "kind": "unmatched",
-     "id": null,
-     "guess": false,
-     "billing": "headline"
-    }
-   ],
-   "score": null
-  },
-  {
-   "key": "2026-11-27-front-fusion-7",
-   "start": "2026-11-27T21:00:00+11:00",
-   "date": "2026-11-27",
-   "time": "21:00",
-   "venue": "The Flinders",
-   "suburb": "Darlinghurst",
-   "address": "63-65 Flinders Street, Darlinghurst",
-   "free": false,
-   "links": [
-    {
-     "source": "sydneymusic",
-     "url": "https://www.blacknoir.info/event-details/black-noir-presents-front-fusion-7"
-    }
-   ],
-   "title": "Front Fusion 7",
-   "acts": [
-    {
-     "name": "Front Fusion 7",
-     "kind": "unmatched",
-     "id": null,
-     "guess": false,
-     "billing": "headline"
-    },
-    {
-     "name": "Kit Kat b2b Tori (ESP)",
-     "kind": "unmatched",
-     "id": null,
-     "guess": false,
-     "billing": "support"
-    },
-    {
-     "name": "Sam I Am (CAN) b2b JXN",
-     "kind": "unmatched",
-     "id": null,
-     "guess": false,
-     "billing": "support"
-    },
-    {
-     "name": "SCRØGZ b2b Stazie",
-     "kind": "unmatched",
-     "id": null,
-     "guess": false,
-     "billing": "support"
-    },
-    {
-     "name": "Rizaorekt b2b I-So",
-     "kind": "unmatched",
-     "id": null,
-     "guess": false,
-     "billing": "support"
-    },
-    {
-     "name": "J.M.Z b2b Belza",
-     "kind": "unmatched",
-     "id": null,
-     "guess": false,
-     "billing": "support"
-    },
-    {
-     "name": "MØLØTØK b2b Bleach (ESP)",
-     "kind": "unmatched",
-     "id": null,
-     "guess": false,
-     "billing": "support"
-    }
-   ],
-   "score": null
-  },
-  {
-   "key": "2026-11-28-lazy-crows-duo",
-   "start": "2026-11-28T19:00:00+11:00",
-   "date": "2026-11-28",
-   "time": "19:00",
-   "venue": "Sappho Books, Cafe & Bar",
-   "suburb": "Glebe",
-   "address": "Cafe & Bar, 51 Glebe Point Rd Glebe, Glebe",
-   "free": true,
-   "links": [
-    {
-     "source": "sydneymusic",
-     "url": "https://www.sapphobooks.com.au/event/the-lazy-crows-duo/"
-    }
-   ],
-   "title": "The Lazy Crows Duo",
-   "acts": [
-    {
-     "name": "The Lazy Crows Duo",
-     "kind": "unmatched",
-     "id": null,
-     "guess": false,
-     "billing": "headline"
-    }
-   ],
-   "score": null
-  },
-  {
-   "key": "2026-11-28-lojetz",
-   "start": "2026-11-28T20:00:00+11:00",
-   "date": "2026-11-28",
-   "time": "20:00",
-   "venue": "The Duke of Enmore",
-   "suburb": "Enmore",
-   "address": "148 Enmore Rd, Enmore",
-   "free": false,
-   "links": [
-    {
-     "source": "sydneymusic",
-     "url": "https://www.instagram.com/p/Df1Q4iWDqpf/?hl=en"
-    }
-   ],
-   "title": "Lojetz",
-   "acts": [
-    {
-     "name": "Lojetz",
-     "kind": "similar",
-     "id": "3AQmDuWu9DLtg6xngq2n9k",
-     "guess": false,
-     "billing": "headline"
-    },
-    {
-     "name": "Le Saucisse Secrète",
-     "kind": "unmatched",
-     "id": null,
-     "guess": false,
-     "billing": "support"
-    }
-   ],
-   "score": null
-  },
-  {
-   "key": "2026-11-28-jimi-dawg",
-   "start": "2026-11-28T22:00:00+11:00",
-   "date": "2026-11-28",
-   "time": "22:00",
-   "venue": "Club 77",
-   "suburb": "Darlinghurst",
-   "address": "77 William St, Darlinghurst",
-   "free": false,
-   "links": [
-    {
-     "source": "sydneymusic",
-     "url": "https://www.club77.com.au/events/club-77-jimi-dawg-mike-who"
-    }
-   ],
-   "title": "Jimi Dawg",
-   "acts": [
-    {
-     "name": "Jimi Dawg",
-     "kind": "unmatched",
-     "id": null,
-     "guess": false,
-     "billing": "headline"
-    },
-    {
-     "name": "Mike Who",
-     "kind": "unmatched",
-     "id": null,
-     "guess": false,
-     "billing": "support"
-    }
-   ],
-   "score": null
-  },
-  {
-   "key": "2026-11-29-theozskas",
-   "start": "2026-11-29T15:00:00+11:00",
-   "date": "2026-11-29",
-   "time": "15:00",
-   "venue": "Gasoline Pony",
-   "suburb": "Marrickville",
-   "address": "117 Marrickville Rd, Marrickville",
-   "free": false,
-   "links": [
-    {
-     "source": "sydneymusic",
-     "url": "https://events.humanitix.com/theozskas"
-    }
-   ],
-   "title": "TheOzSkas!",
-   "acts": [
-    {
-     "name": "TheOzSkas!",
-     "kind": "unmatched",
-     "id": null,
-     "guess": false,
-     "billing": "headline"
-    }
-   ],
-   "score": null
-  },
-  {
-   "key": "2026-11-29-geoff-bull-and-the-finer-cuts",
-   "start": "2026-11-29T17:00:00+11:00",
-   "date": "2026-11-29",
-   "time": "17:00",
-   "venue": "Botany View Hotel",
-   "suburb": "Newtown",
-   "address": "597 King St, Newtown",
-   "free": true,
-   "links": [
-    {
-     "source": "sydneymusic",
-     "url": "https://botanyviewhotel.com.au/event/1K8GI6"
-    }
-   ],
-   "title": "Geoff Bull & The Finer Cuts",
-   "acts": [
-    {
-     "name": "Geoff Bull & The Finer Cuts",
-     "kind": "unmatched",
-     "id": null,
-     "guess": false,
-     "billing": "headline"
-    }
-   ],
-   "score": null
-  },
-  {
-   "key": "2026-11-29-smoking-ruins",
-   "start": "2026-11-29T17:00:00+11:00",
-   "date": "2026-11-29",
-   "time": "17:00",
-   "venue": "Golden Barley Hotel",
-   "suburb": "Enmore",
-   "address": "165-169 Edgeware Rd, Enmore",
-   "free": true,
-   "links": [
-    {
-     "source": "sydneymusic",
-     "url": "https://www.facebook.com/events/1696677608722642"
-    }
-   ],
-   "title": "The Smoking Ruins",
-   "acts": [
-    {
-     "name": "The Smoking Ruins",
-     "kind": "unmatched",
-     "id": null,
-     "guess": false,
-     "billing": "headline"
-    },
-    {
-     "name": "Awa M'Baye",
-     "kind": "unmatched",
-     "id": null,
-     "guess": false,
-     "billing": "support"
-    },
-    {
-     "name": "Emotional Support Band",
-     "kind": "unmatched",
-     "id": null,
-     "guess": false,
-     "billing": "support"
-    }
-   ],
-   "score": null
-  },
-  {
-   "key": "2026-11-29-sri-jagadeesh-kurthkoti",
-   "start": "2026-11-29T17:30:00+11:00",
-   "date": "2026-11-29",
-   "time": "17:30",
-   "venue": "Secret Location",
-   "suburb": null,
-   "address": null,
-   "free": false,
-   "links": [
-    {
-     "source": "sydneymusic",
-     "url": "https://www.eventbookings.com/b/event/rhythm-unbound"
-    }
-   ],
-   "title": "Sri Jagadeesh Kurthkoti (IND)",
-   "acts": [
-    {
-     "name": "Sri Jagadeesh Kurthkoti (IND)",
-     "kind": "unmatched",
-     "id": null,
-     "guess": false,
-     "billing": "headline"
-    }
-   ],
-   "score": null
-  },
-  {
-   "key": "2026-11-29-pub-choir",
-   "start": "2026-11-29T18:00:00+11:00",
-   "date": "2026-11-29",
-   "time": "18:00",
-   "venue": "Sydney Opera House - Forecourt",
-   "suburb": "Sydney",
-   "address": "Bennelong Point (Near Circular Quay), Sydney",
-   "free": false,
-   "links": [
-    {
-     "source": "ticketmaster",
-     "url": "https://www.ticketmaster.com.au/ausify-presents-pub-choirs-ultimate-pda-sydney-29-11-2026/event/1300655AEAD69B7D"
-    }
-   ],
-   "title": "Ausify Presents Pub Choir's Ultimate PDA, ft. AYO",
-   "acts": [
-    {
-     "name": "Pub Choir",
-     "kind": "unmatched",
-     "id": null,
-     "guess": false,
-     "billing": "headline"
-    },
-    {
-     "name": "On The Steps",
-     "kind": "unmatched",
-     "id": null,
-     "guess": false,
-     "billing": "support"
-    }
-   ],
-   "score": null
-  },
-  {
-   "key": "2026-11-29-risby-s-gander-koopman-project",
-   "start": "2026-11-29T19:00:00+11:00",
-   "date": "2026-11-29",
-   "time": "19:00",
-   "venue": "Butchers Brew Bar",
-   "suburb": "Dulwich Hill",
-   "address": "501 Marrickville Road, Dulwich Hill",
-   "free": false,
-   "links": [
-    {
-     "source": "sydneymusic",
-     "url": "https://www.stickytickets.com.au/pbwhuc/the_risbys_gander_koopman_project__live_at_butchers_brew_bar.aspx"
-    }
-   ],
-   "title": "Risby(s)/Gander/Koopman Project",
-   "acts": [
-    {
-     "name": "Risby(s)/Gander/Koopman Project",
-     "kind": "unmatched",
-     "id": null,
-     "guess": false,
-     "billing": "headline"
-    }
-   ],
-   "score": null
-  },
-  {
-   "key": "2026-11-29-smile-practice",
-   "start": "2026-11-29T19:00:00+11:00",
-   "date": "2026-11-29",
-   "time": "19:00",
-   "venue": "Enmore Hotel",
-   "suburb": "Enmore",
-   "address": "199 Enmore Road, Enmore",
-   "free": true,
-   "links": [
-    {
-     "source": "sydneymusic",
-     "url": "https://www.instagram.com/p/De86Tkilwqw/?hl=en&img_index=1"
-    }
-   ],
-   "title": "Smile Practice",
-   "acts": [
-    {
-     "name": "Smile Practice",
-     "kind": "unmatched",
-     "id": null,
-     "guess": false,
-     "billing": "headline"
-    }
-   ],
-   "score": null
-  },
-  {
-   "key": "2026-11-29-jules-sheldon",
-   "start": "2026-11-29T19:30:00+11:00",
-   "date": "2026-11-29",
-   "time": "19:30",
-   "venue": "Palomino Lounge",
-   "suburb": "Enmore",
-   "address": "134A Enmore Rd, Enmore",
-   "free": true,
-   "links": [
-    {
-     "source": "sydneymusic",
-     "url": "https://www.instagram.com/p/Dein_CllPLW/"
-    }
-   ],
-   "title": "Jules Sheldon",
-   "acts": [
-    {
-     "name": "Jules Sheldon",
-     "kind": "unmatched",
-     "id": null,
-     "guess": false,
-     "billing": "headline"
-    }
-   ],
-   "score": null
-  },
   {
    "key": "2026-11-30-sultry-and-sample",
    "start": "2026-11-30T12:00:00+11:00",
@@ -6559,10 +5534,6 @@
     {
      "source": "sydneymusic",
      "url": "https://ticketmaster.evyy.net/c/6123356/1958987/23905?u=https%3A%2F%2Fwww.moshtix.com.au%2Fv2%2Fevent%2Flucy-gray-sydney%2F201370&partnerpropertyid=6900038&MediaPartnerPropertyId=6900038"
-    },
-    {
-     "source": "ticketmaster",
-     "url": "https://www.moshtix.com.au/v2/event/lucy-gray-sydney/201370"
     }
    ],
    "title": "Lucy Gray (NZ)",
@@ -7705,6 +6676,10 @@
     {
      "source": "sydneymusic",
      "url": "https://ticketmaster.evyy.net/c/6123356/1958987/23905?u=https%3A%2F%2Fwww.moshtix.com.au%2Fv2%2Fevent%2Fsakr%2F201631&partnerpropertyid=6900038&MediaPartnerPropertyId=6900038"
+    },
+    {
+     "source": "ticketmaster",
+     "url": "https://www.moshtix.com.au/v2/event/sakr/201631"
     }
    ],
    "title": "Sakr (UK)",
@@ -8182,6 +7157,33 @@
      "id": null,
      "guess": false,
      "billing": "support"
+    }
+   ],
+   "score": null
+  },
+  {
+   "key": "2026-12-18-thy-art-is-murder",
+   "start": "2026-12-18T20:00:00+11:00",
+   "date": "2026-12-18",
+   "time": "20:00",
+   "venue": "Crowbar",
+   "suburb": "Leichhardt",
+   "address": "345 Parramatta Rd, Leichhardt",
+   "free": false,
+   "links": [
+    {
+     "source": "sydneymusic",
+     "url": "https://tickets.oztix.com.au/outlet/event/40aeb556-282f-483e-b3f4-473c8c101ec7"
+    }
+   ],
+   "title": "Thy Art is Murder",
+   "acts": [
+    {
+     "name": "Thy Art is Murder",
+     "kind": "known",
+     "id": null,
+     "guess": false,
+     "billing": "headline"
     }
    ],
    "score": null
@@ -11709,6 +10711,10 @@
     {
      "source": "sydneymusic",
      "url": "https://ticketmaster.evyy.net/c/6123356/1958987/23905?u=https%3A%2F%2Fmoshtix.com.au%2Fv2%2Fevent%2Fbella-claxton-sydney%2F201184&partnerpropertyid=6900038&MediaPartnerPropertyId=6900038"
+    },
+    {
+     "source": "ticketmaster",
+     "url": "https://www.moshtix.com.au/v2/event/bella-claxton-sydney-/201184"
     }
    ],
    "title": "Bella Claxton",
@@ -11917,6 +10923,33 @@
      "name": "Medium Build (USA)",
      "kind": "pending",
      "id": null,
+     "guess": false,
+     "billing": "headline"
+    }
+   ],
+   "score": null
+  },
+  {
+   "key": "2027-01-23-public-image-ltd",
+   "start": "2027-01-23T20:00:00+11:00",
+   "date": "2027-01-23",
+   "time": "20:00",
+   "venue": "Enmore Theatre",
+   "suburb": "Newtown",
+   "address": "128 Enmore Rd, Newtown",
+   "free": false,
+   "links": [
+    {
+     "source": "sydneymusic",
+     "url": "https://ticketekau.pxf.io/c/6123356/1070554/13713?u=https%3A%2F%2Fpremier.ticketek.com.au%2Fshows%2Fshow.aspx%3Fsh%3DPUBIMLTD27&partnerpropertyid=6900038&MediaPartnerPropertyId=6900038"
+    }
+   ],
+   "title": "Public Image Ltd (UK)",
+   "acts": [
+    {
+     "name": "Public Image Ltd (UK)",
+     "kind": "discovery",
+     "id": "70MMkLXtue3Edj3RJhJkYp",
      "guess": false,
      "billing": "headline"
     }
@@ -18183,6 +17216,33 @@
    "score": null
   },
   {
+   "key": "2027-03-12-rules",
+   "start": "2027-03-12T19:00:00+11:00",
+   "date": "2027-03-12",
+   "time": "19:00",
+   "venue": "Oxford Art Factory",
+   "suburb": "Sydney",
+   "address": "38-46 Oxford St, Sydney",
+   "free": false,
+   "links": [
+    {
+     "source": "ticketmaster",
+     "url": "https://www.moshtix.com.au/v2/event/rules-as-soon-as-i-get-home-/202795"
+    }
+   ],
+   "title": "RULES - 'AS SOON AS I GET HOME'",
+   "acts": [
+    {
+     "name": "Rules",
+     "kind": "pending",
+     "id": null,
+     "guess": false,
+     "billing": "headline"
+    }
+   ],
+   "score": null
+  },
+  {
    "key": "2027-03-12-luca-fogale",
    "start": "2027-03-12T19:30:00+11:00",
    "date": "2027-03-12",
@@ -20394,6 +19454,10 @@
     {
      "source": "sydneymusic",
      "url": "https://ticketmaster.evyy.net/c/6123356/1965672/24024?u=https%3A%2F%2Fwww.ticketmaster.com.au%2Fevent%2F13006570DD6FCD9B&partnerpropertyid=6900038&MediaPartnerPropertyId=6900038"
+    },
+    {
+     "source": "ticketmaster",
+     "url": "https://www.ticketmaster.com.au/diana-krall-australia-new-zealand-tour-sydney-15-04-2027/event/13006570DD6FCD9B"
     }
    ],
    "title": "Diana Krall (CAN)",
@@ -20853,6 +19917,33 @@
    "acts": [
     {
      "name": "Anika (DEU)",
+     "kind": "pending",
+     "id": null,
+     "guess": false,
+     "billing": "headline"
+    }
+   ],
+   "score": null
+  },
+  {
+   "key": "2027-04-29-maddie-zahm",
+   "start": "2027-04-29T19:30:00+10:00",
+   "date": "2027-04-29",
+   "time": "19:30",
+   "venue": "Oxford Art Factory",
+   "suburb": "Sydney",
+   "address": "38-46 Oxford St, Sydney",
+   "free": false,
+   "links": [
+    {
+     "source": "ticketmaster",
+     "url": "https://www.moshtix.com.au/v2/event/maddie-zahm-everything-all-the-time-australian-tour/202834"
+    }
+   ],
+   "title": "Maddie Zahm 'Everything All The Time' Australian Tour",
+   "acts": [
+    {
+     "name": "Maddie Zahm",
      "kind": "pending",
      "id": null,
      "guess": false,
@@ -21508,6 +20599,33 @@
    "score": null
   },
   {
+   "key": "2027-05-22-reliqa",
+   "start": "2027-05-22T19:00:00+10:00",
+   "date": "2027-05-22",
+   "time": "19:00",
+   "venue": "Oxford Art Factory",
+   "suburb": "Sydney",
+   "address": "38-46 Oxford St, Sydney",
+   "free": false,
+   "links": [
+    {
+     "source": "ticketmaster",
+     "url": "https://www.moshtix.com.au/v2/event/reliqa-high-risk-thoughts-tour-sydney/202730"
+    }
+   ],
+   "title": "Reliqa | High Risk Thoughts Tour | Sydney ",
+   "acts": [
+    {
+     "name": "Reliqa",
+     "kind": "pending",
+     "id": null,
+     "guess": false,
+     "billing": "headline"
+    }
+   ],
+   "score": null
+  },
+  {
    "key": "2027-05-22-raman-negi",
    "start": "2027-05-22T19:30:00+10:00",
    "date": "2027-05-22",
@@ -21666,6 +20784,10 @@
     {
      "source": "sydneymusic",
      "url": "https://www.metrotheatre.com.au/event/baby-lasagna/"
+    },
+    {
+     "source": "ticketmaster",
+     "url": "https://www.moshtix.com.au/v2/event/baby-lasagna-end-the-party-tour-sydney/202673"
     }
    ],
    "title": "Baby Lasagna (HRV)",
@@ -21852,6 +20974,33 @@
    "acts": [
     {
      "name": "Pavlov's Dog",
+     "kind": "pending",
+     "id": null,
+     "guess": false,
+     "billing": "headline"
+    }
+   ],
+   "score": null
+  },
+  {
+   "key": "2027-07-17-leo-sayer",
+   "start": "2027-07-17T19:30:00+10:00",
+   "date": "2027-07-17",
+   "time": "19:30",
+   "venue": "State Theatre, Sydney",
+   "suburb": "Sydney",
+   "address": "49 Market Street, Sydney",
+   "free": false,
+   "links": [
+    {
+     "source": "ticketmaster",
+     "url": "https://www.ticketmaster.com.au/leo-sayer-thunder-down-underagain-2027-sydney-17-07-2027/event/13006577D212BC2F"
+    }
+   ],
+   "title": "Leo Sayer Thunder Down Under...Again! 2027 Tour",
+   "acts": [
+    {
+     "name": "Leo Sayer",
      "kind": "pending",
      "id": null,
      "guess": false,

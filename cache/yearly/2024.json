@@ -5,7 +5,7 @@
     "name": "Your Top Songs 2024",
     "desc": "The songs you played most in 2024.",
     "current_folder_id": 0,
-    "snapshot_id": "AAAAALwzZ8Ndvrckw5Kkkn8JRjtECZm5"
+    "snapshot_id": "AAAAANPl3l8EDGgPKdz8mntwCDVinla0"
   },
   "tracks": [
     {
@@ -115,7 +115,7 @@
       ],
       "album": {
         "id": "1R8kkopLT4IAxzMMkjic6X",
-        "release_date": "2007-03-12",
+        "release_date": "2007-03-09",
         "name": "Sound of Silver",
         "artists": [
           {

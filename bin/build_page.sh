@@ -103,17 +103,23 @@ cat > "$out" <<HTML
 :root {
   --bg: #fbfaf8; --fg: #1a1a18; --muted: #6b6a66; --line: #e4e1db;
   --card: #ffffff; --accent: #7a5c3e; --chip: #f0ece5;
+  --series-1: #2a78d6; --series-2: #eb6834; --series-3: #1baf7a; --series-4: #eda100;
+  --series-5: #e87ba4; --series-6: #008300; --series-7: #6250d6; --series-8: #e34948;
 }
 :root:not([data-theme="light"]) { }
 @media (prefers-color-scheme: dark) {
   :root:not([data-theme="light"]) {
     --bg: #15140f; --fg: #eceae4; --muted: #99958c; --line: #2c2a24;
     --card: #1d1b16; --accent: #c9a37a; --chip: #27251f;
+    --series-1: #3987e5; --series-2: #d95926; --series-3: #199e70; --series-4: #c98500;
+    --series-5: #d55181; --series-6: #008300; --series-7: #9085e9; --series-8: #e66767;
   }
 }
 :root[data-theme="dark"] {
   --bg: #15140f; --fg: #eceae4; --muted: #99958c; --line: #2c2a24;
   --card: #1d1b16; --accent: #c9a37a; --chip: #27251f;
+  --series-1: #3987e5; --series-2: #d95926; --series-3: #199e70; --series-4: #c98500;
+  --series-5: #d55181; --series-6: #008300; --series-7: #9085e9; --series-8: #e66767;
 }
 * { box-sizing: border-box; }
 body {
@@ -145,12 +151,12 @@ h3.subhead { font-size: 15px; margin: 28px 0 6px; }
 .bump .axis { fill: var(--muted); }
 .bump .halo { paint-order: stroke; stroke: var(--bg); stroke-width: 4px; stroke-linejoin: round; }
 .bump .wchange { stroke: var(--muted); stroke-dasharray: 3 3; stroke-width: 1; }
-.bump .ln { fill: none; stroke: var(--muted); stroke-opacity: .45; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
-.bump .pt { fill: var(--muted); fill-opacity: .55; stroke: var(--bg); stroke-width: 2; cursor: pointer; }
+.bump .ln { fill: none; stroke: var(--c, var(--muted)); stroke-opacity: .55; stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
+.bump .pt { fill: var(--c, var(--muted)); fill-opacity: .65; stroke: var(--bg); stroke-width: 2; cursor: pointer; }
 .bump .lbl { fill: var(--muted); cursor: pointer; }
 .bump .hit { fill: none; stroke: transparent; stroke-width: 14; cursor: pointer; pointer-events: stroke; }
-.bump .on .ln { stroke: var(--accent); stroke-opacity: 1; stroke-width: 2.5; }
-.bump .on .pt { fill: var(--accent); fill-opacity: 1; }
+.bump .on .ln { stroke: var(--c, var(--accent)); stroke-opacity: 1; stroke-width: 2.5; }
+.bump .on .pt { fill: var(--c, var(--accent)); fill-opacity: 1; }
 .bump .on .lbl { fill: var(--fg); font-weight: 650; }
 .bump .tip { position: absolute; pointer-events: none; background: var(--fg); color: var(--bg);
   font-size: 12px; padding: 4px 8px; border-radius: 6px; white-space: nowrap; transform: translate(-50%, -130%); }
@@ -264,10 +270,11 @@ tracks, playlist breadth and depth, a hand-kept favourites playlist, dedicated
 playlists, follows and recent releases. Updated weekly.</p>
 <div class="list" id="favs"></div>
 <div id="bumpwrap" hidden>
-<h3 class="subhead">The top 15 over time</h3>
-<p class="note">Weekly position of today's top 15. Tap a name or a line to follow
-one artist; a dashed line marks a change of weights, where positions jump for
-reasons that are not listening. Below the floor means outside the top 50.</p>
+<h3 class="subhead">The top 20 over time</h3>
+<p class="note">Weekly position of today's top 20, over the last 4 weeks. Tap a
+name or a line to follow one artist; a dashed line marks a change of weights,
+where positions jump for reasons that are not listening. Below the floor means
+outside the top 50.</p>
 <div id="bump" class="bump"></div>
 </div>
 <p class="note todo" id="unfollowed" hidden></p>
@@ -390,11 +397,24 @@ document.getElementById('favs').innerHTML = favs.map(a => {
     '<div class="meta">' + bits.join(' &middot; ') + '</div></div>' +
     '<div class="score">' + a.score + trendHtml(a.name) + '</div></div>';
 }).join('');
-// The top 15 over time: every line muted, one highlighted at a time (no
-// palette of fifteen hues). x is real time, so gaps between runs show as gaps.
+// The top 20 over time, last 4 weeks only regardless of how many runs were
+// recorded in that window. The first 8 lines get their own colour (the
+// categorical palette's safe length); the rest stay muted until hovered.
 (() => {
   if (hist.dates.length < 2) return;
-  const top = favs.slice(0, 15).map(a => a.name).filter(n => hist.ranks[n]);
+  // 4 weeks of calendar time, not the last N recorded rows: a mid-week rerun
+  // must not stretch or compress the window.
+  const latestMs = new Date(hist.dates[hist.dates.length - 1] + 'T00:00:00').getTime();
+  const cutoffMs = latestMs - 28 * 86400000;
+  const keep = hist.dates.map((d, i) => i)
+    .filter(i => new Date(hist.dates[i] + 'T00:00:00').getTime() >= cutoffMs);
+  const H2 = {
+    dates: keep.map(i => hist.dates[i]),
+    weights: keep.map(i => hist.weights[i]),
+    ranks: Object.fromEntries(Object.entries(hist.ranks).map(([n, r]) => [n, keep.map(i => r[i])]))
+  };
+  if (H2.dates.length < 2) return;
+  const top = favs.slice(0, 20).map(a => a.name).filter(n => H2.ranks[n]);
   if (!top.length) return;
   document.getElementById('bumpwrap').hidden = false;
   const box = document.getElementById('bump');
@@ -405,7 +425,7 @@ document.getElementById('favs').innerHTML = favs.map(a => {
   const W = Math.max(320, Math.round(box.clientWidth || 640));
   const narrow = W < 520;
   const H = narrow ? 300 : 340, L = 26, R = narrow ? 118 : 170, T = 10, B = 24;
-  const t = hist.dates.map(d => new Date(d + 'T00:00:00').getTime());
+  const t = H2.dates.map(d => new Date(d + 'T00:00:00').getTime());
   const t0 = t[0], t1 = t[t.length - 1];
   const X = ms => L + (t1 === t0 ? 0 : (ms - t0) / (t1 - t0)) * (W - L - R);
   const floor = 55;
@@ -421,27 +441,27 @@ document.getElementById('favs').innerHTML = favs.map(a => {
   // Date labels: first, last, and as many between as fit.
   // Date labels: the last always, then working back, any that leave 44px clear.
   const shown = [];
-  for (let i = hist.dates.length - 1; i >= 0; i--) {
+  for (let i = H2.dates.length - 1; i >= 0; i--) {
     const x = X(t[i]);
     if (shown.every(o => Math.abs(o - x) >= 44)) {
       shown.push(x);
-      g += '<text class="axis" x="' + x + '" y="' + (H - 6) + '" text-anchor="middle">' + fmt(hist.dates[i]) + '</text>';
+      g += '<text class="axis" x="' + x + '" y="' + (H - 6) + '" text-anchor="middle">' + fmt(H2.dates[i]) + '</text>';
     }
   }
-  for (let i = 1; i < hist.dates.length; i++) {
-    if (hist.weights[i] !== hist.weights[i - 1]) {
+  for (let i = 1; i < H2.dates.length; i++) {
+    if (H2.weights[i] !== H2.weights[i - 1]) {
       const xm = (X(t[i - 1]) + X(t[i])) / 2;
       g += '<line class="wchange" x1="' + xm + '" x2="' + xm + '" y1="' + T + '" y2="' + (H - B) + '"/>' +
            '<text class="axis halo" x="' + (xm - 4) + '" y="' + (H - B - 6) + '" text-anchor="end">weights changed</text>';
     }
   }
   // Labels at the right edge, nudged apart so none overlap.
-  const lastY = top.map(n => ({n, y: Y(hist.ranks[n][hist.dates.length - 1])})).sort((a, b) => a.y - b.y);
+  const lastY = top.map(n => ({n, y: Y(H2.ranks[n][H2.dates.length - 1])})).sort((a, b) => a.y - b.y);
   for (let i = 1; i < lastY.length; i++) lastY[i].y = Math.max(lastY[i].y, lastY[i - 1].y + 12);
   const labelY = Object.fromEntries(lastY.map(o => [o.n, o.y]));
   let series = '';
   top.forEach((n, k) => {
-    const r = hist.ranks[n];
+    const r = H2.ranks[n];
     let d = '', pts = '';
     r.forEach((v, i) => {
       const yy = Y(v);
@@ -449,14 +469,15 @@ document.getElementById('favs').innerHTML = favs.map(a => {
       pts += '<circle class="pt" r="4" cx="' + X(t[i]) + '" cy="' + yy + '" data-i="' + i + '"/>';
     });
     const ly = labelY[n], ry = Y(r[r.length - 1]);
-    series += '<g class="s" data-n="' + esc(n) + '">' +
+    const style = k < 8 ? ' style="--c: var(--series-' + (k + 1) + ')"' : '';
+    series += '<g class="s" data-n="' + esc(n) + '"' + style + '>' +
       '<path class="ln" d="' + d + '"/><path class="hit" d="' + d + '"/>' + pts +
       (Math.abs(ly - ry) > 1 ? '<path class="ln" d="M' + (W - R + 2) + ' ' + ry + 'L' + (W - R + 10) + ' ' + ly + '" stroke-width="1"/>' : '') +
       '<text class="lbl" x="' + (W - R + 14) + '" y="' + (ly + 4) + '">' + (k + 1) + '. ' +
         esc(narrow && n.length > 15 ? n.slice(0, 14) + '…' : n) + '</text></g>';
   });
   const VH = Math.max(H, lastY[lastY.length - 1].y + 16);
-  box.innerHTML = '<svg width="' + W + '" height="' + VH + '" viewBox="0 0 ' + W + ' ' + VH + '" role="img" aria-label="Weekly position of the top 15 artists">' +
+  box.innerHTML = '<svg width="' + W + '" height="' + VH + '" viewBox="0 0 ' + W + ' ' + VH + '" role="img" aria-label="Weekly position of the top 20 artists">' +
     g + series + '</svg><div class="tip" hidden></div>';
   const svg = box.querySelector('svg'), tip = box.querySelector('.tip');
   const focus = n => svg.querySelectorAll('g.s').forEach(el => el.classList.toggle('on', el.dataset.n === n));
@@ -470,9 +491,9 @@ document.getElementById('favs').innerHTML = favs.map(a => {
     if (!picked) focus(s ? s.dataset.n : null);
     const c = e.target.closest('circle.pt');
     if (c && s) {
-      const i = +c.dataset.i, v = hist.ranks[s.dataset.n][i];
+      const i = +c.dataset.i, v = H2.ranks[s.dataset.n][i];
       const b = box.getBoundingClientRect(), cb = c.getBoundingClientRect();
-      tip.textContent = s.dataset.n + ' · ' + fmt(hist.dates[i]) + ': ' + (v === null ? 'outside the top 50' : '#' + v);
+      tip.textContent = s.dataset.n + ' · ' + fmt(H2.dates[i]) + ': ' + (v === null ? 'outside the top 50' : '#' + v);
       tip.style.left = (cb.left + cb.width / 2 - b.left) + 'px';
       tip.style.top = (cb.top - b.top) + 'px';
       tip.hidden = false;
