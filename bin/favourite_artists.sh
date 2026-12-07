@@ -113,7 +113,7 @@ jq -n -r \
   --argjson cfg "$config" \
   --argjson min "$min_tracks" \
   --argjson taper "$favourite_taper" '
-  def norm($n; $max): if $max > 0 then (($n / $max) | sqrt) else 0 end;
+  def norm($n; $max): if $max > 0 then ($n / $max) else 0 end;
 
   ($followed | map({key: ., value: true}) | from_entries) as $fol
   | ($dedicated | map({key: ., value: true}) | from_entries) as $ded
@@ -144,7 +144,7 @@ jq -n -r \
       # rather than only read. They sum to the score.
       | {alltime: (100 * $w.alltime * norm($at; $maxall)),
          yearly: (100 * $w.yearly * norm($yr; $maxyear)),
-         top: (100 * $w.top * (if $maxtop > 0 then $t / $maxtop else 0 end)),
+         top: (100 * $w.top * norm($t; $maxtop)),
          spread: (100 * $w.spread * norm($ps; $maxspread)),
          tracks: (100 * $w.tracks * norm($pt; $maxtracks)),
          followed: (100 * $w.followed * $f),

@@ -220,7 +220,7 @@ a single 0-100 score.
 | Signal | Column | Weight | What it means |
 | --- | --- | --- | --- |
 | Yearly wraps | `yearly` | 0.40 | Their tracks across every "Your Top Songs &lt;year&gt;" playlist, each year weighted by recency. Ten years of Spotify's own measurement of what I actually played — the deepest evidence in the data, and the signal that gets my reference cases right unprompted. |
-| Top tracks | `top` | 0.20 | How many of my real top 50 tracks are theirs, fetched directly from the Web API in short-term (about four weeks) and medium-term (about six months) and blended 0.5 / 0.5, via `bin/top_tracks_artists.py`. Scored as a straight `count / max` ratio, not square-rooted like the other signals, so a strong showing counts for much more than one or two incidental tracks — this is the one signal where that wider spread is intentional. |
+| Top tracks | `top` | 0.20 | How many of my real top 50 tracks are theirs, fetched directly from the Web API in short-term (about four weeks) and medium-term (about six months) and blended 0.5 / 0.5, via `bin/top_tracks_artists.py`. Scored as a straight `count / max` ratio, same as every other count-based signal now — see "Counts are divided by the column maximum" below. |
 | Favourites playlist | `FAV` | 0.20 | Whether they are in a hand-kept favourites playlist — now just Formative Years. The one place I can tell the ranking something the data does not record. |
 | Top artists | `artists` | 0.20 | Spotify's own top 50 artists in short-term (four weeks) and medium-term (six months), each position worth (51 − rank) / 50 and the two windows blended 0.5 / 0.5. `long_term` is fetched but excluded from the blend — that reach is already `yearly`'s job, at a higher weight, so folding it in here would double-count the same long-standing favourites. Artist-level, so breadth across a catalogue and long tracks count as listening, which the per-track signals cannot see. Fetched by `bin/top_artists.py` from the Web API with `spotify_player`'s cached login, since the CLI has no top-artists key. |
 | Playlist spread | `spread` | 0.00 | How many *different* playlists hold two or more of their tracks. Off: at 0.18 it let breadth across playlists substitute for actual listening evidence. |
@@ -264,8 +264,9 @@ reads these rather than recomputing them, so it cannot disagree with the ranking
 
 The figures in the Markdown table are the raw measurements, not the scored ones. Two things they do not show:
 
-**Counts are square-rooted and divided by the column maximum** before being
-weighted, so 1 to 4 tracks moves the score far more than 46 to 49.
+**Counts are divided by the column maximum** before being weighted, linearly —
+not compressed — so the gap between the most-played artist and one with an
+incidental track or two stays wide rather than being narrowed toward it.
 
 **Credits include featured artists and remixers.** A remix of someone else's
 track counts for both of them.
@@ -290,9 +291,9 @@ something different from 54 tracks across 5 — one is an artist I keep reaching
 for in different contexts, the other is an album I dumped in once. Counting only
 tracks treats them as equal.
 
-**Counts are compressed with a square root** before scaling. 144 tracks does not
-mean 144 times the affection of one track; without compression a single
-album-length addition buries every other signal.
+**Counts scale linearly against the column maximum**, deliberately: a near-miss
+showing shouldn't score close to the top artist's, which a compressing curve
+(the square root this used to be) would have allowed.
 
 ### The Story column
 
