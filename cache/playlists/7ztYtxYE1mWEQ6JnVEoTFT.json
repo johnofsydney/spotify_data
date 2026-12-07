@@ -5,7 +5,7 @@
     "name": "Formative Years",
     "desc": "Seeded by spotify_data from formative.txt; add to it freely.",
     "current_folder_id": 0,
-    "snapshot_id": "AAAAFkRUgoH4qTlmVeOd88XaL0WuBcX6"
+    "snapshot_id": "AAAAJzd4ox+nW3+g9GAr2nk99Q3E7s2R"
   },
   "tracks": [
     {
@@ -593,6 +593,210 @@
       "duration": {
         "secs": 287,
         "nanos": 506000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "0u6JFVn0KHHlidZxNL9gVE",
+      "name": "La Grange (2005 Remaster)",
+      "artists": [
+        {
+          "id": "2AM4ilv6UzW0uMRuqKtDgN",
+          "name": "ZZ Top"
+        }
+      ],
+      "album": {
+        "id": "0DOXzXXIHrYOxUvyCsucfX",
+        "release_date": "1973-07-26",
+        "name": "Tres Hombres (Expanded 2006 Remaster)",
+        "artists": [
+          {
+            "id": "2AM4ilv6UzW0uMRuqKtDgN",
+            "name": "ZZ Top"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 230,
+        "nanos": 480000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "4IHc6SzGPnzSPuHVEPzpJc",
+      "name": "Wouldn't It Be Nice",
+      "artists": [
+        {
+          "id": "3oDbviiivRWhXwIE8hxkVV",
+          "name": "The Beach Boys"
+        }
+      ],
+      "album": {
+        "id": "2CNEkSE8TADXRT2AzcEt1b",
+        "release_date": "1966-05-16",
+        "name": "Pet Sounds",
+        "artists": [
+          {
+            "id": "3oDbviiivRWhXwIE8hxkVV",
+            "name": "The Beach Boys"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 153,
+        "nanos": 240000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "31A3oqQxDLdG9HRx45z62d",
+      "name": "I Only Want To Be With You",
+      "artists": [
+        {
+          "id": "5zaXYwewAXedKNCff45U5l",
+          "name": "Dusty Springfield"
+        }
+      ],
+      "album": {
+        "id": "2coXvs2zYk60U9Dd2hm6St",
+        "release_date": "1964-06-26",
+        "name": "Stay Awhile / I Only Want To Be With You (Expanded Edition)",
+        "artists": [
+          {
+            "id": "5zaXYwewAXedKNCff45U5l",
+            "name": "Dusty Springfield"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 158,
+        "nanos": 200000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "65aZDJQwNllPxuLPixJ4YO",
+      "name": "Fake Empire",
+      "artists": [
+        {
+          "id": "2cCUtGK9sDU2EoElnk0GNB",
+          "name": "The National"
+        }
+      ],
+      "album": {
+        "id": "3Td1c2eAXaFzU4F8QCbFbp",
+        "release_date": "2007-05-21",
+        "name": "Boxer",
+        "artists": [
+          {
+            "id": "2cCUtGK9sDU2EoElnk0GNB",
+            "name": "The National"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 205,
+        "nanos": 40000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "7LmG4gBYF7T53JVfgVVFKy",
+      "name": "Autumn Tactics",
+      "artists": [
+        {
+          "id": "5GxyeQagayzZOg4UwffQlD",
+          "name": "Chicane"
+        },
+        {
+          "id": "6UKSvQC8EQZUOKtUaj5uCj",
+          "name": "Justine Suissa"
+        }
+      ],
+      "album": {
+        "id": "43emUhd1UyqYFrOEWcx6Sr",
+        "release_date": "2013-11-22",
+        "name": "Behind The Sun (2013 Deluxe Version)",
+        "artists": [
+          {
+            "id": "5GxyeQagayzZOg4UwffQlD",
+            "name": "Chicane"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 295,
+        "nanos": 798000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "72lRA680a5ZWu0l14phseH",
+      "name": "1998 - Paul van Dyk Remix",
+      "artists": [
+        {
+          "id": "5suoHSdDiYsjikHNVdYYKe",
+          "name": "Binary Finary"
+        },
+        {
+          "id": "7wU1naftD3lNq7rNsiDvOR",
+          "name": "Paul van Dyk"
+        }
+      ],
+      "album": {
+        "id": "6yp67msJDZJIkki3TGzhmq",
+        "release_date": "1998-08-10",
+        "name": "1998",
+        "artists": [
+          {
+            "id": "5suoHSdDiYsjikHNVdYYKe",
+            "name": "Binary Finary"
+          }
+        ],
+        "typ": "single",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 210,
+        "nanos": 960000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "6Hmj7SrLRbreLVfVS7mV1S",
+      "name": "Wake Up",
+      "artists": [
+        {
+          "id": "3kjuyTCjPG1WMFCiyc5IuB",
+          "name": "Arcade Fire"
+        }
+      ],
+      "album": {
+        "id": "6ZB8qaR9JNuS0Q0bG1nbcH",
+        "release_date": "2004-06-16",
+        "name": "Funeral",
+        "artists": [
+          {
+            "id": "3kjuyTCjPG1WMFCiyc5IuB",
+            "name": "Arcade Fire"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 335,
+        "nanos": 333000000
       },
       "explicit": false
     }

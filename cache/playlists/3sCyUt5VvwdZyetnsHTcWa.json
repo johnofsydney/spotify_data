@@ -1,0 +1,96 @@
+{
+  "playlist": {
+    "id": "3sCyUt5VvwdZyetnsHTcWa",
+    "collaborative": false,
+    "name": "Centennial wedding ceremony ",
+    "desc": "",
+    "current_folder_id": 0,
+    "snapshot_id": "AAAADPxuSmEUUiMhgqDAJBZZElXeOh2m"
+  },
+  "tracks": [
+    {
+      "id": "6dGnYIeXmHdcikdzNNDMm2",
+      "name": "Here Comes The Sun - Remastered 2009",
+      "artists": [
+        {
+          "id": "3WrFJ7ztbogyGnTHbHJFl2",
+          "name": "The Beatles"
+        }
+      ],
+      "album": {
+        "id": "0ETFjACtuP2ADo6LFhL6HN",
+        "release_date": "1969-09-26",
+        "name": "Abbey Road (Remastered 2009)",
+        "artists": [
+          {
+            "id": "3WrFJ7ztbogyGnTHbHJFl2",
+            "name": "The Beatles"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 185,
+        "nanos": 733000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "2eF8pWbiivYsYRpbntYsnc",
+      "name": "Signed, Sealed, Delivered (I'm Yours)",
+      "artists": [
+        {
+          "id": "7guDJrEfX3qb6FEbdPA5qi",
+          "name": "Stevie Wonder"
+        }
+      ],
+      "album": {
+        "id": "54ootLtDyMZFr9obtWQvvO",
+        "release_date": "1970-08-07",
+        "name": "Signed, Sealed And Delivered",
+        "artists": [
+          {
+            "id": "7guDJrEfX3qb6FEbdPA5qi",
+            "name": "Stevie Wonder"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 161,
+        "nanos": 160000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "0bRXwKfigvpKZUurwqAlEh",
+      "name": "Lovely Day",
+      "artists": [
+        {
+          "id": "1ThoqLcyIYvZn7iWbj8fsj",
+          "name": "Bill Withers"
+        }
+      ],
+      "album": {
+        "id": "3QjPTUI6UcPr5m9RujkO3c",
+        "release_date": "1977-10-29",
+        "name": "Menagerie",
+        "artists": [
+          {
+            "id": "1ThoqLcyIYvZn7iWbj8fsj",
+            "name": "Bill Withers"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 257,
+        "nanos": 157000000
+      },
+      "explicit": false
+    }
+  ]
+}

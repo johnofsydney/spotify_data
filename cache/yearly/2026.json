@@ -1,0 +1,2901 @@
+{
+  "playlist": {
+    "id": "37i9dQZEVXgvuLLK4005a0",
+    "collaborative": false,
+    "name": "Your Top Songs 2026",
+    "desc": "The songs you played most this year.",
+    "current_folder_id": 0,
+    "snapshot_id": "AAAAAH6aUdgt+Kpp9xaqtHDD91lQLpZr"
+  },
+  "tracks": [
+    {
+      "id": "09SvE4RSe1Unl1Ta2Fj98N",
+      "name": "Burning",
+      "artists": [
+        {
+          "id": "06D0YfeNZgBA7XWQ79Y42R",
+          "name": "King Buffalo"
+        }
+      ],
+      "album": {
+        "id": "031668YzIc2Lxmb8FiR8d9",
+        "release_date": "2021-06-04",
+        "name": "The Burden of Restlessness",
+        "artists": [
+          {
+            "id": "06D0YfeNZgBA7XWQ79Y42R",
+            "name": "King Buffalo"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 393,
+        "nanos": 138000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "6Umu2i4UTO2qwaJr94WPEP",
+      "name": "Hökvind",
+      "artists": [
+        {
+          "id": "3g2slv6elrXxGnXqy7Q2ap",
+          "name": "Les Big Byrd"
+        }
+      ],
+      "album": {
+        "id": "4Zx9X5WpOjTQIPGrQvNhcG",
+        "release_date": "2026-06-05",
+        "name": "Ruin Everything",
+        "artists": [
+          {
+            "id": "3g2slv6elrXxGnXqy7Q2ap",
+            "name": "Les Big Byrd"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 430,
+        "nanos": 892000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "24t6UTpnYzRl3B7c2taqym",
+      "name": "Sails",
+      "artists": [
+        {
+          "id": "79z0Z8E5uY2Fc7HO4VGerm",
+          "name": "Elephant Tree"
+        }
+      ],
+      "album": {
+        "id": "12jxNALacoqTxvElnKlVDT",
+        "release_date": "2020-04-24",
+        "name": "Habits",
+        "artists": [
+          {
+            "id": "79z0Z8E5uY2Fc7HO4VGerm",
+            "name": "Elephant Tree"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 260,
+        "nanos": 729000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "7dy0R8QMstKWrzSQy3XdEE",
+      "name": "That Fair and Warlike Form",
+      "artists": [
+        {
+          "id": "58HjcrZgkKUaldPPK7BuDX",
+          "name": "Khan"
+        }
+      ],
+      "album": {
+        "id": "76RzNXl2eOR5rWGafszjlp",
+        "release_date": "2025-10-01",
+        "name": "That Fair and Warlike Form // Return to Dust",
+        "artists": [
+          {
+            "id": "58HjcrZgkKUaldPPK7BuDX",
+            "name": "Khan"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 1391,
+        "nanos": 144000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "2cNjgoSh1TBHFQIhfzRJUE",
+      "name": "Go",
+      "artists": [
+        {
+          "id": "1GhPHrq36VKCY3ucVaZCfo",
+          "name": "The Chemical Brothers"
+        },
+        {
+          "id": "3ZotbHeyVQKxQCPDJuQ4SU",
+          "name": "Q-Tip"
+        }
+      ],
+      "album": {
+        "id": "36E5LAM5D3AKnVx8s5dyc6",
+        "release_date": "2015-07-17",
+        "name": "Born In The Echoes",
+        "artists": [
+          {
+            "id": "1GhPHrq36VKCY3ucVaZCfo",
+            "name": "The Chemical Brothers"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 260,
+        "nanos": 696000000
+      },
+      "explicit": true
+    },
+    {
+      "id": "6PvS8jblxfEeHzAqmHucAc",
+      "name": "Artificial Sunlight",
+      "artists": [
+        {
+          "id": "3g2slv6elrXxGnXqy7Q2ap",
+          "name": "Les Big Byrd"
+        }
+      ],
+      "album": {
+        "id": "4Zx9X5WpOjTQIPGrQvNhcG",
+        "release_date": "2026-06-05",
+        "name": "Ruin Everything",
+        "artists": [
+          {
+            "id": "3g2slv6elrXxGnXqy7Q2ap",
+            "name": "Les Big Byrd"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 282,
+        "nanos": 875000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "2MMwMPHtBnbkCxN1BOCmhu",
+      "name": "Big Flood",
+      "artists": [
+        {
+          "id": "3g2slv6elrXxGnXqy7Q2ap",
+          "name": "Les Big Byrd"
+        }
+      ],
+      "album": {
+        "id": "4Zx9X5WpOjTQIPGrQvNhcG",
+        "release_date": "2026-06-05",
+        "name": "Ruin Everything",
+        "artists": [
+          {
+            "id": "3g2slv6elrXxGnXqy7Q2ap",
+            "name": "Les Big Byrd"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 427,
+        "nanos": 920000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "1luuL7MKriqlKyuiULYm1z",
+      "name": "Time is a killer",
+      "artists": [
+        {
+          "id": "3g2slv6elrXxGnXqy7Q2ap",
+          "name": "Les Big Byrd"
+        }
+      ],
+      "album": {
+        "id": "4Zx9X5WpOjTQIPGrQvNhcG",
+        "release_date": "2026-06-05",
+        "name": "Ruin Everything",
+        "artists": [
+          {
+            "id": "3g2slv6elrXxGnXqy7Q2ap",
+            "name": "Les Big Byrd"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 300,
+        "nanos": 117000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "0wS84KJ0rn0hfBK2yDZJRn",
+      "name": "Mouthful of Diamonds",
+      "artists": [
+        {
+          "id": "1l9d7B8W0IHy3LqWsxP2SH",
+          "name": "Phantogram"
+        }
+      ],
+      "album": {
+        "id": "26ANkY7nHVPBsnJ7Do5A0c",
+        "release_date": "2010",
+        "name": "Eyelid Movies",
+        "artists": [
+          {
+            "id": "1l9d7B8W0IHy3LqWsxP2SH",
+            "name": "Phantogram"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 253,
+        "nanos": 426000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "6IMDIzLfuvu0UBpCdNS9zX",
+      "name": "Safeless",
+      "artists": [
+        {
+          "id": "6ZWMXMg25PGVCaoYZXQSyn",
+          "name": "Papa M"
+        }
+      ],
+      "album": {
+        "id": "5zBttqP2XQyA2jCyeG4WGy",
+        "release_date": "2004",
+        "name": "Hole of Burning Alms",
+        "artists": [
+          {
+            "id": "6ZWMXMg25PGVCaoYZXQSyn",
+            "name": "Papa M"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 312,
+        "nanos": 533000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "0s6e5MBVtIQ1ppoIF1TzTb",
+      "name": "Krusty",
+      "artists": [
+        {
+          "id": "6ZWMXMg25PGVCaoYZXQSyn",
+          "name": "Papa M"
+        }
+      ],
+      "album": {
+        "id": "18fdwDbhDI18uLndzjvZDm",
+        "release_date": "2001-11-05",
+        "name": "\"Whatever, Mortal\"",
+        "artists": [
+          {
+            "id": "6ZWMXMg25PGVCaoYZXQSyn",
+            "name": "Papa M"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 234,
+        "nanos": 280000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "2uxtjavRqtmkS3WPPuQVsu",
+      "name": "Ruin Everything",
+      "artists": [
+        {
+          "id": "3g2slv6elrXxGnXqy7Q2ap",
+          "name": "Les Big Byrd"
+        }
+      ],
+      "album": {
+        "id": "4Zx9X5WpOjTQIPGrQvNhcG",
+        "release_date": "2026-06-05",
+        "name": "Ruin Everything",
+        "artists": [
+          {
+            "id": "3g2slv6elrXxGnXqy7Q2ap",
+            "name": "Les Big Byrd"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 207,
+        "nanos": 980000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "4LlLYcULcicG5zo5H5cq8C",
+      "name": "Return to Dust",
+      "artists": [
+        {
+          "id": "58HjcrZgkKUaldPPK7BuDX",
+          "name": "Khan"
+        }
+      ],
+      "album": {
+        "id": "76RzNXl2eOR5rWGafszjlp",
+        "release_date": "2025-10-01",
+        "name": "That Fair and Warlike Form // Return to Dust",
+        "artists": [
+          {
+            "id": "58HjcrZgkKUaldPPK7BuDX",
+            "name": "Khan"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 1373,
+        "nanos": 148000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "3BWQqRRyBklbYLQjyT6waU",
+      "name": "Eyes, Lungs, Arms & Mind",
+      "artists": [
+        {
+          "id": "58HjcrZgkKUaldPPK7BuDX",
+          "name": "Khan"
+        }
+      ],
+      "album": {
+        "id": "28qugPX0f8bKESOgEscAPt",
+        "release_date": "2023-02-28",
+        "name": "Creatures",
+        "artists": [
+          {
+            "id": "58HjcrZgkKUaldPPK7BuDX",
+            "name": "Khan"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 467,
+        "nanos": 423000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "6AaenV3zr7U7gDF8dmLh12",
+      "name": "Olympians",
+      "artists": [
+        {
+          "id": "6tCENAD2FBfIMyygJMeOJV",
+          "name": "Fuck Buttons"
+        }
+      ],
+      "album": {
+        "id": "7tilRUU7WANATJdxhMO3p8",
+        "release_date": "2009-10-20",
+        "name": "Tarot Sport",
+        "artists": [
+          {
+            "id": "6tCENAD2FBfIMyygJMeOJV",
+            "name": "Fuck Buttons"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 654,
+        "nanos": 840000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "1KVkzkmFBx4A8bCma6ruKA",
+      "name": "Fabienk",
+      "artists": [
+        {
+          "id": "13NmOYYfvONNZ9mn2qn8P2",
+          "name": "Angine de Poitrine"
+        }
+      ],
+      "album": {
+        "id": "3FqqIeynZXFBcyLS9FlWMo",
+        "release_date": "2026-04-03",
+        "name": "Vol.II",
+        "artists": [
+          {
+            "id": "13NmOYYfvONNZ9mn2qn8P2",
+            "name": "Angine de Poitrine"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 391,
+        "nanos": 268000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "6rIh2ETnPnBxkFYjQb83SV",
+      "name": "Centurion",
+      "artists": [
+        {
+          "id": "06D0YfeNZgBA7XWQ79Y42R",
+          "name": "King Buffalo"
+        }
+      ],
+      "album": {
+        "id": "5G71TdzImVKCnUNVMimPok",
+        "release_date": "2018-01-05",
+        "name": "Repeater",
+        "artists": [
+          {
+            "id": "06D0YfeNZgBA7XWQ79Y42R",
+            "name": "King Buffalo"
+          }
+        ],
+        "typ": "single",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 356,
+        "nanos": 824000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "4fewWInsVg26TzeaTDbfuU",
+      "name": "Am I Going Up?",
+      "artists": [
+        {
+          "id": "29Wmfm1CojrjQ3aQP0FI65",
+          "name": "All Them Witches"
+        }
+      ],
+      "album": {
+        "id": "7abGCgEyQPHebN5gDfLI2I",
+        "release_date": "2017-02-24",
+        "name": "Sleeping Through The War",
+        "artists": [
+          {
+            "id": "29Wmfm1CojrjQ3aQP0FI65",
+            "name": "All Them Witches"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 333,
+        "nanos": 933000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "0gOaJ646z6OJv4lLDpjfDt",
+      "name": "Mata Zyklek",
+      "artists": [
+        {
+          "id": "13NmOYYfvONNZ9mn2qn8P2",
+          "name": "Angine de Poitrine"
+        }
+      ],
+      "album": {
+        "id": "3FqqIeynZXFBcyLS9FlWMo",
+        "release_date": "2026-04-03",
+        "name": "Vol.II",
+        "artists": [
+          {
+            "id": "13NmOYYfvONNZ9mn2qn8P2",
+            "name": "Angine de Poitrine"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 369,
+        "nanos": 863000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "3PoQgNwbKKEb7yR9eFmQLv",
+      "name": "Nån annan dag",
+      "artists": [
+        {
+          "id": "3g2slv6elrXxGnXqy7Q2ap",
+          "name": "Les Big Byrd"
+        }
+      ],
+      "album": {
+        "id": "4Zx9X5WpOjTQIPGrQvNhcG",
+        "release_date": "2026-06-05",
+        "name": "Ruin Everything",
+        "artists": [
+          {
+            "id": "3g2slv6elrXxGnXqy7Q2ap",
+            "name": "Les Big Byrd"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 297,
+        "nanos": 145000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "3xrUSA11kllmZtsHLmyPEE",
+      "name": "Cabin Fever",
+      "artists": [
+        {
+          "id": "0l7GXb53ndWn97ul8Hpfzd",
+          "name": "Slomosa"
+        }
+      ],
+      "album": {
+        "id": "6ueXrPpJFG9aBBmMX2A6PF",
+        "release_date": "2024-09-13",
+        "name": "Tundra Rock",
+        "artists": [
+          {
+            "id": "0l7GXb53ndWn97ul8Hpfzd",
+            "name": "Slomosa"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 317,
+        "nanos": 33000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "3IX6nHfJiAwhIn3M1idiog",
+      "name": "Arundel (II)",
+      "artists": [
+        {
+          "id": "6ZWMXMg25PGVCaoYZXQSyn",
+          "name": "Papa M"
+        }
+      ],
+      "album": {
+        "id": "6wnrwbpIWkG4UF1zPj3xsE",
+        "release_date": "1999-10-25",
+        "name": "Live From A Shark Cage",
+        "artists": [
+          {
+            "id": "6ZWMXMg25PGVCaoYZXQSyn",
+            "name": "Papa M"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 276,
+        "nanos": 733000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "6lbSAmO1adMTCdcZlCf44e",
+      "name": "Panic Switch",
+      "artists": [
+        {
+          "id": "6qyi8X6MdP1lu6B1K6yh3h",
+          "name": "Silversun Pickups"
+        }
+      ],
+      "album": {
+        "id": "1FNwtjZhNUMAOnYPscYQu0",
+        "release_date": "2009-04-14",
+        "name": "Swoon",
+        "artists": [
+          {
+            "id": "6qyi8X6MdP1lu6B1K6yh3h",
+            "name": "Silversun Pickups"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 343,
+        "nanos": 906000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "55lijDD6OAjLFFUHU9tcDm",
+      "name": "WHERE IS MY HUSBAND!",
+      "artists": [
+        {
+          "id": "5KKpBU5eC2tJDzf0wmlRp2",
+          "name": "RAYE"
+        }
+      ],
+      "album": {
+        "id": "01sqwTOTrN9gaYQc1rr6Zw",
+        "release_date": "2025-09-19",
+        "name": "WHERE IS MY HUSBAND!",
+        "artists": [
+          {
+            "id": "5KKpBU5eC2tJDzf0wmlRp2",
+            "name": "RAYE"
+          }
+        ],
+        "typ": "single",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 197,
+        "nanos": 142000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "3zEN0ii6s4DHHBpnTp3RP7",
+      "name": "We Are The People",
+      "artists": [
+        {
+          "id": "67hb7towEyKvt5Z8Bx306c",
+          "name": "Empire Of The Sun"
+        }
+      ],
+      "album": {
+        "id": "5B6XfyHHYawyLkEvNvhSPh",
+        "release_date": "2008-10-03",
+        "name": "Walking On A Dream (10th Anniversary Edition)",
+        "artists": [
+          {
+            "id": "67hb7towEyKvt5Z8Bx306c",
+            "name": "Empire Of The Sun"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 267,
+        "nanos": 373000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "6DIVIH1QMt6XBX4tP9rJuR",
+      "name": "Truth Be Told",
+      "artists": [
+        {
+          "id": "0US6t3wOzabccOupxTHl2S",
+          "name": "Cam Cole"
+        }
+      ],
+      "album": {
+        "id": "3zqF73O2uKdAd9wBvjnggI",
+        "release_date": "2023-08-25",
+        "name": "Unleash",
+        "artists": [
+          {
+            "id": "0US6t3wOzabccOupxTHl2S",
+            "name": "Cam Cole"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 166,
+        "nanos": 862000000
+      },
+      "explicit": true
+    },
+    {
+      "id": "4BdA7ZtP00Dda9UWiSAn2F",
+      "name": "No Body",
+      "artists": [
+        {
+          "id": "49haq8aaaDI1pXbY1XcQaK",
+          "name": "kaeto"
+        }
+      ],
+      "album": {
+        "id": "37Oqe9dvGu7jWs19pVLGPW",
+        "release_date": "2023-10-11",
+        "name": "No Body",
+        "artists": [
+          {
+            "id": "49haq8aaaDI1pXbY1XcQaK",
+            "name": "kaeto"
+          }
+        ],
+        "typ": "single",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 162,
+        "nanos": 935000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "0C5vgiobq4raYGcJ7oHXyF",
+      "name": "Let's All Pray For This World - UNKLE Reconstruction",
+      "artists": [
+        {
+          "id": "2DS5RPK5A2GQTucYlgsQdE",
+          "name": "Perry Farrell"
+        },
+        {
+          "id": "2nszamLjZFgu3Yx77mKxuC",
+          "name": "UNKLE"
+        }
+      ],
+      "album": {
+        "id": "0Ps2OifL7PauesyoCgdhaz",
+        "release_date": "2021-01-21",
+        "name": "The Glitz; The Glamour (Remixes)",
+        "artists": [
+          {
+            "id": "2DS5RPK5A2GQTucYlgsQdE",
+            "name": "Perry Farrell"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 468,
+        "nanos": 426000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "6qlqjHmx6A1yeLbAmPxdCr",
+      "name": "Geräusche",
+      "artists": [
+        {
+          "id": "3g2slv6elrXxGnXqy7Q2ap",
+          "name": "Les Big Byrd"
+        }
+      ],
+      "album": {
+        "id": "4zuNBuG2Mzf7pBEYYXGoeU",
+        "release_date": "2018-10-12",
+        "name": "Iran Iraq IKEA",
+        "artists": [
+          {
+            "id": "3g2slv6elrXxGnXqy7Q2ap",
+            "name": "Les Big Byrd"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 363,
+        "nanos": 413000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "6FAYqp5MXvNBmnHf0oZWaK",
+      "name": "Hearts Aflame",
+      "artists": [
+        {
+          "id": "3OX4skiU9o7fxdi5Li7k5l",
+          "name": "Valley of the Sun"
+        }
+      ],
+      "album": {
+        "id": "3PxXHLkJ3ikkJKpTrxOXIn",
+        "release_date": "2011-06-09",
+        "name": "The Sayings of the Seers",
+        "artists": [
+          {
+            "id": "3OX4skiU9o7fxdi5Li7k5l",
+            "name": "Valley of the Sun"
+          }
+        ],
+        "typ": "single",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 356,
+        "nanos": 767000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "3Eco3lv0gTsnseUVMto9AP",
+      "name": "Regenerator",
+      "artists": [
+        {
+          "id": "06D0YfeNZgBA7XWQ79Y42R",
+          "name": "King Buffalo"
+        }
+      ],
+      "album": {
+        "id": "3xArGf5JGYwsFcWIo62v4w",
+        "release_date": "2022-09-02",
+        "name": "Regenerator",
+        "artists": [
+          {
+            "id": "06D0YfeNZgBA7XWQ79Y42R",
+            "name": "King Buffalo"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 577,
+        "nanos": 920000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "702bgtK1RC080O8pozq94S",
+      "name": "Wide Open",
+      "artists": [
+        {
+          "id": "1GhPHrq36VKCY3ucVaZCfo",
+          "name": "The Chemical Brothers"
+        },
+        {
+          "id": "3vbKDsSS70ZX9D2OcvbZmS",
+          "name": "Beck"
+        }
+      ],
+      "album": {
+        "id": "36E5LAM5D3AKnVx8s5dyc6",
+        "release_date": "2015-07-17",
+        "name": "Born In The Echoes",
+        "artists": [
+          {
+            "id": "1GhPHrq36VKCY3ucVaZCfo",
+            "name": "The Chemical Brothers"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 354,
+        "nanos": 603000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "12QiCYHKv7RpRzIRGdq35r",
+      "name": "Beginners Luck",
+      "artists": [
+        {
+          "id": "3g2slv6elrXxGnXqy7Q2ap",
+          "name": "Les Big Byrd"
+        }
+      ],
+      "album": {
+        "id": "4Zx9X5WpOjTQIPGrQvNhcG",
+        "release_date": "2026-06-05",
+        "name": "Ruin Everything",
+        "artists": [
+          {
+            "id": "3g2slv6elrXxGnXqy7Q2ap",
+            "name": "Les Big Byrd"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 320,
+        "nanos": 922000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "3QQPFNOqEY0UICYgz7hlZt",
+      "name": "Elevate",
+      "artists": [
+        {
+          "id": "6Q0gMZJNIebNFFaJeonc11",
+          "name": "Holy Fuck"
+        }
+      ],
+      "album": {
+        "id": "0caseEOeMZRwwNiFwkoGGs",
+        "release_date": "2026-02-04",
+        "name": "Elevate",
+        "artists": [
+          {
+            "id": "6Q0gMZJNIebNFFaJeonc11",
+            "name": "Holy Fuck"
+          }
+        ],
+        "typ": "single",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 283,
+        "nanos": 306000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "2BcWjgafmbdaq39KPsaBKc",
+      "name": "Heartwork",
+      "artists": [
+        {
+          "id": "5lhaM01nwvsMZpmPY2HVER",
+          "name": "Carcass"
+        }
+      ],
+      "album": {
+        "id": "3WUGsnZVtQyc2miaUQdLpI",
+        "release_date": "1993",
+        "name": "Heartwork (Ultimate Edition)",
+        "artists": [
+          {
+            "id": "5lhaM01nwvsMZpmPY2HVER",
+            "name": "Carcass"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 273,
+        "nanos": 160000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "1QsW7Hk8imcl1zr2AGPpuh",
+      "name": "Searchlight",
+      "artists": [
+        {
+          "id": "3g2slv6elrXxGnXqy7Q2ap",
+          "name": "Les Big Byrd"
+        }
+      ],
+      "album": {
+        "id": "4Zx9X5WpOjTQIPGrQvNhcG",
+        "release_date": "2026-06-05",
+        "name": "Ruin Everything",
+        "artists": [
+          {
+            "id": "3g2slv6elrXxGnXqy7Q2ap",
+            "name": "Les Big Byrd"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 243,
+        "nanos": 646000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "3m1JFLpKLYgMi1jf6Bu16P",
+      "name": "Let Forever Be",
+      "artists": [
+        {
+          "id": "1GhPHrq36VKCY3ucVaZCfo",
+          "name": "The Chemical Brothers"
+        },
+        {
+          "id": "6IRQd80VHepXiTXdmBzk6l",
+          "name": "Noel Gallagher"
+        }
+      ],
+      "album": {
+        "id": "1QJP73UumgERuzp3yJSXw3",
+        "release_date": "1999-01-01",
+        "name": "Surrender",
+        "artists": [
+          {
+            "id": "1GhPHrq36VKCY3ucVaZCfo",
+            "name": "The Chemical Brothers"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 236,
+        "nanos": 360000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "7qiZfU4dY1lWllzX7mPBI3",
+      "name": "Shape of You",
+      "artists": [
+        {
+          "id": "6eUKZXaKkcviH0Ku9w2n3V",
+          "name": "Ed Sheeran"
+        }
+      ],
+      "album": {
+        "id": "3T4tUhGYeRNVUGevb0wThu",
+        "release_date": "2017-03-03",
+        "name": "÷ (Deluxe)",
+        "artists": [
+          {
+            "id": "6eUKZXaKkcviH0Ku9w2n3V",
+            "name": "Ed Sheeran"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 233,
+        "nanos": 712000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "3Y9TgIaIQGe4AmRLfemSHe",
+      "name": "Deaths And Entrances",
+      "artists": [
+        {
+          "id": "6Jg3DFzPWX2VIy01oqLGkz",
+          "name": "The Clockworks"
+        }
+      ],
+      "album": {
+        "id": "2U43xiT2TtdbvDuy9cSyul",
+        "release_date": "2023-11-10",
+        "name": "Exit Strategy",
+        "artists": [
+          {
+            "id": "6Jg3DFzPWX2VIy01oqLGkz",
+            "name": "The Clockworks"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 229,
+        "nanos": 66000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "5hOPgA2uhZ1ziA3YgLXOMn",
+      "name": "Evie",
+      "artists": [
+        {
+          "id": "6Q0gMZJNIebNFFaJeonc11",
+          "name": "Holy Fuck"
+        }
+      ],
+      "album": {
+        "id": "3FfxKIk20ASEmmydSBeKvO",
+        "release_date": "2026-01-14",
+        "name": "Evie",
+        "artists": [
+          {
+            "id": "6Q0gMZJNIebNFFaJeonc11",
+            "name": "Holy Fuck"
+          }
+        ],
+        "typ": "single",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 243,
+        "nanos": 146000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "45SwD2agfyXWlW9qSJDH9t",
+      "name": "Ghost Horses",
+      "artists": [
+        {
+          "id": "1CzKORB9IN0EjPEyeKBIkf",
+          "name": "Tides From Nebula"
+        }
+      ],
+      "album": {
+        "id": "3kxzriTUAvJklocJHG7GH8",
+        "release_date": "2019-09-20",
+        "name": "From Voodoo to Zen",
+        "artists": [
+          {
+            "id": "1CzKORB9IN0EjPEyeKBIkf",
+            "name": "Tides From Nebula"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 353,
+        "nanos": 0
+      },
+      "explicit": false
+    },
+    {
+      "id": "6iDKiCR13L8Ba6bkK6cqqt",
+      "name": "Sarniezz",
+      "artists": [
+        {
+          "id": "13NmOYYfvONNZ9mn2qn8P2",
+          "name": "Angine de Poitrine"
+        }
+      ],
+      "album": {
+        "id": "3FqqIeynZXFBcyLS9FlWMo",
+        "release_date": "2026-04-03",
+        "name": "Vol.II",
+        "artists": [
+          {
+            "id": "13NmOYYfvONNZ9mn2qn8P2",
+            "name": "Angine de Poitrine"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 275,
+        "nanos": 599000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "4Q9mfsMl0uVcPRa1A5y255",
+      "name": "My Baby She Rocks",
+      "artists": [
+        {
+          "id": "69Iibc3uQ7x2vDeZxTwKCw",
+          "name": "Billy F Gibbons"
+        }
+      ],
+      "album": {
+        "id": "0HvsiuRja7BQxv15B3FZW2",
+        "release_date": "2018-09-21",
+        "name": "The Big Bad Blues",
+        "artists": [
+          {
+            "id": "69Iibc3uQ7x2vDeZxTwKCw",
+            "name": "Billy F Gibbons"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 229,
+        "nanos": 493000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "1JC6M7MLfb778D21wewlNO",
+      "name": "Monomann",
+      "artists": [
+        {
+          "id": "0l7GXb53ndWn97ul8Hpfzd",
+          "name": "Slomosa"
+        }
+      ],
+      "album": {
+        "id": "6ueXrPpJFG9aBBmMX2A6PF",
+        "release_date": "2024-09-13",
+        "name": "Tundra Rock",
+        "artists": [
+          {
+            "id": "0l7GXb53ndWn97ul8Hpfzd",
+            "name": "Slomosa"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 229,
+        "nanos": 480000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "3ZQQshqdIiEG2z9ZrFjxXo",
+      "name": "Afghansk Rev",
+      "artists": [
+        {
+          "id": "0l7GXb53ndWn97ul8Hpfzd",
+          "name": "Slomosa"
+        }
+      ],
+      "album": {
+        "id": "6ueXrPpJFG9aBBmMX2A6PF",
+        "release_date": "2024-09-13",
+        "name": "Tundra Rock",
+        "artists": [
+          {
+            "id": "0l7GXb53ndWn97ul8Hpfzd",
+            "name": "Slomosa"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 191,
+        "nanos": 133000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "291QmgURkDv4xxwV56kG5g",
+      "name": "Beloved Woman",
+      "artists": [
+        {
+          "id": "6ZWMXMg25PGVCaoYZXQSyn",
+          "name": "Papa M"
+        }
+      ],
+      "album": {
+        "id": "18fdwDbhDI18uLndzjvZDm",
+        "release_date": "2001-11-05",
+        "name": "\"Whatever, Mortal\"",
+        "artists": [
+          {
+            "id": "6ZWMXMg25PGVCaoYZXQSyn",
+            "name": "Papa M"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 206,
+        "nanos": 80000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "4m1dWJ35bqhouDrAPRJpkb",
+      "name": "Initiation",
+      "artists": [
+        {
+          "id": "2MIoyDjdxCUdnV59UqbJGk",
+          "name": "Green Lung"
+        }
+      ],
+      "album": {
+        "id": "2GKhNkbjC7jZqH2s4MDCro",
+        "release_date": "2019-03-20",
+        "name": "Woodland Rites",
+        "artists": [
+          {
+            "id": "2MIoyDjdxCUdnV59UqbJGk",
+            "name": "Green Lung"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 152,
+        "nanos": 520000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "6btyO5xS3NNWbYyNRcStQq",
+      "name": "Drunken Spree",
+      "artists": [
+        {
+          "id": "6ZWMXMg25PGVCaoYZXQSyn",
+          "name": "Papa M"
+        }
+      ],
+      "album": {
+        "id": "6wnrwbpIWkG4UF1zPj3xsE",
+        "release_date": "1999-10-25",
+        "name": "Live From A Shark Cage",
+        "artists": [
+          {
+            "id": "6ZWMXMg25PGVCaoYZXQSyn",
+            "name": "Papa M"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 545,
+        "nanos": 373000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "6S1DWP0KnS63bHC3PlGW8W",
+      "name": "Shekina - Groove Armada Terrace 2000 Remix",
+      "artists": [
+        {
+          "id": "2DS5RPK5A2GQTucYlgsQdE",
+          "name": "Perry Farrell"
+        },
+        {
+          "id": "67tgMwUfnmqzYsNAtnP6YJ",
+          "name": "Groove Armada"
+        }
+      ],
+      "album": {
+        "id": "0Ps2OifL7PauesyoCgdhaz",
+        "release_date": "2021-01-21",
+        "name": "The Glitz; The Glamour (Remixes)",
+        "artists": [
+          {
+            "id": "2DS5RPK5A2GQTucYlgsQdE",
+            "name": "Perry Farrell"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 406,
+        "nanos": 146000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "3wv1ULWumwf8N0nI0SEhEF",
+      "name": "Baby, We're Ascending",
+      "artists": [
+        {
+          "id": "0pkLgeB9j465x1QB2kRoy4",
+          "name": "HAAi"
+        },
+        {
+          "id": "7yxi31szvlbwvKq9dYOmFI",
+          "name": "Jon Hopkins"
+        }
+      ],
+      "album": {
+        "id": "78C99zbd0p19B2OmCKVbaN",
+        "release_date": "2022-05-27",
+        "name": "Baby, We're Ascending",
+        "artists": [
+          {
+            "id": "0pkLgeB9j465x1QB2kRoy4",
+            "name": "HAAi"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 387,
+        "nanos": 160000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "2m3TWZ06aY3Ue2oFmifQan",
+      "name": "Morning Song",
+      "artists": [
+        {
+          "id": "06D0YfeNZgBA7XWQ79Y42R",
+          "name": "King Buffalo"
+        }
+      ],
+      "album": {
+        "id": "4zl6emOKnCjIHd9Z1q6n8M",
+        "release_date": "2018-10-12",
+        "name": "Longing to Be the Mountain",
+        "artists": [
+          {
+            "id": "06D0YfeNZgBA7XWQ79Y42R",
+            "name": "King Buffalo"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 589,
+        "nanos": 951000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "0WkQSi9M7PZ8TVnj1o47Ud",
+      "name": "Lost In Shinagawa - Mixed",
+      "artists": [
+        {
+          "id": "3jAosRBCdrybxqTnrI4Sld",
+          "name": "PROFF"
+        }
+      ],
+      "album": {
+        "id": "3PsLUt8YlPMfNsD4ogK7r6",
+        "release_date": "2026-06-05",
+        "name": "Anjunabeats Volume 17",
+        "artists": [
+          {
+            "id": "10gzBoINW3cLJfZUka8Zoe",
+            "name": "Above & Beyond"
+          },
+          {
+            "id": "7aqysYAN8bVjQuJSo9PyqR",
+            "name": "Anjunabeats"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 414,
+        "nanos": 600000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "3l24Vnw1YbWv8UEKaZLjCE",
+      "name": "Lazy Eye",
+      "artists": [
+        {
+          "id": "6qyi8X6MdP1lu6B1K6yh3h",
+          "name": "Silversun Pickups"
+        }
+      ],
+      "album": {
+        "id": "7EGRR4WHgazThugwrMg2Y9",
+        "release_date": "2006-07-25",
+        "name": "Carnavas",
+        "artists": [
+          {
+            "id": "6qyi8X6MdP1lu6B1K6yh3h",
+            "name": "Silversun Pickups"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 354,
+        "nanos": 360000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "6wSGEzlYXVKD6kMPAbIC8n",
+      "name": "Sigil to Ruin",
+      "artists": [
+        {
+          "id": "1687IqXRdWmbRshgn194tT",
+          "name": "Elder"
+        }
+      ],
+      "album": {
+        "id": "4mfX9k6ESpTZbahuoguR42",
+        "release_date": "2026-05-29",
+        "name": "Through Zero",
+        "artists": [
+          {
+            "id": "1687IqXRdWmbRshgn194tT",
+            "name": "Elder"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 633,
+        "nanos": 626000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "0I1RX1s7wITTeR0BKVIHN4",
+      "name": "Grifter",
+      "artists": [
+        {
+          "id": "06D0YfeNZgBA7XWQ79Y42R",
+          "name": "King Buffalo"
+        }
+      ],
+      "album": {
+        "id": "031668YzIc2Lxmb8FiR8d9",
+        "release_date": "2021-06-04",
+        "name": "The Burden of Restlessness",
+        "artists": [
+          {
+            "id": "06D0YfeNZgBA7XWQ79Y42R",
+            "name": "King Buffalo"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 317,
+        "nanos": 686000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "3F0Ch612A95TgkckLG7OOR",
+      "name": "From Voodoo to Zen",
+      "artists": [
+        {
+          "id": "1CzKORB9IN0EjPEyeKBIkf",
+          "name": "Tides From Nebula"
+        }
+      ],
+      "album": {
+        "id": "3kxzriTUAvJklocJHG7GH8",
+        "release_date": "2019-09-20",
+        "name": "From Voodoo to Zen",
+        "artists": [
+          {
+            "id": "1CzKORB9IN0EjPEyeKBIkf",
+            "name": "Tides From Nebula"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 422,
+        "nanos": 0
+      },
+      "explicit": false
+    },
+    {
+      "id": "74uLEiHBeBJUOUFDnlQs3e",
+      "name": "Roadrunner",
+      "artists": [
+        {
+          "id": "6ZWMXMg25PGVCaoYZXQSyn",
+          "name": "Papa M"
+        }
+      ],
+      "album": {
+        "id": "6wnrwbpIWkG4UF1zPj3xsE",
+        "release_date": "1999-10-25",
+        "name": "Live From A Shark Cage",
+        "artists": [
+          {
+            "id": "6ZWMXMg25PGVCaoYZXQSyn",
+            "name": "Papa M"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 310,
+        "nanos": 800000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "5l2GWXxUMQmTnau2w8RiRo",
+      "name": "I Don't Wanna Know",
+      "artists": [
+        {
+          "id": "7ijTl8zn2jzAk8XuWOKTZ2",
+          "name": "GB3 AU"
+        },
+        {
+          "id": "73RfKk8YdbdXckjcMBCAd4",
+          "name": "Steve Kilbey"
+        }
+      ],
+      "album": {
+        "id": "3P8gNftzkrGEfuMn4Sn5DN",
+        "release_date": "2010-10-31",
+        "name": "Damaged/Controlled",
+        "artists": [
+          {
+            "id": "7ijTl8zn2jzAk8XuWOKTZ2",
+            "name": "GB3 AU"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 361,
+        "nanos": 560000000
+      },
+      "explicit": true
+    },
+    {
+      "id": "06l5zGRjoD7Al6zb0EXyfF",
+      "name": "Rice",
+      "artists": [
+        {
+          "id": "0l7GXb53ndWn97ul8Hpfzd",
+          "name": "Slomosa"
+        }
+      ],
+      "album": {
+        "id": "6ueXrPpJFG9aBBmMX2A6PF",
+        "release_date": "2024-09-13",
+        "name": "Tundra Rock",
+        "artists": [
+          {
+            "id": "0l7GXb53ndWn97ul8Hpfzd",
+            "name": "Slomosa"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 325,
+        "nanos": 295000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "6yNxfvmjCg0xWouHet034q",
+      "name": "Wedding Song No. 3",
+      "artists": [
+        {
+          "id": "6ZWMXMg25PGVCaoYZXQSyn",
+          "name": "Papa M"
+        }
+      ],
+      "album": {
+        "id": "5zBttqP2XQyA2jCyeG4WGy",
+        "release_date": "2004",
+        "name": "Hole of Burning Alms",
+        "artists": [
+          {
+            "id": "6ZWMXMg25PGVCaoYZXQSyn",
+            "name": "Papa M"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 345,
+        "nanos": 133000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "6HqRIbA3YRHICxH8QHHD3E",
+      "name": "Pink Holler",
+      "artists": [
+        {
+          "id": "6ZWMXMg25PGVCaoYZXQSyn",
+          "name": "Papa M"
+        }
+      ],
+      "album": {
+        "id": "6wnrwbpIWkG4UF1zPj3xsE",
+        "release_date": "1999-10-25",
+        "name": "Live From A Shark Cage",
+        "artists": [
+          {
+            "id": "6ZWMXMg25PGVCaoYZXQSyn",
+            "name": "Papa M"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 301,
+        "nanos": 373000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "0rpc7hLrZi8n1aLVwavwrp",
+      "name": "Reckoning",
+      "artists": [
+        {
+          "id": "7yxi31szvlbwvKq9dYOmFI",
+          "name": "Jon Hopkins"
+        },
+        {
+          "id": "6Xb4ezwoAQC4516kI89nWz",
+          "name": "Imogen Heap"
+        }
+      ],
+      "album": {
+        "id": "1JQ8cmqQi2Z8Fzuri3Hnlq",
+        "release_date": "2026-07-01",
+        "name": "Reckoning",
+        "artists": [
+          {
+            "id": "7yxi31szvlbwvKq9dYOmFI",
+            "name": "Jon Hopkins"
+          },
+          {
+            "id": "6Xb4ezwoAQC4516kI89nWz",
+            "name": "Imogen Heap"
+          }
+        ],
+        "typ": "single",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 349,
+        "nanos": 218000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "7oX8lGWfFioRsqTARB4vJT",
+      "name": "In My Mind's Desert",
+      "artists": [
+        {
+          "id": "0l7GXb53ndWn97ul8Hpfzd",
+          "name": "Slomosa"
+        }
+      ],
+      "album": {
+        "id": "4P0wMxlWvsilPWY5tbvVKS",
+        "release_date": "2020-08-28",
+        "name": "Slomosa",
+        "artists": [
+          {
+            "id": "0l7GXb53ndWn97ul8Hpfzd",
+            "name": "Slomosa"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 292,
+        "nanos": 731000000
+      },
+      "explicit": true
+    },
+    {
+      "id": "2y9Me04be6zHla3lLtgRdr",
+      "name": "Hebetation",
+      "artists": [
+        {
+          "id": "06D0YfeNZgBA7XWQ79Y42R",
+          "name": "King Buffalo"
+        }
+      ],
+      "album": {
+        "id": "031668YzIc2Lxmb8FiR8d9",
+        "release_date": "2021-06-04",
+        "name": "The Burden of Restlessness",
+        "artists": [
+          {
+            "id": "06D0YfeNZgBA7XWQ79Y42R",
+            "name": "King Buffalo"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 270,
+        "nanos": 927000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "6NTGbJZOj8FxFT30uYCEjp",
+      "name": "Woodland Rites",
+      "artists": [
+        {
+          "id": "2MIoyDjdxCUdnV59UqbJGk",
+          "name": "Green Lung"
+        }
+      ],
+      "album": {
+        "id": "2GKhNkbjC7jZqH2s4MDCro",
+        "release_date": "2019-03-20",
+        "name": "Woodland Rites",
+        "artists": [
+          {
+            "id": "2MIoyDjdxCUdnV59UqbJGk",
+            "name": "Green Lung"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 274,
+        "nanos": 453000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "105UzCP1C1laJEheyU2xp9",
+      "name": "Locusts",
+      "artists": [
+        {
+          "id": "06D0YfeNZgBA7XWQ79Y42R",
+          "name": "King Buffalo"
+        }
+      ],
+      "album": {
+        "id": "031668YzIc2Lxmb8FiR8d9",
+        "release_date": "2021-06-04",
+        "name": "The Burden of Restlessness",
+        "artists": [
+          {
+            "id": "06D0YfeNZgBA7XWQ79Y42R",
+            "name": "King Buffalo"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 387,
+        "nanos": 56000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "35KiiILklye1JRRctaLUb4",
+      "name": "Holocene",
+      "artists": [
+        {
+          "id": "4LEiUm1SRbFMgfqnQTwUbQ",
+          "name": "Bon Iver"
+        }
+      ],
+      "album": {
+        "id": "2LpfNj3vB5rOXfaawLcOBg",
+        "release_date": "2011-06-21",
+        "name": "Bon Iver, Bon Iver",
+        "artists": [
+          {
+            "id": "4LEiUm1SRbFMgfqnQTwUbQ",
+            "name": "Bon Iver"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 336,
+        "nanos": 613000000
+      },
+      "explicit": true
+    },
+    {
+      "id": "1BeNZQORyV0jEF2toAmrsA",
+      "name": "Don't Move",
+      "artists": [
+        {
+          "id": "1l9d7B8W0IHy3LqWsxP2SH",
+          "name": "Phantogram"
+        }
+      ],
+      "album": {
+        "id": "1O2FPFDjmyEOSTfqNuuuNG",
+        "release_date": "2011",
+        "name": "Nightlife",
+        "artists": [
+          {
+            "id": "1l9d7B8W0IHy3LqWsxP2SH",
+            "name": "Phantogram"
+          }
+        ],
+        "typ": "single",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 258,
+        "nanos": 186000000
+      },
+      "explicit": true
+    },
+    {
+      "id": "0ICjKHTaCjtE1B1LqgCk7w",
+      "name": "Buried Dreams",
+      "artists": [
+        {
+          "id": "5lhaM01nwvsMZpmPY2HVER",
+          "name": "Carcass"
+        }
+      ],
+      "album": {
+        "id": "3WUGsnZVtQyc2miaUQdLpI",
+        "release_date": "1993",
+        "name": "Heartwork (Ultimate Edition)",
+        "artists": [
+          {
+            "id": "5lhaM01nwvsMZpmPY2HVER",
+            "name": "Carcass"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 239,
+        "nanos": 613000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "32mfDs1BUQNABTEL2B4wuo",
+      "name": "Feeling Me Now",
+      "artists": [
+        {
+          "id": "0US6t3wOzabccOupxTHl2S",
+          "name": "Cam Cole"
+        }
+      ],
+      "album": {
+        "id": "4rXaJxzNjmFajJl0sbngv5",
+        "release_date": "2026-10-30",
+        "name": "Lost In Creation",
+        "artists": [
+          {
+            "id": "0US6t3wOzabccOupxTHl2S",
+            "name": "Cam Cole"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 286,
+        "nanos": 553000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "23yTIWmlDPv9HHnwwzCNks",
+      "name": "New Age Blues",
+      "artists": [
+        {
+          "id": "0US6t3wOzabccOupxTHl2S",
+          "name": "Cam Cole"
+        }
+      ],
+      "album": {
+        "id": "5kRnWFWjvpig5yzU4TsS79",
+        "release_date": "2019-11-01",
+        "name": "I See",
+        "artists": [
+          {
+            "id": "0US6t3wOzabccOupxTHl2S",
+            "name": "Cam Cole"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 257,
+        "nanos": 351000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "23hjsPthUaaexxosmWhSR9",
+      "name": "Meet Me In the City",
+      "artists": [
+        {
+          "id": "714osTgzZrkyf3SGjggpfY",
+          "name": "North Mississippi Allstars"
+        }
+      ],
+      "album": {
+        "id": "0LtuI1WTi0f7unGzV9KFr8",
+        "release_date": "2013-01-01",
+        "name": "World Boogie Is Coming",
+        "artists": [
+          {
+            "id": "714osTgzZrkyf3SGjggpfY",
+            "name": "North Mississippi Allstars"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 276,
+        "nanos": 765000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "0zAe7oUseLPmS8EP8Yqfy2",
+      "name": "Circadian Rhythm (Last Dance)",
+      "artists": [
+        {
+          "id": "6qyi8X6MdP1lu6B1K6yh3h",
+          "name": "Silversun Pickups"
+        }
+      ],
+      "album": {
+        "id": "02gH963ro23jvFuWkBds0s",
+        "release_date": "2015-09-25",
+        "name": "Better Nature",
+        "artists": [
+          {
+            "id": "6qyi8X6MdP1lu6B1K6yh3h",
+            "name": "Silversun Pickups"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 229,
+        "nanos": 13000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "2cTOee6bTauDFK1QuDS1BD",
+      "name": "What Else Is There?",
+      "artists": [
+        {
+          "id": "5nPOO9iTcrs9k6yFffPxjH",
+          "name": "Röyksopp"
+        }
+      ],
+      "album": {
+        "id": "1HkKeOklBwC1auQJ5Huwcm",
+        "release_date": "2005-06-22",
+        "name": "The Understanding",
+        "artists": [
+          {
+            "id": "5nPOO9iTcrs9k6yFffPxjH",
+            "name": "Röyksopp"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 317,
+        "nanos": 173000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "0ah8xqlKZLVN69XJVVONur",
+      "name": "Red Rocking Chair",
+      "artists": [
+        {
+          "id": "29Wmfm1CojrjQ3aQP0FI65",
+          "name": "All Them Witches"
+        }
+      ],
+      "album": {
+        "id": "7nx99MpXigxaFbx5fRpbdi",
+        "release_date": "2026-05-29",
+        "name": "House Of Mirrors",
+        "artists": [
+          {
+            "id": "29Wmfm1CojrjQ3aQP0FI65",
+            "name": "All Them Witches"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 388,
+        "nanos": 466000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "1qC9NWZZ3oGJl7x4wS6Y69",
+      "name": "Chase The Dragon",
+      "artists": [
+        {
+          "id": "602nksrzSSXE16wRC7QuhD",
+          "name": "Beasts Of Bourbon"
+        }
+      ],
+      "album": {
+        "id": "0kt5H2SuXNaCeaCOJjFPvp",
+        "release_date": "1991-01-01",
+        "name": "The Low Road",
+        "artists": [
+          {
+            "id": "602nksrzSSXE16wRC7QuhD",
+            "name": "Beasts Of Bourbon"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 221,
+        "nanos": 80000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "3AZoDPKMIwXVTEigOmC8BG",
+      "name": "Corporal Jigsore Quandary",
+      "artists": [
+        {
+          "id": "5lhaM01nwvsMZpmPY2HVER",
+          "name": "Carcass"
+        }
+      ],
+      "album": {
+        "id": "3Tl1dAwNcRO1W6lMlpx0e3",
+        "release_date": "1991",
+        "name": "Necroticism - Descanting the Insalubrious",
+        "artists": [
+          {
+            "id": "5lhaM01nwvsMZpmPY2HVER",
+            "name": "Carcass"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 348,
+        "nanos": 93000000
+      },
+      "explicit": true
+    },
+    {
+      "id": "5Nodfi0wQT9QANl0KlAo7B",
+      "name": "Black Star",
+      "artists": [
+        {
+          "id": "5lhaM01nwvsMZpmPY2HVER",
+          "name": "Carcass"
+        }
+      ],
+      "album": {
+        "id": "2l7IXtVTCBPlUqrNB1SFxe",
+        "release_date": "1996",
+        "name": "Swansong",
+        "artists": [
+          {
+            "id": "5lhaM01nwvsMZpmPY2HVER",
+            "name": "Carcass"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 208,
+        "nanos": 600000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "3Qq08meHcEtnciS6oQxXMJ",
+      "name": "No Love Lost",
+      "artists": [
+        {
+          "id": "5lhaM01nwvsMZpmPY2HVER",
+          "name": "Carcass"
+        }
+      ],
+      "album": {
+        "id": "3WUGsnZVtQyc2miaUQdLpI",
+        "release_date": "1993",
+        "name": "Heartwork (Ultimate Edition)",
+        "artists": [
+          {
+            "id": "5lhaM01nwvsMZpmPY2HVER",
+            "name": "Carcass"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 202,
+        "nanos": 613000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "4FuFWcilYbfBCe7peW45Ag",
+      "name": "Au Revoir Reservoir",
+      "artists": [
+        {
+          "id": "6qyi8X6MdP1lu6B1K6yh3h",
+          "name": "Silversun Pickups"
+        }
+      ],
+      "album": {
+        "id": "71wJ2hxdQJExW1DwxIZ5Sr",
+        "release_date": "2026-02-06",
+        "name": "Tenterhooks",
+        "artists": [
+          {
+            "id": "6qyi8X6MdP1lu6B1K6yh3h",
+            "name": "Silversun Pickups"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 201,
+        "nanos": 711000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "3QszJeuSyyZQmD9pY1tqpo",
+      "name": "I Would Die 4 U",
+      "artists": [
+        {
+          "id": "5a2EaR3hamoenG9rDuVn8j",
+          "name": "Prince"
+        }
+      ],
+      "album": {
+        "id": "2umoqwMrmjBBPeaqgYu6J9",
+        "release_date": "1984-06-25",
+        "name": "Purple Rain",
+        "artists": [
+          {
+            "id": "5a2EaR3hamoenG9rDuVn8j",
+            "name": "Prince"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 169,
+        "nanos": 666000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "55WrYzR1SHfXeeU6DJbk3Y",
+      "name": "Tush (2006 Remaster)",
+      "artists": [
+        {
+          "id": "2AM4ilv6UzW0uMRuqKtDgN",
+          "name": "ZZ Top"
+        }
+      ],
+      "album": {
+        "id": "6zxF1jfgFOkYvDywpC5BAV",
+        "release_date": "1975-04-18",
+        "name": "Fandango! (Expanded 2006 Remaster)",
+        "artists": [
+          {
+            "id": "2AM4ilv6UzW0uMRuqKtDgN",
+            "name": "ZZ Top"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 133,
+        "nanos": 973000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "0RTjFVHvqjTdpX2NawwyXI",
+      "name": "Stumble",
+      "artists": [
+        {
+          "id": "5dCuFngSPyOOnTAvrC7v2s",
+          "name": "Freddie King"
+        }
+      ],
+      "album": {
+        "id": "1Usun6ssY8Yq6GqRKWsSFz",
+        "release_date": "1969",
+        "name": "My Feeling For the Blues",
+        "artists": [
+          {
+            "id": "5dCuFngSPyOOnTAvrC7v2s",
+            "name": "Freddie King"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 216,
+        "nanos": 626000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "6rGOy7dWFadX9gZIxvC3fM",
+      "name": "Devil",
+      "artists": [
+        {
+          "id": "2FKWNmZWDBZR4dE5KX4plR",
+          "name": "Diljit Dosanjh"
+        },
+        {
+          "id": "0OS0NZnK7TGIAWx8MkWNFN",
+          "name": "Intense"
+        },
+        {
+          "id": "24ITAwyfcSHMMJGzAWnKJv",
+          "name": "HIZZY HUNDAL"
+        }
+      ],
+      "album": {
+        "id": "4ARSnCAzktqCDEKuBUBgdE",
+        "release_date": "2026-09-04",
+        "name": "I'm an Artist Bro",
+        "artists": [
+          {
+            "id": "2FKWNmZWDBZR4dE5KX4plR",
+            "name": "Diljit Dosanjh"
+          }
+        ],
+        "typ": "single",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 152,
+        "nanos": 147000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "56AYmUM4aCemu2IjIzVCov",
+      "name": "Eye of the Storm",
+      "artists": [
+        {
+          "id": "06D0YfeNZgBA7XWQ79Y42R",
+          "name": "King Buffalo"
+        }
+      ],
+      "album": {
+        "id": "4zl6emOKnCjIHd9Z1q6n8M",
+        "release_date": "2018-10-12",
+        "name": "Longing to Be the Mountain",
+        "artists": [
+          {
+            "id": "06D0YfeNZgBA7XWQ79Y42R",
+            "name": "King Buffalo"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 593,
+        "nanos": 151000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "5xcunlfaZvD9BDQsLONI7A",
+      "name": "HALCYON + ON + ON",
+      "artists": [
+        {
+          "id": "3csPCeXsj2wezyvkRFzvmV",
+          "name": "Orbital"
+        }
+      ],
+      "album": {
+        "id": "1JYyYFJSYrXMHLe7Dz1B3W",
+        "release_date": "1993-01-01",
+        "name": "Orbital 2",
+        "artists": [
+          {
+            "id": "3csPCeXsj2wezyvkRFzvmV",
+            "name": "Orbital"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 567,
+        "nanos": 106000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "6RBoCnatT3TuxbubAMrk0t",
+      "name": "to you they are birds, to me they are voices in the forest",
+      "artists": [
+        {
+          "id": "0EnDtiDrCgklr97QMJOSPv",
+          "name": "sleepmakeswaves"
+        }
+      ],
+      "album": {
+        "id": "1Yk3A2lc4x0G60HLCySfF2",
+        "release_date": "2012-01-13",
+        "name": "..and so we destroyed everything",
+        "artists": [
+          {
+            "id": "0EnDtiDrCgklr97QMJOSPv",
+            "name": "sleepmakeswaves"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 495,
+        "nanos": 573000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "4JGxZc0tsSVQx2gw7rOQSz",
+      "name": "This Time, This Place…",
+      "artists": [
+        {
+          "id": "5nPOO9iTcrs9k6yFffPxjH",
+          "name": "Röyksopp"
+        },
+        {
+          "id": "4z9AKehWvtxINEbu8aQGO6",
+          "name": "Beki Mari"
+        }
+      ],
+      "album": {
+        "id": "0C8AjuFDeY8LVpEMH3DR25",
+        "release_date": "2022-02-23",
+        "name": "This Time, This Place…",
+        "artists": [
+          {
+            "id": "5nPOO9iTcrs9k6yFffPxjH",
+            "name": "Röyksopp"
+          },
+          {
+            "id": "4z9AKehWvtxINEbu8aQGO6",
+            "name": "Beki Mari"
+          }
+        ],
+        "typ": "single",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 464,
+        "nanos": 200000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "2ork9hjrRPKE1VOZU5z65t",
+      "name": "Inept Apollo (Tom Sharkett Remix)",
+      "artists": [
+        {
+          "id": "5JWBow4ywgKNQ5HBxY8hcz",
+          "name": "Nation of Language"
+        },
+        {
+          "id": "47rgP8VpebMMXX0gE8HUst",
+          "name": "Tom Sharkett"
+        }
+      ],
+      "album": {
+        "id": "14p7mnB5if6MmAqJMCJuiq",
+        "release_date": "2026-01-28",
+        "name": "Inept Apollo (Tom Sharkett Remix)",
+        "artists": [
+          {
+            "id": "5JWBow4ywgKNQ5HBxY8hcz",
+            "name": "Nation of Language"
+          },
+          {
+            "id": "47rgP8VpebMMXX0gE8HUst",
+            "name": "Tom Sharkett"
+          }
+        ],
+        "typ": "single",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 415,
+        "nanos": 240000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "0otjzwt0gYyrwM4gzmNvOR",
+      "name": "a gaze blank and pitiless as the sun",
+      "artists": [
+        {
+          "id": "0EnDtiDrCgklr97QMJOSPv",
+          "name": "sleepmakeswaves"
+        }
+      ],
+      "album": {
+        "id": "1Yk3A2lc4x0G60HLCySfF2",
+        "release_date": "2012-01-13",
+        "name": "..and so we destroyed everything",
+        "artists": [
+          {
+            "id": "0EnDtiDrCgklr97QMJOSPv",
+            "name": "sleepmakeswaves"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 668,
+        "nanos": 320000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "5S6pz9zo8dIMOtC5PtbUhy",
+      "name": "Ulameth - endbringer",
+      "artists": [
+        {
+          "id": "7ci8p3fyqcGnhZty9f9nfT",
+          "name": "Black Sky Giant"
+        }
+      ],
+      "album": {
+        "id": "5mOB8RdtHkT7yUQYyKhO4I",
+        "release_date": "2021-01-16",
+        "name": "Planet Terror",
+        "artists": [
+          {
+            "id": "7ci8p3fyqcGnhZty9f9nfT",
+            "name": "Black Sky Giant"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 366,
+        "nanos": 0
+      },
+      "explicit": false
+    },
+    {
+      "id": "1vnwUOgz7Cw3yLC898ivwH",
+      "name": "Listen To Their No",
+      "artists": [
+        {
+          "id": "1PXHzxRDiLnjqNrRn2Xbsa",
+          "name": "Underworld"
+        }
+      ],
+      "album": {
+        "id": "5ZJlKWfvZUGVga4oQXRN8C",
+        "release_date": "2019-05-23",
+        "name": "Listen To Their No",
+        "artists": [
+          {
+            "id": "1PXHzxRDiLnjqNrRn2Xbsa",
+            "name": "Underworld"
+          }
+        ],
+        "typ": "single",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 347,
+        "nanos": 786000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "79eSyI9oEUMD0X7oODtk5E",
+      "name": "Soar",
+      "artists": [
+        {
+          "id": "53B8p4TVFXCtarwosey71M",
+          "name": "Eco"
+        }
+      ],
+      "album": {
+        "id": "2wt5Q7CWb1RlEa2rQQWlOo",
+        "release_date": "2016-10-14",
+        "name": "Wolves",
+        "artists": [
+          {
+            "id": "53B8p4TVFXCtarwosey71M",
+            "name": "Eco"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 354,
+        "nanos": 500000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "4FlQ3h3GsEZO5DpWrclUGg",
+      "name": "Red Thundra",
+      "artists": [
+        {
+          "id": "0l7GXb53ndWn97ul8Hpfzd",
+          "name": "Slomosa"
+        }
+      ],
+      "album": {
+        "id": "6ueXrPpJFG9aBBmMX2A6PF",
+        "release_date": "2024-09-13",
+        "name": "Tundra Rock",
+        "artists": [
+          {
+            "id": "0l7GXb53ndWn97ul8Hpfzd",
+            "name": "Slomosa"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 323,
+        "nanos": 585000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "4bz7uB4edifWKJXSDxwHcs",
+      "name": "Galvanize",
+      "artists": [
+        {
+          "id": "1GhPHrq36VKCY3ucVaZCfo",
+          "name": "The Chemical Brothers"
+        },
+        {
+          "id": "3ZotbHeyVQKxQCPDJuQ4SU",
+          "name": "Q-Tip"
+        }
+      ],
+      "album": {
+        "id": "715rku55lldqdw9WiEuPgi",
+        "release_date": "2005-01-01",
+        "name": "Push The Button",
+        "artists": [
+          {
+            "id": "1GhPHrq36VKCY3ucVaZCfo",
+            "name": "The Chemical Brothers"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 393,
+        "nanos": 813000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "4dePQcQTcRj4K4cHjwcC1v",
+      "name": "Let the Devil In",
+      "artists": [
+        {
+          "id": "2MIoyDjdxCUdnV59UqbJGk",
+          "name": "Green Lung"
+        }
+      ],
+      "album": {
+        "id": "2GKhNkbjC7jZqH2s4MDCro",
+        "release_date": "2019-03-20",
+        "name": "Woodland Rites",
+        "artists": [
+          {
+            "id": "2MIoyDjdxCUdnV59UqbJGk",
+            "name": "Green Lung"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 300,
+        "nanos": 226000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "7kXmJwrZGIhDaLT9sNo3ut",
+      "name": "Hey Boy Hey Girl",
+      "artists": [
+        {
+          "id": "1GhPHrq36VKCY3ucVaZCfo",
+          "name": "The Chemical Brothers"
+        }
+      ],
+      "album": {
+        "id": "1QJP73UumgERuzp3yJSXw3",
+        "release_date": "1999-01-01",
+        "name": "Surrender",
+        "artists": [
+          {
+            "id": "1GhPHrq36VKCY3ucVaZCfo",
+            "name": "The Chemical Brothers"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 290,
+        "nanos": 493000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "6att9BxBcS8KRlMoSyE7S1",
+      "name": "Horses",
+      "artists": [
+        {
+          "id": "0l7GXb53ndWn97ul8Hpfzd",
+          "name": "Slomosa"
+        }
+      ],
+      "album": {
+        "id": "4P0wMxlWvsilPWY5tbvVKS",
+        "release_date": "2020-08-28",
+        "name": "Slomosa",
+        "artists": [
+          {
+            "id": "0l7GXb53ndWn97ul8Hpfzd",
+            "name": "Slomosa"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 297,
+        "nanos": 605000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "4Ozre5rn0ZNL5ZFeXyabcS",
+      "name": "Body Language - Helsloot Remix - Mixed - January 2026",
+      "artists": [
+        {
+          "id": "20O4Ik25BbWfWBz0kZtsxX",
+          "name": "M.A.N.D.Y."
+        },
+        {
+          "id": "2CKaDZ1Yo8YnWega9IeUzB",
+          "name": "Booka Shade"
+        },
+        {
+          "id": "7KHpQdJI2UjMX6UcyWJi9g",
+          "name": "Get Physical Radio"
+        },
+        {
+          "id": "6dC41opH96WjFwWhhAxBsS",
+          "name": "Helsloot"
+        }
+      ],
+      "album": {
+        "id": "6ozz3bgzUKwSH3Wq0jk3ga",
+        "release_date": "2026-01-29",
+        "name": "Get Physical Radio by N1NJA",
+        "artists": [
+          {
+            "id": "4rEvW27dN4sTJz1D8IIoD5",
+            "name": "N1NJA"
+          },
+          {
+            "id": "7KHpQdJI2UjMX6UcyWJi9g",
+            "name": "Get Physical Radio"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 356,
+        "nanos": 1000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "5iYVEomD4pZ2ExVgAMgELE",
+      "name": "Underneath",
+      "artists": [
+        {
+          "id": "7ijTl8zn2jzAk8XuWOKTZ2",
+          "name": "GB3 AU"
+        },
+        {
+          "id": "73RfKk8YdbdXckjcMBCAd4",
+          "name": "Steve Kilbey"
+        }
+      ],
+      "album": {
+        "id": "3P8gNftzkrGEfuMn4Sn5DN",
+        "release_date": "2010-10-31",
+        "name": "Damaged/Controlled",
+        "artists": [
+          {
+            "id": "7ijTl8zn2jzAk8XuWOKTZ2",
+            "name": "GB3 AU"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 330,
+        "nanos": 120000000
+      },
+      "explicit": false
+    }
+  ],
+  "year": 2026
+}

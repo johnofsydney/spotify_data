@@ -1,5 +1,5 @@
-85x  Paul van Dyk
-79x  Dusty Springfield
+86x  Paul van Dyk
+80x  Dusty Springfield
 77x  God Is An Astronaut
 70x  The Brian Jonestown Massacre
 57x  Maserati
@@ -7,7 +7,7 @@
 53x  Spiritualized
 51x  White Lies
 50x  LCD Soundsystem
-49x  ZZ Top
+50x  ZZ Top
 48x  Maps
 46x  Black Sabbath
 45x  New Order
@@ -19,9 +19,9 @@
 36x  Long Distance Calling
 36x  Perry Farrell
 34x  Noel Gallagher's High Flying Birds
+32x  Chicane
 32x  Primal Scream
 31x  Causa Sui
-31x  Chicane
 31x  The Raveonettes
 30x  The Flaming Lips
 29x  sleepmakeswaves
@@ -31,23 +31,23 @@
 27x  65daysofstatic
 27x  Gary Numan
 27x  Junip
+27x  The National
 26x  If These Trees Could Talk
+26x  The Beach Boys
 26x  The Church
-26x  The National
 26x  The Pogues
 25x  Grandbrothers
 25x  Holy Fuck
 25x  Kelly Lee Owens
 25x  Mogwai
 25x  Shpongle
-25x  The Beach Boys
 24x  Doves
 24x  GHOSTWOMAN
 24x  Les Big Byrd
+23x  Arcade Fire
 23x  Röyksopp
 23x  The Go-Betweens
 23x  Tuber
-22x  Arcade Fire
 22x  Ride
 22x  Swervedriver
 22x  Underworld
@@ -154,6 +154,7 @@
 10x  Airbag
 10x  All Them Witches
 10x  Beasts Of Bourbon
+10x  Binary Finary
 10x  Black Mountain
 10x  Brant Bjork
 10x  Daniel Norgren
@@ -175,7 +176,6 @@
 10x  The Black Angels
 9x  A Place To Bury Strangers
 9x  All India Radio
-9x  Binary Finary
 9x  Cari Cari
 9x  Chain
 9x  Chromatics
@@ -286,9 +286,11 @@
 7x  Slomosa
 7x  Solar Fields
 7x  Somali Yacht Club
+7x  Stevie Wonder
 7x  Swan Valley Heights
 7x  Tangerine Dream
 7x  Temples
+7x  The Beatles
 7x  The Budos Band
 7x  The KVB
 7x  The Smashing Pumpkins
@@ -357,10 +359,8 @@
 6x  Snapped Ankles
 6x  Sonic Youth
 6x  Steve Martin
-6x  Stevie Wonder
 6x  Swans
 6x  The Atomic Bitchwax
-6x  The Beatles
 6x  The Crystal Method
 6x  The Go! Team
 6x  The Haunted Youth
@@ -782,6 +782,7 @@
 3x  Big Business
 3x  Bill Callahan
 3x  Bill Ryder-Jones
+3x  Bill Withers
 3x  Billy Nomates
 3x  Biosphere
 3x  Black Hill
@@ -1236,7 +1237,6 @@
 2x  Betty Harris
 2x  Big Thief
 2x  BIG|BRAVE
-2x  Bill Withers
 2x  Black Belt Eagle Scout
 2x  Black Black Black
 2x  Black Cab
@@ -1567,6 +1567,7 @@
 2x  Juno Mamba
 2x  Justice
 2x  Justin Chancellor
+2x  Justine Suissa
 2x  Jónsi
 2x  K-X-P
 2x  K:H:H:L
@@ -1574,6 +1575,7 @@
 2x  Kairon; IRSE!
 2x  Kaiser Chiefs
 2x  Kamp!
+2x  Karkara
 2x  Kasper Bjørke
 2x  Kate Bush
 2x  KAUAN
@@ -3541,7 +3543,6 @@
 1x  juns
 1x  Just Her
 1x  Justin Timberlake
-1x  Justine Suissa
 1x  Jörkk Mechenbier
 1x  Júníus Meyvant
 1x  K.D.A.P.
@@ -3562,7 +3563,6 @@
 1x  Karen Overton
 1x  Karin Park
 1x  Karine Polwart
-1x  Karkara
 1x  Karl Hector & The Malcouns
 1x  Karmen Rõivassepp
 1x  Karnivool
@@ -5067,6 +5067,7 @@
 1x  The Space Brothers
 1x  The Spencer Davis Group
 1x  The Spiral Electric
+1x  The Spyrals
 1x  The Standells
 1x  The Staple Singers
 1x  The Staves

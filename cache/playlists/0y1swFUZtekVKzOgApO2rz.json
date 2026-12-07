@@ -5,7 +5,7 @@
     "name": "BO Discover Weekly",
     "desc": "",
     "current_folder_id": 0,
-    "snapshot_id": "AAAECjgc6v8kBfcB6rm7aSkESp4jWgKD"
+    "snapshot_id": "AAAEC8zTz7y6pUlPYMZ/2Qm/rgSRT+GP"
   },
   "tracks": [
     {
@@ -28173,6 +28173,34 @@
       "duration": {
         "secs": 173,
         "nanos": 67000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "4QKL260QrG1m2bG3yZi3m5",
+      "name": "Anthropia",
+      "artists": [
+        {
+          "id": "65HUKzEat5l3QarBsct0s7",
+          "name": "Karkara"
+        }
+      ],
+      "album": {
+        "id": "5X51oDtwmbqJVzuehSjVP8",
+        "release_date": "2024-03-22",
+        "name": "All Is Dust",
+        "artists": [
+          {
+            "id": "65HUKzEat5l3QarBsct0s7",
+            "name": "Karkara"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 419,
+        "nanos": 315000000
       },
       "explicit": false
     }

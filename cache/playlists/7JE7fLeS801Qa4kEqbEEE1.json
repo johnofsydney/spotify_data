@@ -5,7 +5,7 @@
     "name": "Sparse Guitars",
     "desc": "",
     "current_folder_id": 0,
-    "snapshot_id": "AAAAIv7NTxrEl4kmSYnbAUR5WfJgw+vT"
+    "snapshot_id": "AAAAI+ENAG3B47SC0C+Pl06/KtpCbUDw"
   },
   "tracks": [
     {
@@ -879,6 +879,34 @@
         "nanos": 451000000
       },
       "explicit": true
+    },
+    {
+      "id": "0Ndvi7Y4BZps8SqtZmpISB",
+      "name": "Disguise",
+      "artists": [
+        {
+          "id": "1jCVSnyE6YOGqiKJXVRj6q",
+          "name": "The Spyrals"
+        }
+      ],
+      "album": {
+        "id": "03fO4womIgJcznyFq0Qba0",
+        "release_date": "2012-01-05",
+        "name": "The Spyrals",
+        "artists": [
+          {
+            "id": "1jCVSnyE6YOGqiKJXVRj6q",
+            "name": "The Spyrals"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 146,
+        "nanos": 760000000
+      },
+      "explicit": false
     }
   ]
 }

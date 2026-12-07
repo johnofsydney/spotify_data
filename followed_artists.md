@@ -54,6 +54,7 @@ God Is An Astronaut
 Grandbrothers
 Green Lung
 Greenleaf
+Grinderman
 HAAi
 Here Lies Man
 High On Fire
@@ -143,6 +144,7 @@ Shane MacGowan
 Silversun Pickups
 Sleep
 sleepmakeswaves
+SLIFT
 Slomosa
 Solarstone
 Spacemen 3
