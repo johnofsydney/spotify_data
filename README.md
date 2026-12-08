@@ -442,10 +442,9 @@ what it says.
 Every flagged favourite stays in `favourite_artists.json` regardless of
 score — the `select` that decides who is ranked at all includes "flagged as
 a favourite" as one of its own conditions, so an artist resting on nothing
-but the floor is never dropped, just ranked low. The page's main tables only
-show the top `PAGE_TOP` (50), so a separate "Every historical favourite"
-section lists all of them, wherever they actually sit, with how much of
-their score came from everything except the floor.
+but the floor is never dropped, just ranked low. The page's tables only show
+the top `PAGE_TOP` (50), so one resting purely on the floor is in the data but
+not on the page.
 
 ### Why these weights, and why they should change
 

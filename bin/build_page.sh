@@ -19,11 +19,6 @@ brk=$(jq -c --argjson n "$top_n" '[.artists[0:$n][] |
   {rank, score, name, points, yearly, years: .yearly_years, top, spread, tracks,
    followed, dedicated, favourite, activity, top_artists}]' "$root/favourite_artists.json")
 tuning=$(jq -c '.config.tuning // {}' "$root/favourite_artists.json")
-# Every hand-kept favourite, however far down the full list, since the top_n
-# cut above would otherwise hide one resting on nothing but the floor.
-all_favs=$(jq -c '[.artists[] | select(.favourite) |
-  {rank, score, name, other: (.score - (.points.favourite // 0) | (. * 100 | round / 100))}]
-  | sort_by(-.score)' "$root/favourite_artists.json")
 # One-line stories from bin/artist_stories.py, for the breakdown's last column.
 stories=$( [ -f "$root/artist_stories.json" ] &&
   jq -c --slurpfile f "$root/favourite_artists.json" --argjson n "$top_n" \
@@ -350,15 +345,6 @@ Tap a heading to sort by it
 and see what it measures; tap again to reverse.</p>
 <div class="tablewrap"><table class="brk" id="brk"></table></div>
 
-<section id="allfavs">
-<h2>Every historical favourite</h2>
-<p class="note">Everyone flagged in the Formative Years playlist, wherever they
-actually rank — including those with no recent evidence at all, resting only
-on the favourite floor. "From elsewhere" is what they score before that floor
-is added.</p>
-<div class="tablewrap"><table class="brk" id="allfavstable"></table></div>
-</section>
-
 <section id="clubalbums">
 <h2>$club_name: every album</h2>
 <p class="note">By decade of release. Hover or tab through a block for its count
@@ -383,7 +369,6 @@ const aiFlags = $ai_flags;
 const albumPer = $per_artist, albumCount = $album_count, albumStamp = '$generated';
 const brk = $brk;
 const clubAlbums = $club_albums;
-const allFavs = $all_favs;
 const weights = $weights;
 const tuning = $tuning;
 const stories = $stories;
@@ -837,50 +822,6 @@ render();
     '<td>' + esc(a.date || '') + '</td>' +
     '<td class="left">' + esc(a.added_by || '') + '</td></tr>').join('') + '</tbody>';
   const table = document.getElementById('clubtable');
-  const render = () => { table.innerHTML = header() + rows(sorted()); };
-  table.addEventListener('click', e => {
-    const btn = e.target.closest('button[data-key]');
-    if (!btn) return;
-    const col = columns.find(c => c.key === btn.dataset.key);
-    sort = sort.key === col.key ? {key: col.key, asc: !sort.asc} : {key: col.key, asc: !!col.asc};
-    render();
-  });
-  render();
-}
-
-{
-  const columns = [
-    {key: 'rank', label: '#', cls: 'pin r', value: a => a.rank, asc: true},
-    {key: 'name', label: 'Artist', cls: 'pin n left', value: a => a.name.toLowerCase(), asc: true},
-    {key: 'score', label: 'Score', value: a => a.score},
-    {key: 'other', label: 'From elsewhere', value: a => a.other}
-  ];
-  let sort = {key: 'score', asc: false};
-  const header = () => '<thead><tr>' + columns.map(c => {
-    const on = sort.key === c.key;
-    const arrow = on ? (sort.asc === !!c.asc ? '▾' : '▴') : '';
-    return '<th' + (c.cls ? ' class="' + c.cls + '"' : '') +
-      (on ? ' aria-sort="' + (sort.asc ? 'ascending' : 'descending') + '"' : '') +
-      '><button type="button" data-key="' + c.key + '">' +
-      (c.cls ? '' : '<span class="arrow">' + arrow + '</span>') + c.label +
-      (c.cls ? '<span class="arrow">' + arrow + '</span>' : '') + '</button></th>';
-  }).join('') + '</tr></thead>';
-  const sorted = () => {
-    const col = columns.find(c => c.key === sort.key);
-    const dir = sort.asc ? 1 : -1;
-    return allFavs.slice().sort((x, y) => {
-      const a = col.value(x), b = col.value(y);
-      if (a < b) return -dir;
-      if (a > b) return dir;
-      return x.rank - y.rank;
-    });
-  };
-  const rows = list => '<tbody>' + list.map(a =>
-    '<tr><td class="pin r">' + a.rank + '</td>' +
-    '<td class="pin n left">' + artistLink(a.name) + '</td>' +
-    '<td>' + a.score.toFixed(1) + '</td>' +
-    '<td>' + a.other.toFixed(1) + '</td></tr>').join('') + '</tbody>';
-  const table = document.getElementById('allfavstable');
   const render = () => { table.innerHTML = header() + rows(sorted()); };
   table.addEventListener('click', e => {
     const btn = e.target.closest('button[data-key]');
