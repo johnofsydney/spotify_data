@@ -35,6 +35,7 @@ python3 bin/top_artists.py
 ./bin/artist_details.sh "${ARTIST_LIMIT:-99999}"
 ./bin/sync_playlist_weights.sh
 ./bin/favourite_artists.sh
+./bin/new_bands.py
 ./bin/discover_artists.sh
 # Network, but only for the head of the discovery list. Without it the album list
 # falls back to artists I already know rather than failing the run.
@@ -46,6 +47,7 @@ python3 bin/top_artists.py
 python3 gigs/match.py || echo "GIG MATCHING FAILED - scoring with last week's matches"
 python3 gigs/score.py
 python3 gigs/calendar.py
+./bin/venue_forecast.sh
 ./bin/record_history.sh
 python3 bin/artist_stories.py
 ./bin/check_ai_artists.sh

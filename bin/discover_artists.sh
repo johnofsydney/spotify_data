@@ -32,6 +32,10 @@ played=$([ -f "$root/yearly_artists.json" ] &&
 excluded=$([ -f "$root/discover_exclude.txt" ] &&
   jq -Rn '[inputs | select(startswith("#") | not) | select(length > 0)]' "$root/discover_exclude.txt" ||
   echo '[]')
+banned=$([ -f "$root/banned_artists.txt" ] &&
+  jq -Rn '[inputs | select(startswith("#") | not) | select(length > 0)]' "$root/banned_artists.txt" ||
+  echo '[]')
+excluded=$(jq -n --argjson a "$excluded" --argjson b "$banned" '$a + $b | unique')
 
 known=$(jq -s -r '[.[].tracks[].artists[].name]' "$root"/cache/playlists/*.json |
   jq -s --slurpfile f <(jq -Rn '[inputs | select(length > 0)]' "$root/followed_artists.md") \

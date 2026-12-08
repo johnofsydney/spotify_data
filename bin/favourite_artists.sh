@@ -92,6 +92,9 @@ fav_ids=$(jq -r 'to_entries | map(select(.value.favourites)) | map(.key) | @json
 favourites=$(jq -s --argjson ids "$fav_ids" '
   [.[] | select(.playlist.id | IN($ids[])) | .tracks[].artists[].name] | unique' "$root"/cache/playlists/*.json)
 
+banned=$([ -f "$root/banned_artists.txt" ] &&
+  jq -Rn '[inputs | select(startswith("#") | not) | select(length > 0)]' "$root/banned_artists.txt" || echo '[]')
+
 dedicated=$(jq -s --argjson share "$ded_share" --argjson size "$ded_size" '
   [.[] | (.tracks | length) as $n | select($n >= $size)
        | [.tracks[].artists[].name] | group_by(.)
@@ -112,20 +115,27 @@ jq -n -r \
   --argjson w "$w" \
   --argjson cfg "$config" \
   --argjson min "$min_tracks" \
-  --argjson taper "$favourite_taper" '
+  --argjson taper "$favourite_taper" \
+  --argjson banned "$banned" '
   def norm($n; $max): if $max > 0 then ($n / $max) else 0 end;
 
   ($followed | map({key: ., value: true}) | from_entries) as $fol
   | ($dedicated | map({key: ., value: true}) | from_entries) as $ded
   | ($favourites | map({key: ., value: true}) | from_entries) as $favs
   | ([($top | keys), ($alltime | keys), ($yearly | keys), ($playlists | keys),
-      ($topart | keys), $followed, $dedicated, $favourites] | add | unique) as $names
+      ($topart | keys), $followed, $dedicated, $favourites] | add | unique
+      | map(select(IN($banned[]) | not))) as $names
   | ([$top[]] | max // 0) as $maxtop
   | ([$alltime[]] | max // 0) as $maxall
   | ([$yearly[]] | max // 0) as $maxyear
   | ([$playlists[].tracks] | max // 0) as $maxtracks
   | ([$playlists[].spread] | max // 0) as $maxspread
   | ([$activity[]] | max // 0) as $maxact
+  # favourite and the other signals can never both be maxed at once (the floor
+  # only exists where the others are silent), so the true best case is whichever
+  # is larger, not their sum. Rescaling by it keeps 100 the real ceiling instead
+  # of a number nobody can reach.
+  | ([100 * (1 - $w.favourite), 100 * $w.favourite] | max) as $ceiling
   | $names
   | map(. as $n
       | ($top[$n] // 0) as $t
@@ -157,7 +167,7 @@ jq -n -r \
       | ([$other_pts[]] | add) as $other
       | (100 * $w.favourite) as $fav_floor
       | ($fv * ([0, $fav_floor * (1 - ($other / $taper))] | max)) as $fav_pts
-      | ($other_pts + {favourite: $fav_pts}) as $pts
+      | ($other_pts + {favourite: $fav_pts} | map_values(. * 100 / $ceiling)) as $pts
       | [([$pts[]] | add), $n, $at, $t, $ps, $pt, $f, $d, $fv, $act, $yr, $yn, $pts, $ta])
   | sort_by(-.[0], (.[1] | ascii_downcase))
   | to_entries

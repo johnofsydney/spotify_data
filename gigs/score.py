@@ -63,9 +63,14 @@ def main():
 
     acts = load(os.path.join(root, "gig_acts.json"), {})
     gigs = load(os.path.join(root, "gig_listings.json"), [])
+    banned_path = os.path.join(root, "banned_artists.txt")
+    banned = {norm(line.strip()) for line in open(banned_path, encoding="utf-8")
+              if line.strip() and not line.startswith("#")} if os.path.exists(banned_path) else set()
 
     def score_act(name):
         k = norm(name)
+        if k in banned:
+            return {"name": name, "kind": "banned", "id": None, "guess": False}
         a = acts.get(k, {"kind": "pending"})
         out = {"name": name, "kind": a["kind"], "id": a.get("id"), "guess": bool(a.get("guess"))}
         if a["kind"] == "known" and k in fav:
@@ -95,6 +100,8 @@ def main():
     sections = {"new": [], "coming": [], "later": [], "nodata": []}
 
     for g in gigs:
+        if all(norm(a["name"]) in banned for a in g["acts"]):
+            continue
         scored = [score_act(a["name"]) | {"billing": a["billing"]} for a in g["acts"]]
         values = sorted([a["score"] for a in scored if "score" in a], reverse=True)
         item = {k: g[k] for k in ("key", "start", "date", "time", "venue", "suburb", "address",

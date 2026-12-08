@@ -19,6 +19,11 @@ brk=$(jq -c --argjson n "$top_n" '[.artists[0:$n][] |
   {rank, score, name, points, yearly, years: .yearly_years, top, spread, tracks,
    followed, dedicated, favourite, activity, top_artists}]' "$root/favourite_artists.json")
 tuning=$(jq -c '.config.tuning // {}' "$root/favourite_artists.json")
+# Every hand-kept favourite, however far down the full list, since the top_n
+# cut above would otherwise hide one resting on nothing but the floor.
+all_favs=$(jq -c '[.artists[] | select(.favourite) |
+  {rank, score, name, other: (.score - (.points.favourite // 0) | (. * 100 | round / 100))}]
+  | sort_by(-.score)' "$root/favourite_artists.json")
 # One-line stories from bin/artist_stories.py, for the breakdown's last column.
 stories=$( [ -f "$root/artist_stories.json" ] &&
   jq -c --slurpfile f "$root/favourite_artists.json" --argjson n "$top_n" \
@@ -44,6 +49,9 @@ gigs=$( [ -f "$root/gig_recs.json" ] && jq -c '
    nodata: [.nodata[] | {key, date, time, venue, free,
                          link: ([.links[]?.url | select(.)] | first),
                          acts: [.acts[].name]}]}' "$root/gig_recs.json" || echo 'null')
+
+venue_forecast=$([ -f "$root/venue_forecast.json" ] && jq -c '.' "$root/venue_forecast.json" || echo '[]')
+new_bands=$([ -f "$root/new_bands.json" ] && jq -c '.' "$root/new_bands.json" || echo '[]')
 
 per_artist=$(jq -r '.per_artist // 1' "$root/albums.json" 2>/dev/null || echo 1)
 album_count=$(jq -r '.count // 20' "$root/albums.json" 2>/dev/null || echo 20)
@@ -305,6 +313,23 @@ calendar.</p>
 <div id="gigs"></div>
 </section>
 
+<section id="venuesection">
+<h2>Next 7 days at watched venues</h2>
+<p class="note">Everything at Lansdowne, Factory, Crowbar and Enmore venues in
+the coming week, unscored - every gig there, not just the ones that clear the
+taste bar. Venues are listed in <code>venue_watch.txt</code>.</p>
+<div class="list" id="venuegigs"></div>
+</section>
+
+<section id="newbandsection">
+<h2>Recent deep dives</h2>
+<p class="note">Artists with no history before last year, showing up with
+real weight in this year's wrap or current listening - not a manual list,
+so an artist ages off on its own two years after it first appears. Won't
+catch a deep dive Spotify's own data hasn't registered yet.</p>
+<div class="list" id="newbands"></div>
+</section>
+
 <h2>Albums to hear in full</h2>
 <p class="note">From favourites and from the discovery list, ranked by how much I
 like the artist, how many of their top tracks the album holds, and whether it is
@@ -319,10 +344,20 @@ and anything that has had four weeks on the list.</p>
 <p class="note">How each of the top fifty earns its score. In each cell the bold
 figure is the points that signal contributes, out of the most it can give (under
 the heading), and the small figure is the raw measurement. The points add up to
-the score. Counts are square-rooted against the highest of any artist, so the
-first few tracks earn far more than the fortieth. Tap a heading to sort by it
+the score. Counts scale linearly against the highest of any artist, so a
+near-miss stays well behind the top artist rather than closing in on them.
+Tap a heading to sort by it
 and see what it measures; tap again to reverse.</p>
 <div class="tablewrap"><table class="brk" id="brk"></table></div>
+
+<section id="allfavs">
+<h2>Every historical favourite</h2>
+<p class="note">Everyone flagged in the Formative Years playlist, wherever they
+actually rank — including those with no recent evidence at all, resting only
+on the favourite floor. "From elsewhere" is what they score before that floor
+is added.</p>
+<div class="tablewrap"><table class="brk" id="allfavstable"></table></div>
+</section>
 
 <section id="clubalbums">
 <h2>$club_name: every album</h2>
@@ -341,11 +376,14 @@ order. Tap a heading to sort by it; tap again to reverse.</p>
 <script>
 const favs = $favs;
 const disc = $disc;
+const venueGigs = $venue_forecast;
+const newBands = $new_bands;
 const albumPool = $albums;
 const aiFlags = $ai_flags;
 const albumPer = $per_artist, albumCount = $album_count, albumStamp = '$generated';
 const brk = $brk;
 const clubAlbums = $club_albums;
+const allFavs = $all_favs;
 const weights = $weights;
 const tuning = $tuning;
 const stories = $stories;
@@ -547,6 +585,21 @@ document.getElementById('disc').innerHTML = disc.map(a =>
   '<div class="meta">via ' + linkList(a.from.split(', ')) + '</div></div>' +
   '<div class="score">' + a.votes + '</div></div>'
 ).join('');
+document.getElementById('newbands').innerHTML = newBands.length ? newBands.map(a =>
+  '<div class="row"><div class="rank">' + (a.rank || '-') + '</div>' +
+  '<div><div class="name">' + artistLink(a.name) + '</div>' +
+  '<div class="meta">first appeared ' + a.first_year + '</div></div>' +
+  '<div class="score">' + a.score.toFixed(1) + '</div></div>'
+).join('') : '<div class="row"><div></div><div class="meta">Nothing new in the last two years right now.</div><div></div></div>';
+
+document.getElementById('venuegigs').innerHTML = venueGigs.length ? venueGigs.map(g =>
+  '<div class="row"><div class="rank">' + esc(g.date.slice(5)) + '</div>' +
+  '<div><div class="name">' + esc(g.title) + '</div>' +
+  '<div class="meta">' + esc(g.venue) + ' &middot; ' + esc(g.time) +
+  (g.acts.length > 1 ? ' &middot; with ' + g.acts.slice(1).map(esc).join(', ') : '') + '</div></div>' +
+  '<div>' + (g.url ? '<a href="' + esc(g.url) + '">link</a>' : '') + '</div></div>'
+).join('') : '<div class="row"><div></div><div class="meta">Nothing listed at these venues in the next 7 days.</div><div></div></div>';
+
 // The pool is every eligible album, ranked. "Show me twenty others" puts the
 // ones on screen aside and recalculates from what is left, applying the same
 // one-per-artist rule as album_recs.sh. The set-aside list lives in this
@@ -784,6 +837,50 @@ render();
     '<td>' + esc(a.date || '') + '</td>' +
     '<td class="left">' + esc(a.added_by || '') + '</td></tr>').join('') + '</tbody>';
   const table = document.getElementById('clubtable');
+  const render = () => { table.innerHTML = header() + rows(sorted()); };
+  table.addEventListener('click', e => {
+    const btn = e.target.closest('button[data-key]');
+    if (!btn) return;
+    const col = columns.find(c => c.key === btn.dataset.key);
+    sort = sort.key === col.key ? {key: col.key, asc: !sort.asc} : {key: col.key, asc: !!col.asc};
+    render();
+  });
+  render();
+}
+
+{
+  const columns = [
+    {key: 'rank', label: '#', cls: 'pin r', value: a => a.rank, asc: true},
+    {key: 'name', label: 'Artist', cls: 'pin n left', value: a => a.name.toLowerCase(), asc: true},
+    {key: 'score', label: 'Score', value: a => a.score},
+    {key: 'other', label: 'From elsewhere', value: a => a.other}
+  ];
+  let sort = {key: 'score', asc: false};
+  const header = () => '<thead><tr>' + columns.map(c => {
+    const on = sort.key === c.key;
+    const arrow = on ? (sort.asc === !!c.asc ? '▾' : '▴') : '';
+    return '<th' + (c.cls ? ' class="' + c.cls + '"' : '') +
+      (on ? ' aria-sort="' + (sort.asc ? 'ascending' : 'descending') + '"' : '') +
+      '><button type="button" data-key="' + c.key + '">' +
+      (c.cls ? '' : '<span class="arrow">' + arrow + '</span>') + c.label +
+      (c.cls ? '<span class="arrow">' + arrow + '</span>' : '') + '</button></th>';
+  }).join('') + '</tr></thead>';
+  const sorted = () => {
+    const col = columns.find(c => c.key === sort.key);
+    const dir = sort.asc ? 1 : -1;
+    return allFavs.slice().sort((x, y) => {
+      const a = col.value(x), b = col.value(y);
+      if (a < b) return -dir;
+      if (a > b) return dir;
+      return x.rank - y.rank;
+    });
+  };
+  const rows = list => '<tbody>' + list.map(a =>
+    '<tr><td class="pin r">' + a.rank + '</td>' +
+    '<td class="pin n left">' + artistLink(a.name) + '</td>' +
+    '<td>' + a.score.toFixed(1) + '</td>' +
+    '<td>' + a.other.toFixed(1) + '</td></tr>').join('') + '</tbody>';
+  const table = document.getElementById('allfavstable');
   const render = () => { table.innerHTML = header() + rows(sorted()); };
   table.addEventListener('click', e => {
     const btn = e.target.closest('button[data-key]');

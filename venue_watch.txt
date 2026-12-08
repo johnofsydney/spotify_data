@@ -1,0 +1,8 @@
+# Venues for the 7-day gig forecast, independent of the taste scoring.
+# One name per line, matched as a case-insensitive substring against a
+# listing's venue field, so "Lansdowne" also catches "The Lansdowne" and
+# "Ground Floor @ The Lansdowne". Lines starting with # are ignored.
+Lansdowne
+Factory
+Crowbar
+Enmore

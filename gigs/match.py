@@ -62,7 +62,7 @@ def main():
         age = today - datetime.date.fromisoformat(rec["checked"])
         settled = rec.get("kind") == "similar" and not rec.get("guess")
         return age < (keep if settled else keep_miss)
-    budget = cfg["matching"].get("max_new_lookups", 400)
+    budget = int(os.environ.get("GIG_MAX_NEW_LOOKUPS", cfg["matching"].get("max_new_lookups", 400)))
 
     known = {}
     for path in glob.glob(os.path.join(root, "cache", "artists", "*.json")):

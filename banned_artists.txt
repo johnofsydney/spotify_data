@@ -1,0 +1,5 @@
+# Artists to keep out of every list this project produces - the favourites
+# ranking, discovery, album recommendations and gig recommendations - no
+# matter what the data says. One name per line, matched exactly (case-
+# sensitive, same as discover_exclude.txt). Lines starting with # are ignored.
+Radiohead
