@@ -329,8 +329,10 @@ taste bar. Venues are listed in <code>venue_watch.txt</code>.</p>
 <h2>Recent deep dives</h2>
 <p class="note">Artists with real recent-listening weight but next to nothing
 in any yearly wrap - not a manual list, so one drops off on its own once its
-wrap score catches up or the recent listening fades. Won't catch a deep dive
-Spotify's own data hasn't registered yet.</p>
+wrap score catches up or the recent listening fades. Ordered by that recent
+weight, not by score - the number on the left is their rank in the main
+list, on the right their score there. Won't catch a deep dive Spotify's own
+data hasn't registered yet.</p>
 <div class="list" id="newbands"></div>
 </section>
 
@@ -582,9 +584,9 @@ document.getElementById('disc').innerHTML = disc.map(a =>
 document.getElementById('newbands').innerHTML = newBands.length ? newBands.map(a =>
   '<div class="row"><div class="rank">' + (a.rank || '-') + '</div>' +
   '<div><div class="name">' + artistLink(a.name) + '</div>' +
-  '<div class="meta">first appeared ' + a.first_year + '</div></div>' +
-  '<div class="score">' + a.score.toFixed(1) + '</div></div>'
-).join('') : '<div class="row"><div></div><div class="meta">Nothing new in the last two years right now.</div><div></div></div>';
+  '<div class="meta">recent weight ' + a.recent.toFixed(2) + ' of 1</div></div>' +
+  '<div class="score">' + (a.score != null ? a.score.toFixed(1) : '-') + '</div></div>'
+).join('') : '<div class="row"><div></div><div class="meta">Nothing fits right now.</div><div></div></div>';
 
 document.getElementById('venuegigs').innerHTML = venueGigs.length ? venueGigs.map(g =>
   '<div class="row"><div class="rank">' + esc(g.date.slice(5)) + '</div>' +
