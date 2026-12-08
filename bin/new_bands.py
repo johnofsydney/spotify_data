@@ -1,9 +1,16 @@
 #!/usr/bin/env python3
-"""New/newish deep-dives: artists with no history before the last NEWISH_YEARS
-years, who show up with real, current evidence - this year's wrap or the
-current top-tracks blend. Purely derived, no manual list to maintain: an
-artist ages off on its own once its first appearance falls outside the
-window, same as the rest of the model treats recency.
+"""New/newish deep-dives: artists with real recent-listening weight but
+(almost) nothing in any "Your Top Songs <year>" wrap - the signal that
+distinguishes a brand-new interest from an established favourite is the
+wrap, not the short vs. medium/long split, which Spotify's own top-artists
+windows blur for an act played heavily over just the last couple of months.
+
+Recent weight comes from whichever of these is present: a rank in
+top_artists.json's short_term, medium_term or long_term window (Spotify's own
+measure of attention), or a count in the latest top_tracks_artists_<date>.md.
+Both can be true for an artist who has simply never charted a wrap yet,
+despite months of listening - Beasts Of Bourbon has a long_term rank but a
+yearly score of effectively zero, which is exactly this case.
 """
 
 import glob
@@ -13,68 +20,62 @@ import re
 
 root = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 OUT = os.path.join(root, "new_bands.json")
-NEWISH_YEARS = 2
-# A single incidental track registering in the top-tracks blend is not a deep
-# dive - Ed Sheeran and Prince showed up at this threshold with one track and
-# a rank past 150. This keeps the list to artists with real ranking weight.
-MIN_SCORE = 5
+YEARLY_CEILING = 2  # a yearly score below this counts as "nothing in a wrap"
+MIN_RECENT = 0.5  # roughly top-25 in a window, or 5+ in the top-tracks blend
 
 
 def main():
-    year_files = {}
-    for path in glob.glob(os.path.join(root, "cache", "yearly", "*.json")):
-        year = int(os.path.splitext(os.path.basename(path))[0])
-        year_files[year] = path
-    if not year_files:
-        print("new bands: skipped, no cache/yearly files", flush=True)
-        return
-    current_year = max(year_files)
+    yearly_path = os.path.join(root, "yearly_artists.json")
+    yearly = {name: v["score"] for name, v in json.load(open(yearly_path)).items()} \
+        if os.path.exists(yearly_path) else {}
 
-    first_seen = {}
-    for year in sorted(year_files):
-        data = json.load(open(year_files[year]))
-        for track in data.get("tracks", []):
-            for artist in track.get("artists", []):
-                name = artist["name"]
-                if name not in first_seen:
-                    first_seen[name] = year
-
-    current_wrap = {artist["name"] for track in json.load(open(year_files[current_year])).get("tracks", [])
-                     for artist in track.get("artists", [])}
+    recent = {}  # name -> best recent-weight figure, for sorting
+    top_artists_path = os.path.join(root, "top_artists.json")
+    if os.path.exists(top_artists_path):
+        windows = json.load(open(top_artists_path)).get("windows", {})
+        for window in ("short_term", "medium_term", "long_term"):
+            for a in windows.get(window, []):
+                recent[a["name"]] = max(recent.get(a["name"], 0), (51 - a["rank"]) / 50)
 
     top_files = sorted(glob.glob(os.path.join(root, "top_tracks_artists_*.md")))
-    current_top = set()
     if top_files:
         with open(top_files[-1], encoding="utf-8") as f:
             for line in f:
-                m = re.match(r"^[0-9.]+x  (.+)$", line.strip())
+                m = re.match(r"^([0-9.]+)x  (.+)$", line.strip())
                 if m:
-                    current_top.add(m.group(1))
+                    n, name = float(m.group(1)), m.group(2)
+                    recent[name] = max(recent.get(name, 0), n / 10)
 
-    fav = {}
+    fav, hand_picked = {}, set()
     fav_path = os.path.join(root, "favourite_artists.json")
     if os.path.exists(fav_path):
         for a in json.load(open(fav_path))["artists"]:
             fav[a["name"]] = {"score": a["score"], "rank": a["rank"]}
+            if a.get("favourite"):
+                hand_picked.add(a["name"])
 
-    banned_path = os.path.join(root, "banned_artists.txt")
-    banned = {line.strip() for line in open(banned_path, encoding="utf-8")
-              if line.strip() and not line.startswith("#")} if os.path.exists(banned_path) else set()
+    def names_in(filename):
+        path = os.path.join(root, filename)
+        return {line.strip() for line in open(path, encoding="utf-8")
+                if line.strip() and not line.startswith("#")} if os.path.exists(path) else set()
 
-    currently_active = current_wrap | current_top
+    # discover_exclude.txt's household-name problem is this list's problem too:
+    # an occasional play of something I obviously already know looks exactly
+    # like a genuine find without a popularity figure to tell them apart.
+    banned = names_in("banned_artists.txt") | names_in("discover_exclude.txt")
+
     out = []
-    for name in currently_active:
-        if name in banned:
+    for name, weight in recent.items():
+        if name in banned or name in hand_picked:
             continue
-        year = first_seen.get(name, current_year)  # never in a wrap: as new as it gets
-        if current_year - year >= NEWISH_YEARS:
+        if weight < MIN_RECENT:
             continue
-        score = fav.get(name, {}).get("score")
-        if not score or score < MIN_SCORE:
+        if yearly.get(name, 0) >= YEARLY_CEILING:
             continue
-        out.append({"name": name, "first_year": year, "score": score, "rank": fav.get(name, {}).get("rank")})
+        out.append({"name": name, "recent": round(weight, 3),
+                    "score": fav.get(name, {}).get("score"), "rank": fav.get(name, {}).get("rank")})
 
-    out.sort(key=lambda a: (-a["first_year"], -(a["score"] or 0)))
+    out.sort(key=lambda a: -a["recent"])
     with open(OUT, "w", encoding="utf-8") as f:
         json.dump(out, f, ensure_ascii=False, indent=1)
         f.write("\n")

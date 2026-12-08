@@ -1,110 +1,182 @@
 [
  {
   "name": "Neutral Milk Hotel",
-  "first_year": 2026,
+  "recent": 1.0,
   "score": 41.6,
   "rank": 3
  },
  {
-  "name": "Billy F Gibbons",
-  "first_year": 2026,
-  "score": 25.2,
-  "rank": 8
+  "name": "The Brian Jonestown Massacre",
+  "recent": 1.0,
+  "score": 11.1,
+  "rank": 52
+ },
+ {
+  "name": "Cari Cari",
+  "recent": 0.92,
+  "score": 24.6,
+  "rank": 10
  },
  {
   "name": "SLIFT",
-  "first_year": 2026,
+  "recent": 0.9,
   "score": 24.5,
   "rank": 11
  },
  {
-  "name": "Carcass",
-  "first_year": 2026,
-  "score": 20.7,
-  "rank": 13
- },
- {
-  "name": "GB3 AU",
-  "first_year": 2026,
-  "score": 20.1,
-  "rank": 15
+  "name": "Billy F Gibbons",
+  "recent": 0.88,
+  "score": 25.2,
+  "rank": 8
  },
  {
   "name": "Mr. Airplane Man",
-  "first_year": 2026,
+  "recent": 0.86,
   "score": 17.9,
   "rank": 19
  },
  {
-  "name": "Beasts Of Bourbon",
-  "first_year": 2026,
-  "score": 12.3,
-  "rank": 35
- },
- {
-  "name": "Phantogram",
-  "first_year": 2026,
-  "score": 11.9,
-  "rank": 36
- },
- {
   "name": "Sufjan Stevens",
-  "first_year": 2026,
+  "recent": 0.82,
   "score": 10.8,
   "rank": 57
  },
  {
+  "name": "Beasts Of Bourbon",
+  "recent": 0.82,
+  "score": 12.3,
+  "rank": 35
+ },
+ {
   "name": "Magic Shoppe",
-  "first_year": 2026,
+  "recent": 0.8,
   "score": 10.8,
   "rank": 56
  },
  {
+  "name": "Television",
+  "recent": 0.76,
+  "score": 8.4,
+  "rank": 63
+ },
+ {
+  "name": "Night Beats",
+  "recent": 0.76,
+  "score": 12.5,
+  "rank": 34
+ },
+ {
+  "name": "Traveling Wilburys",
+  "recent": 0.74,
+  "score": 8.2,
+  "rank": 64
+ },
+ {
+  "name": "Self Esteem",
+  "recent": 0.74,
+  "score": 0.7,
+  "rank": 380
+ },
+ {
+  "name": "Elliott Smith",
+  "recent": 0.7,
+  "score": 7.8,
+  "rank": 66
+ },
+ {
+  "name": "Nils Frahm",
+  "recent": 0.7,
+  "score": 7.8,
+  "rank": 67
+ },
+ {
+  "name": "Them Crooked Vultures",
+  "recent": 0.66,
+  "score": 7.3,
+  "rank": 69
+ },
+ {
+  "name": "DOPE LEMON",
+  "recent": 0.64,
+  "score": 7.1,
+  "rank": 72
+ },
+ {
+  "name": "Above & Beyond",
+  "recent": 0.64,
+  "score": 5.6,
+  "rank": 89
+ },
+ {
+  "name": "Grinderman",
+  "recent": 0.62,
+  "score": 6.9,
+  "rank": 74
+ },
+ {
+  "name": "The Beatles",
+  "recent": 0.62,
+  "score": 7.6,
+  "rank": 68
+ },
+ {
+  "name": "The Postal Service",
+  "recent": 0.6,
+  "score": 6.7,
+  "rank": 77
+ },
+ {
   "name": "Bon Iver",
-  "first_year": 2026,
+  "recent": 0.6,
   "score": 9.9,
   "rank": 59
  },
  {
-  "name": "Steve Kilbey",
-  "first_year": 2026,
-  "score": 9.9,
-  "rank": 60
+  "name": "Michael Jackson",
+  "recent": 0.58,
+  "score": 6.4,
+  "rank": 78
  },
  {
-  "name": "Sasquatch",
-  "first_year": 2026,
-  "score": 7.9,
-  "rank": 65
+  "name": "The Warlocks",
+  "recent": 0.56,
+  "score": 6.2,
+  "rank": 79
  },
  {
-  "name": "Silversun Pickups",
-  "first_year": 2026,
+  "name": "Causa Sui",
+  "recent": 0.56,
+  "score": 8.6,
+  "rank": 62
+ },
+ {
+  "name": "Roger Waters",
+  "recent": 0.54,
   "score": 6,
-  "rank": 80
+  "rank": 81
  },
  {
-  "name": "Black Lung",
-  "first_year": 2026,
-  "score": 5.7,
-  "rank": 87
+  "name": "Estiva",
+  "recent": 0.54,
+  "score": 0.8,
+  "rank": 342
  },
  {
-  "name": "The Confederate Dead",
-  "first_year": 2026,
-  "score": 5.5,
-  "rank": 91
+  "name": "Slumberhaze",
+  "recent": 0.52,
+  "score": 5.8,
+  "rank": 85
  },
  {
-  "name": "Room Service",
-  "first_year": 2026,
-  "score": 5.3,
-  "rank": 94
+  "name": "The Kings Of Frog Island",
+  "recent": 0.52,
+  "score": 5.8,
+  "rank": 86
  },
  {
-  "name": "Khan",
-  "first_year": 2025,
-  "score": 15.5,
-  "rank": 24
+  "name": "Colourbox",
+  "recent": 0.5,
+  "score": 5.6,
+  "rank": 90
  }
 ]

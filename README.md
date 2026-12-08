@@ -567,16 +567,26 @@ fix, one name per line, maintained by hand.
 
 ### Recent deep dives
 
-`bin/new_bands.py` builds `new_bands.json`: artists whose earliest appearance
-in any "Your Top Songs &lt;year&gt;" wrap (2016 onward) falls within the last
-`NEWISH_YEARS` (2), or who have never been in a wrap at all, provided they
-show real current weight - a nonzero favourite score of at least `MIN_SCORE`
-(5), built from this year's wrap or the current top-tracks blend. It is
-derived, not maintained: nothing is added or removed by hand, and an artist
-ages off on its own once its first appearance falls outside the window. The
-cost of that is the flip side of the benefit - it can only see what Spotify's
-own data has registered, so a deep dive from the last few weeks that hasn't
-yet shown up in a wrap or the top-tracks blend won't appear here yet.
+`bin/new_bands.py` builds `new_bands.json`: artists with real recent-listening
+weight but next to nothing in any "Your Top Songs &lt;year&gt;" wrap
+(`yearly` score below `YEARLY_CEILING`, 2) - the wrap, not the short/medium/
+long split, is what tells a brand-new interest apart from an established one,
+since Spotify's own top-artists windows blur for an act played hard over just
+the last couple of months. "Recent weight" is a rank in any of
+`top_artists.json`'s three windows, or a count in the latest
+`top_tracks_artists_<date>.md`, needing at least `MIN_RECENT` (0.5, roughly
+top-25 in a window). Artists already flagged in the favourites playlist, and
+anything in `banned_artists.txt` or `discover_exclude.txt`, are excluded -
+the latter for the same reason it exists for discovery: a household name
+played once looks exactly like a genuine find without a popularity figure
+to tell them apart, so add a name there if one slips through.
+
+It is derived, not maintained: nothing is added or removed by hand, and an
+artist drops off on its own once its yearly score catches up or its recent
+weight fades. The cost of that is the flip side of the benefit - it can only
+see what Spotify's own data has registered, so a deep dive from the last few
+weeks that hasn't yet shown up in a top-artists window or the top-tracks
+blend won't appear here yet.
 
 ### 7-day venue forecast
 
