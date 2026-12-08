@@ -3385,6 +3385,26 @@
  },
  {
   "source": "ticketmaster",
+  "source_id": "ZFwVzcymWZ17FdGw",
+  "start": "2027-02-27T20:00:00+11:00",
+  "date": "2027-02-27",
+  "time": "20:00",
+  "venue": "Selina's at Coogee Bay Hotel",
+  "venue_id": "KovZ917AcQJ",
+  "address": "253 Coogee Bay Rd, Coogee",
+  "suburb": "Coogee",
+  "acts": [
+   {
+    "name": "James Reyne",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.moshtix.com.au/v2/event/james-reyne/203332",
+  "free": false,
+  "title": "JAMES REYNE"
+ },
+ {
+  "source": "ticketmaster",
   "source_id": "ZFwVzcymWZ17Fvb_",
   "start": "2027-02-27T23:00:00+11:00",
   "date": "2027-02-27",
@@ -3915,9 +3935,9 @@
     "billing": "headline"
    }
   ],
-  "url": "https://www.ticketmaster.com.au/lise-sarahs-disco-club-summer-festival-darling-harbour-13-03-2027/event/1300657BA363BD8F",
+  "url": "https://www.ticketmaster.com.au/lise-sarahs-disco-club-march-2027-darling-harbour-13-03-2027/event/1300657BA363BD8F",
   "free": false,
-  "title": "Lise & Sarah's DISCO CLUB Summer Festival"
+  "title": "Lise & Sarah's DISCO CLUB: March 2027"
  },
  {
   "source": "ticketmaster",
@@ -4226,6 +4246,26 @@
   "url": "https://www.moshtix.com.au/v2/event/el-plan-de-la-mariposa-australia-tour-2027/201914",
   "free": false,
   "title": "El Plan de la Mariposa – Australia Tour 2027"
+ },
+ {
+  "source": "ticketmaster",
+  "source_id": "ZFwVzcymWZ17Feuk",
+  "start": "2027-03-20T19:00:00+11:00",
+  "date": "2027-03-20",
+  "time": "19:00",
+  "venue": "Metro Theatre",
+  "venue_id": "KovZpafHUe",
+  "address": "624 George Street, Sydney",
+  "suburb": "Sydney",
+  "acts": [
+   {
+    "name": "Heists",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.moshtix.com.au/v2/event/heists-hell-i-made-australian-tour-2027-sydney/202346",
+  "free": false,
+  "title": "HEISTS - HELL I MADE AUSTRALIAN TOUR 2027 - SYDNEY"
  },
  {
   "source": "ticketmaster",
@@ -4629,6 +4669,26 @@
  },
  {
   "source": "ticketmaster",
+  "source_id": "ZFwVzcymWZ17FduN",
+  "start": "2027-04-10T19:00:00+10:00",
+  "date": "2027-04-10",
+  "time": "19:00",
+  "venue": "Bootleggers",
+  "venue_id": "KovZ917AV_A",
+  "address": "283/285 King St, Newtown",
+  "suburb": "Newtown",
+  "acts": [
+   {
+    "name": "Portair",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.moshtix.com.au/v2/event/portair-gathering-dust-tour-sydney/203363",
+  "free": false,
+  "title": "Portair | Gathering Dust Tour | Sydney"
+ },
+ {
+  "source": "ticketmaster",
   "source_id": "ZFwVzcymWZ17FdAy",
   "start": "2027-04-10T19:30:00+10:00",
   "date": "2027-04-10",
@@ -4953,6 +5013,26 @@
  },
  {
   "source": "ticketmaster",
+  "source_id": "ZFwVzcymWZ17Fd7f",
+  "start": "2027-05-12T19:30:00+10:00",
+  "date": "2027-05-12",
+  "time": "19:30",
+  "venue": "Manning Bar",
+  "venue_id": "KovZpaoZVe",
+  "address": "Manning Rd, Camperdown",
+  "suburb": "Camperdown",
+  "acts": [
+   {
+    "name": "Royal Crown Revue",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.moshtix.com.au/v2/event/royal-crown-revue-royal-crown-revue-meets-gunhild-carling-australia-2027-tour/203114",
+  "free": false,
+  "title": "Royal Crown Revue Royal Crown Revue Meets Gunhild Carling Australia 2027 Tour"
+ },
+ {
+  "source": "ticketmaster",
   "source_id": "ZFwVzcymWZ17FdZK",
   "start": "2027-05-14T19:00:00+10:00",
   "date": "2027-05-14",
@@ -5210,6 +5290,26 @@
   "url": "https://www.moshtix.com.au/v2/event/crush40-speed-of-sound-world-tour/196569",
   "free": false,
   "title": "Crush40: Speed of Sound World Tour"
+ },
+ {
+  "source": "ticketmaster",
+  "source_id": "1AKZkpdGkdCXLaH",
+  "start": "2027-09-10T20:00:00+10:00",
+  "date": "2027-09-10",
+  "time": "20:00",
+  "venue": "State Theatre, Sydney",
+  "venue_id": "KovZpa8Qie",
+  "address": "49 Market Street, Sydney",
+  "suburb": "Sydney",
+  "acts": [
+   {
+    "name": "Elvis Orchestrated - An American Trilogy",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.ticketmaster.com.au/elvis-orchestrated-an-american-trilogy-sydney-10-09-2027/event/13006583CEF9F27C",
+  "free": false,
+  "title": "Elvis Orchestrated - An American Trilogy"
  },
  {
   "source": "ticketmaster",

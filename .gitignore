@@ -11,6 +11,7 @@ cache/discover/
 *.tmp
 .DS_Store
 .refresh.log
+.gig_trickle.log
 
 # Raw source pages, kept locally for re-parsing; large and refetched weekly.
 cache/gigs/raw/

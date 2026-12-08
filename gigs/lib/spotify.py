@@ -30,7 +30,16 @@ def call(*args):
         except subprocess.TimeoutExpired:
             raise SpotifyError(f"spotify_player {' '.join(args)}: timed out after 60s")
         if p.returncode == 0:
-            return json.loads(p.stdout) if p.stdout.strip() else None
+            if not p.stdout.strip():
+                return None
+            try:
+                # strict=False: spotify_player has put a raw control character
+                # (seen once: a literal newline) inside a string value before,
+                # which is otherwise well-formed JSON the standard loader
+                # refuses outright.
+                return json.loads(p.stdout, strict=False)
+            except json.JSONDecodeError as e:
+                raise SpotifyError(f"spotify_player {' '.join(args)}: malformed JSON output ({e})")
         transient = "429" in p.stderr or "json parse error" in p.stderr or "error sending request" in p.stderr
         if transient and attempt < retries:
             print(f"spotify: transient error, waiting {wait}s (retry {attempt + 1} of {retries}): {p.stderr.strip()}",

@@ -168,7 +168,8 @@ jq -n -r \
       | (100 * $w.favourite) as $fav_floor
       | ($fv * ([0, $fav_floor * (1 - ($other / $taper))] | max)) as $fav_pts
       | ($other_pts + {favourite: $fav_pts} | map_values(. * 100 / $ceiling)) as $pts
-      | [([$pts[]] | add), $n, $at, $t, $ps, $pt, $f, $d, $fv, $act, $yr, $yn, $pts, $ta])
+      | ([$pts[]] | add) as $total
+      | [$total, $n, $at, $t, $ps, $pt, $f, $d, $fv, $act, $yr, $yn, $pts, $ta])
   | sort_by(-.[0], (.[1] | ascii_downcase))
   | to_entries
   | map({rank: (.key + 1), score: (.value[0] * 10 | round / 10), name: .value[1],

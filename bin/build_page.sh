@@ -6,23 +6,29 @@ out="$root/docs/index.html"
 top_n="${PAGE_TOP:-50}"
 disc_n="${PAGE_DISCOVER:-50}"
 
-favs=$(jq -c --argjson n "$top_n" '[.artists[0:$n][] |
+# A pure-floor favourite (flagged, but nothing from yearly/top/artists) is
+# hidden from the page only - it still ranks, still counts everywhere the
+# ranking data itself is read (discovery, album recs, gig scoring), just not
+# shown on a table meant to explain itself by evidence.
+visible='[.artists[] | select((.favourite and ((.score - (.points.favourite // 0)) < 0.1)) | not)]'
+
+favs=$(jq -c --argjson n "$top_n" "$visible"' as $v | $v[0:$n] | map(
   {rank, score, name, yearly, years: .yearly_years, top, spread, tracks,
    fol: (if .followed then "y" else "n" end),
    ded: (if .dedicated then "y" else "n" end),
    fav: (if .favourite then "Y" else "-" end),
-   act: .activity}]' "$root/favourite_artists.json")
+   act: .activity})' "$root/favourite_artists.json")
 
 # The breakdown reads the points favourite_artists.sh scored, rather than
 # recomputing them, so the page cannot disagree with the ranking.
-brk=$(jq -c --argjson n "$top_n" '[.artists[0:$n][] |
+brk=$(jq -c --argjson n "$top_n" "$visible"' as $v | $v[0:$n] | map(
   {rank, score, name, points, yearly, years: .yearly_years, top, spread, tracks,
-   followed, dedicated, favourite, activity, top_artists}]' "$root/favourite_artists.json")
+   followed, dedicated, favourite, activity, top_artists})' "$root/favourite_artists.json")
 tuning=$(jq -c '.config.tuning // {}' "$root/favourite_artists.json")
 # One-line stories from bin/artist_stories.py, for the breakdown's last column.
 stories=$( [ -f "$root/artist_stories.json" ] &&
-  jq -c --slurpfile f "$root/favourite_artists.json" --argjson n "$top_n" \
-    '. as $s | [$f[0].artists[0:$n][].name] | map({key: ., value: $s[.]}) | map(select(.value)) | from_entries' \
+  jq -c --argjson brk "$brk" \
+    '. as $s | [$brk[].name] | map({key: ., value: $s[.]}) | map(select(.value)) | from_entries' \
     "$root/artist_stories.json" || echo '{}')
 weights=$(jq -c '.config.weights | ([.[]] | add) as $s | map_values(if $s > 1.5 then . / 100 else . end)' "$root/favourite_artists.json")
 
@@ -318,10 +324,10 @@ taste bar. Venues are listed in <code>venue_watch.txt</code>.</p>
 
 <section id="newbandsection">
 <h2>Recent deep dives</h2>
-<p class="note">Artists with no history before last year, showing up with
-real weight in this year's wrap or current listening - not a manual list,
-so an artist ages off on its own two years after it first appears. Won't
-catch a deep dive Spotify's own data hasn't registered yet.</p>
+<p class="note">Artists with real recent-listening weight but next to nothing
+in any yearly wrap - not a manual list, so one drops off on its own once its
+wrap score catches up or the recent listening fades. Won't catch a deep dive
+Spotify's own data hasn't registered yet.</p>
 <div class="list" id="newbands"></div>
 </section>
 

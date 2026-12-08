@@ -214,65 +214,10 @@
   "label": "Collected more than played",
   "story": "In 1.0 playlist, and on your favourites list, but rarely in the wraps. New to the top 50 this week."
  },
- "Dire Straits": {
-  "archetype": "collected",
-  "label": "Collected more than played",
-  "story": "In 0 playlists, and on your favourites list, but never in the wraps. New to the top 50 this week."
- },
- "Jimi Hendrix": {
-  "archetype": "collected",
-  "label": "Collected more than played",
-  "story": "In 0 playlists, and on your favourites list, but never in the wraps. New to the top 50 this week."
- },
- "Joy Division": {
-  "archetype": "collected",
-  "label": "Collected more than played",
-  "story": "In 1.0 playlist, and on your favourites list, but never in the wraps. New to the top 50 this week."
- },
- "Justine Suissa": {
-  "archetype": "collected",
-  "label": "Collected more than played",
-  "story": "In 0 playlists, and on your favourites list, but never in the wraps. New to the top 50 this week."
- },
- "Led Zeppelin": {
-  "archetype": "collected",
-  "label": "Collected more than played",
-  "story": "In 0 playlists, and on your favourites list, but never in the wraps. New to the top 50 this week."
- },
- "Metallica": {
-  "archetype": "collected",
-  "label": "Collected more than played",
-  "story": "In 0 playlists, and on your favourites list, but never in the wraps. New to the top 50 this week."
- },
- "Sonic Youth": {
-  "archetype": "collected",
-  "label": "Collected more than played",
-  "story": "In 0 playlists, and on your favourites list, but never in the wraps. New to the top 50 this week."
- },
- "Spacemen 3": {
-  "archetype": "collected",
-  "label": "Collected more than played",
-  "story": "In 0 playlists, and on your favourites list, but never in the wraps."
- },
  "The Brian Jonestown Massacre": {
   "archetype": "steady",
   "label": "Steady",
   "story": "Mostly on being among Spotify's top artists for you."
- },
- "The Flaming Lips": {
-  "archetype": "collected",
-  "label": "Collected more than played",
-  "story": "In 4 playlists, and on your favourites list, but never in the wraps."
- },
- "The Jesus and Mary Chain": {
-  "archetype": "collected",
-  "label": "Collected more than played",
-  "story": "In 1.0 playlist, and on your favourites list, but never in the wraps."
- },
- "The Smiths": {
-  "archetype": "collected",
-  "label": "Collected more than played",
-  "story": "In 0 playlists, and on your favourites list, but never in the wraps."
  },
  "Magic Shoppe": {
   "archetype": "steady",

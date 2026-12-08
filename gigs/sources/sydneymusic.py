@@ -32,7 +32,7 @@ SOURCE = "sydneymusic"
 class GuideParser(HTMLParser):
     """Collects one dict per event card. The page is server-rendered by
     SvelteKit with stable class names: each card has a div carrying data-gigid
-    and data-gigstartdate, then h4.headliner, p.supports ("W/ a, b"),
+    and data-gigstartdate, then h3.headliner, p.supports ("W/ a, b"),
     span.time, a.venue (href /gig-guide/venues/<slug>), a.moreinfo,
     a.addtocalendar (a data: URL holding an iCalendar event, the only place the
     venue's street address appears) and a FREE pill."""
@@ -54,7 +54,7 @@ class GuideParser(HTMLParser):
             return
         if self.card is None:
             return
-        if tag == "h4" and "headliner" in cls:
+        if tag in ("h3", "h4") and "headliner" in cls:
             self.field = "headliner"
         elif tag == "p" and "supports" in cls:
             self.field = "supports"
@@ -69,7 +69,7 @@ class GuideParser(HTMLParser):
             self.field = "pill"
 
     def handle_endtag(self, tag):
-        if self.field and tag in ("h4", "p", "a", "div"):
+        if self.field and tag in ("h3", "h4", "p", "a", "div"):
             self.field = None
 
     def handle_data(self, data):
