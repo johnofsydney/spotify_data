@@ -6,11 +6,13 @@ wrap, not the short vs. medium/long split, which Spotify's own top-artists
 windows blur for an act played heavily over just the last couple of months.
 
 Recent weight comes from whichever of these is present: a rank in
-top_artists.json's short_term, medium_term or long_term window (Spotify's own
-measure of attention), or a count in the latest top_tracks_artists_<date>.md.
-Both can be true for an artist who has simply never charted a wrap yet,
-despite months of listening - Beasts Of Bourbon has a long_term rank but a
-yearly score of effectively zero, which is exactly this case.
+top_artists.json's short_term or medium_term window (Spotify's own measure of
+attention over the last four weeks or six months), or a count in the latest
+top_tracks_artists_<date>.md. long_term is deliberately excluded - it is
+Spotify's year-plus window, close enough to the yearly wrap's own timeframe
+that it would undercut the very thing YEARLY_CEILING is checking for, letting
+an artist qualify as "new" on sustained listening the wrap gate was supposed
+to rule out.
 """
 
 import glob
@@ -33,7 +35,7 @@ def main():
     top_artists_path = os.path.join(root, "top_artists.json")
     if os.path.exists(top_artists_path):
         windows = json.load(open(top_artists_path)).get("windows", {})
-        for window in ("short_term", "medium_term", "long_term"):
+        for window in ("short_term", "medium_term"):
             for a in windows.get(window, []):
                 recent[a["name"]] = max(recent.get(a["name"], 0), (51 - a["rank"]) / 50)
 

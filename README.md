@@ -576,13 +576,15 @@ fix, one name per line, maintained by hand.
 
 `bin/new_bands.py` builds `new_bands.json`: artists with real recent-listening
 weight but next to nothing in any "Your Top Songs &lt;year&gt;" wrap
-(`yearly` score below `YEARLY_CEILING`, 2) - the wrap, not the short/medium/
-long split, is what tells a brand-new interest apart from an established one,
-since Spotify's own top-artists windows blur for an act played hard over just
-the last couple of months. "Recent weight" is a rank in any of
-`top_artists.json`'s three windows, or a count in the latest
-`top_tracks_artists_<date>.md`, needing at least `MIN_RECENT` (0.5, roughly
-top-25 in a window). Artists already flagged in the favourites playlist, and
+(`yearly` score below `YEARLY_CEILING`, 2) - the wrap is what tells a
+brand-new interest apart from an established one. "Recent weight" is a rank
+in `top_artists.json`'s short_term or medium_term window, or a count in the
+latest `top_tracks_artists_<date>.md`, needing at least `MIN_RECENT` (0.5,
+roughly top-25 in a window). `long_term` is deliberately left out of this
+figure: it is Spotify's year-plus window, close enough to the wrap's own
+timeframe that including it would let an artist qualify as "new" on the same
+sustained listening the wrap gate exists to rule out. Artists already flagged
+in the favourites playlist, and
 anything in `banned_artists.txt` or `discover_exclude.txt`, are excluded -
 the latter for the same reason it exists for discovery: a household name
 played once looks exactly like a genuine find without a popularity figure

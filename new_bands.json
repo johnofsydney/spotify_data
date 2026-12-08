@@ -72,12 +72,6 @@
   "rank": 64
  },
  {
-  "name": "Self Esteem",
-  "recent": 0.74,
-  "score": 0.7,
-  "rank": 380
- },
- {
   "name": "Elliott Smith",
   "recent": 0.7,
   "score": 7.8,
@@ -100,12 +94,6 @@
   "recent": 0.64,
   "score": 7.1,
   "rank": 72
- },
- {
-  "name": "Above & Beyond",
-  "recent": 0.64,
-  "score": 5.6,
-  "rank": 89
  },
  {
   "name": "Grinderman",
@@ -156,12 +144,6 @@
   "rank": 81
  },
  {
-  "name": "Estiva",
-  "recent": 0.54,
-  "score": 0.8,
-  "rank": 342
- },
- {
   "name": "Slumberhaze",
   "recent": 0.52,
   "score": 5.8,
@@ -178,5 +160,11 @@
   "recent": 0.5,
   "score": 5.6,
   "rank": 90
+ },
+ {
+  "name": "Above & Beyond",
+  "recent": 0.5,
+  "score": 5.6,
+  "rank": 89
  }
 ]
