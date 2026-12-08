@@ -6,11 +6,14 @@ out="$root/docs/index.html"
 top_n="${PAGE_TOP:-50}"
 disc_n="${PAGE_DISCOVER:-50}"
 
-# A pure-floor favourite (flagged, but nothing from yearly/top/artists) is
-# hidden from the page only - it still ranks, still counts everywhere the
-# ranking data itself is read (discovery, album recs, gig scoring), just not
-# shown on a table meant to explain itself by evidence.
-visible='[.artists[] | select((.favourite and ((.score - (.points.favourite // 0)) < 0.1)) | not)]'
+# A favourite still mostly riding the floor (>10 of its score from the
+# favourite signal itself, meaning little real recent evidence) is hidden
+# from the page only - it still ranks, still counts everywhere the ranking
+# data itself is read (discovery, album recs, gig scoring, new_bands.py),
+# just not shown on a table meant to explain itself by evidence. Listen to
+# it again and the floor tapers off, the real signals take over, and it
+# reappears on its own.
+visible='[.artists[] | select((.favourite and ((.points.favourite // 0) > 10)) | not)]'
 
 favs=$(jq -c --argjson n "$top_n" "$visible"' as $v | $v[0:$n] | map(
   {rank, score, name, yearly, years: .yearly_years, top, spread, tracks,

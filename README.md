@@ -442,9 +442,17 @@ what it says.
 Every flagged favourite stays in `favourite_artists.json` regardless of
 score — the `select` that decides who is ranked at all includes "flagged as
 a favourite" as one of its own conditions, so an artist resting on nothing
-but the floor is never dropped, just ranked low. The page's tables only show
-the top `PAGE_TOP` (50), so one resting purely on the floor is in the data but
-not on the page.
+but the floor is never dropped, just ranked low.
+
+`bin/build_page.sh` additionally hides, from its own display tables only, any
+favourite where more than 10 of its score is still coming from the favourite
+signal itself — mostly riding the floor, with little real recent evidence.
+It stays in `favourite_artists.json` and everything that reads it
+(`discover_artists.sh`, `album_recs.sh`, `gigs/score.py`, `bin/new_bands.py`),
+since the point is to stop cluttering a table meant to explain itself by
+evidence, not to make the artist disappear from what shapes taste. Listen to
+it again and the floor tapers off on its own, the real signals take over, and
+it reappears on the page without anyone having to put it back.
 
 ### Why these weights, and why they should change
 
