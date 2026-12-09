@@ -4,30 +4,7 @@ set -euo pipefail
 root="${DATA_ROOT:-$(cd "$(dirname "$0")/.." && pwd)}"
 out="$root/discover_artists.md"
 limit="${DISCOVER_LIMIT:-150}"
-forget_years="${DISCOVER_FORGET_YEARS:-3}"
-half_life=$(jq -r '.tuning.yearly_half_life_years' "$root/weights.json")
-
-# An artist counts as known if they appear anywhere in my own data, not merely
-# in the ranking: the ranking has a floor, and a near-miss is not a discovery.
-#
-# The yearly wraps count too, but they fade. Playing someone enough to chart
-# does not mean remembering them a decade later, and a forgotten artist is worth
-# rediscovering. The wrap score is already decay-weighted, so an artist stays
-# known while it is above what one track scores forget_years back: a one-off
-# is forgotten after three years, a heavy rotation takes much longer.
-#
-# The all-time playlist is deliberately not used here: it carries no dates, so
-# nothing in it could ever be forgotten.
-#
-# Read from the export rather than the cache, as the other sources are, so that
-# backtest_discovery.sh can hold artists out by stripping the same file.
-played=$([ -f "$root/yearly_artists.json" ] &&
-  jq -c --argjson fy "$forget_years" --argjson hl "$half_life" '
-    # Wrap scores are rounded to two places, so the floor is too; strictly above
-    # it means a one-off is forgotten at exactly forget_years, not a year later.
-    (pow(0.5; $fy / $hl) * 100 | round / 100) as $floor
-    | to_entries | map(select(.value.score > $floor) | .key)' "$root/yearly_artists.json" ||
-  echo '[]')
+known_threshold="${DISCOVER_KNOWN_THRESHOLD:-2}"
 
 excluded=$([ -f "$root/discover_exclude.txt" ] &&
   jq -Rn '[inputs | select(startswith("#") | not) | select(length > 0)]' "$root/discover_exclude.txt" ||
@@ -37,15 +14,16 @@ banned=$([ -f "$root/banned_artists.txt" ] &&
   echo '[]')
 excluded=$(jq -n --argjson a "$excluded" --argjson b "$banned" '$a + $b | unique')
 
-known=$(jq -s -r '[.[].tracks[].artists[].name]' "$root"/cache/playlists/*.json |
-  jq -s --slurpfile f <(jq -Rn '[inputs | select(length > 0)]' "$root/followed_artists.md") \
-        --slurpfile l <(jq -Rn '[inputs | capture("^[0-9]+x  (?<n>.*)$") | .n]' "$root/liked_tracks_artists.md") \
-        --slurpfile t <(jq -Rn '[inputs | capture("^[0-9]+x  (?<n>.*)$") | .n]' "$root"/top_tracks_artists_*.md) \
-        --argjson x "$excluded" \
-        --argjson p "$played" \
-        'add + $f[0] + $l[0] + $t[0] + $x + $p | unique')
-
+# An artist counts as known by their ranking score alone, not by appearing
+# anywhere in my data: a playlist save or a follow is too easy to pick up
+# without the artist ever being remembered (half of the running/raving
+# playlist is tracks I couldn't name the artist for), so neither should count.
+# The score itself already fades on its own - a historical favourite's floor
+# never decays, a top_artists/wrap-driven score decays as that evidence does -
+# so a threshold on it forgets exactly the artists worth forgetting.
 scores=$(jq '[.artists[] | {key: .name, value: .score}] | from_entries' "$root/favourite_artists.json")
+known=$(jq -n --argjson s "$scores" --argjson x "$excluded" --argjson thr "$known_threshold" \
+  '($s | to_entries | map(select(.value >= $thr) | .key)) + $x | unique')
 
 jq -s -r --argjson known "$known" --argjson scores "$scores" --argjson limit "$limit" '
   ($known | map({key: ., value: true}) | from_entries) as $k
