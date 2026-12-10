@@ -37,6 +37,14 @@ jq -s -r --argjson known "$known" --argjson scores "$scores" --argjson limit "$l
          votes: length,
          score: ([.[].w] | add),
          from: ([.[] | {n: .src, w: .w}] | sort_by(-.w) | map(.n))})
+  # A seed related to twenty obscure acts nobody else is related to otherwise
+  # floods the list with same-score singletons that only look corroborated by
+  # tying for score - so each seed gets at most one single-vote entry; being
+  # related to more than one favourite is what should earn a candidate extra
+  # slots, not being one favourite artists twentieth neighbour.
+  | (map(select(.votes > 1))) as $corroborated
+  | (map(select(.votes == 1)) | group_by(.from[0]) | map(sort_by(-.score, .name) | .[0])) as $singletons
+  | ($corroborated + $singletons)
   | sort_by(-.score)
   | .[0:$limit]
   | to_entries

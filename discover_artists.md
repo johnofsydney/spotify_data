@@ -78,75 +78,75 @@
   76     45      8  Leech                            Tides From Nebula, Maserati, sleepmakeswaves
   77     45      4  Bruce Springsteen                The Beach Boys, U2, Dire Straits
   78     45      1  Avantgardet                      Les Big Byrd
-  79     45      1  Dolce                            Les Big Byrd
-  80     45      1  Dungen                           Les Big Byrd
-  81     45      1  Folke Nikanor                    Les Big Byrd
-  82     45      1  Franska Trion                    Les Big Byrd
-  83     45      1  Jonas Lundqvist                  Les Big Byrd
-  84     45      1  Junior Brielle                   Les Big Byrd
-  85     45      1  Mattias Alkberg                  Les Big Byrd
-  86     45      1  Nicole Sabouné                  Les Big Byrd
-  87     45      1  Pascal                           Les Big Byrd
-  88     45      1  Samling                          Les Big Byrd
-  89     45      1  Slowgold                         Les Big Byrd
-  90     45      1  Solen                            Les Big Byrd
-  91     45      1  Svart katt                       Les Big Byrd
-  92     45      1  TOMMA INTET                      Les Big Byrd
-  93     45      1  The Plan                         Les Big Byrd
-  94     45      1  Tussilago                        Les Big Byrd
-  95     45      1  Vasas flora och fauna            Les Big Byrd
-  96     45      1  Zander Nord                      Les Big Byrd
-  97     45      1  bob hund                         Les Big Byrd
-  98     45      3  Lana Del Rey                     Taylor Swift, Sufjan Stevens, Imogen Heap
-  99     45      4  The Cranberries                  U2, Pixies, The Cure
- 100     44      8  Jakob                            Tides From Nebula, Maserati, sleepmakeswaves
- 101     44     11  Dozer                            Slomosa, Sasquatch, Valley of the Sun
- 102     43      4  Iggy Pop                         New Order, The Clash, Joy Division
- 103     43      4  Mazzy Star                       Pixies, The Smiths, Sufjan Stevens
- 104     43      3  FC Kahuna                        Perry Farrell, UNKLE, Orbital
- 105     43      3  Leftfield                        Perry Farrell, UNKLE, Orbital
- 106     42      5  Gang Of Four                     Joy Division, The Jesus and Mary Chain, Sonic Youth
- 107     42      4  R Plus                           Perry Farrell, Röyksopp, Beki Mari
- 108     42      3  Simon & Garfunkel                The Beach Boys, Dusty Springfield, The Beatles
- 109     42      3  Van Halen                        ZZ Top, Black Sabbath, Led Zeppelin
- 110     42      1  American Football                Neutral Milk Hotel
- 111     42      6  Band of Horses                   Arcade Fire, The National, Silversun Pickups
- 112     42      1  Silver Jews                      Neutral Milk Hotel
- 113     42      1  Slaughter Beach, Dog             Neutral Milk Hotel
- 114     41      3  Jakatta                          Chicane, Orbital, Groove Armada
- 115     41      6  REZN                             Khan, Green Lung, Elder
- 116     40      5  Worries And Other Plants         Cari Cari, Room Service, Jack Tully & The Seers
- 117     40      4  Duran Duran                      New Order, U2, The Cure
- 118     40      4  Lady Gaga                        Taylor Swift, Michael Jackson, Dua Lipa
- 119     40      5  William Orbit                    Chicane, Orbital, Sasha
- 120     40     15  Asteroid                         Greenleaf, The Kings Of Frog Island, Black Lung
- 121     40      4  Psychic Bloom                    Mr. Airplane Man, Magic Shoppe, The Confederate Dead
- 122     39      3  Elton John                       The Beach Boys, U2, The Beatles
- 123     39      3  Guns N' Roses                    Pink Floyd, Black Sabbath, Metallica
- 124     39      4  The Strokes                      Arcade Fire, Pixies, The Smiths
- 125     39      2  Timo Maas                        Perry Farrell, UNKLE
- 126     39      4  Echo & the Bunnymen              New Order, Joy Division, The Jesus and Mary Chain
- 127     39      4  The Psychedelic Furs             New Order, Joy Division, The Jesus and Mary Chain
- 128     39      4  The The                          New Order, Joy Division, The Jesus and Mary Chain
- 129     39      6  Margarita Witch Cult             Green Lung, Slomosa, Black Lung
- 130     39      6  Galaxie 500                      Spiritualized, Spacemen 3, The Jesus and Mary Chain
- 131     38     12  Earthless                        Causa Sui, The Kings Of Frog Island, Swan Valley Heights
- 132     38      3  The Breeders                     Dinosaur Jr., The Jesus and Mary Chain, Sonic Youth
- 133     38      4  Paul Oakenfold                   Chicane, Underworld, YORK
- 134     38      5  Solarstone                       Chicane, YORK, Ferry Corsten
- 135     37      7  Yeah Yeah Yeahs                  The Chemical Brothers, Phantogram, Caesars
- 136     37      3  Fragma                           Chicane, ATB, Delerium
- 137     37      3  The Thrillseekers                Chicane, Solarstone, YORK
- 138     37      2  Fluke                            Perry Farrell, Orbital
- 139     37      3  The Beta Band                    Spiritualized, The Flaming Lips, The Brian Jonestown Massacre
- 140     37      2  Tonstartssbandht                 Papa M, Spacemen 3
- 141     36      2  Working Men's Club               Perry Farrell, Andy Bell
- 142     36     11  Oh Hiroshima                     Tides From Nebula, sleepmakeswaves, God Is An Astronaut
- 143     36      5  Bad Liquor Pond                  Night Beats, Magic Shoppe, The Warlocks
- 144     36      6  Moby                             The Chemical Brothers, Röyksopp, Still Corners
- 145     36      4  Fugazi                           Dinosaur Jr., Sonic Youth, Television
- 146     35     10  If These Trees Could Talk        Tides From Nebula, sleepmakeswaves, God Is An Astronaut
- 147     35      3  America                          Pink Floyd, Dire Straits, The Beatles
- 148     35      4  Beach House                      Phantogram, The Smiths, Sufjan Stevens
- 149     35      5  Pulp                             The Stone Roses, The Jesus and Mary Chain, Noel Gallagher's High Flying Birds
- 150     35      2  Peter Hook                       Perry Farrell, Public Service Broadcasting
+  79     45      3  Lana Del Rey                     Taylor Swift, Sufjan Stevens, Imogen Heap
+  80     45      4  The Cranberries                  U2, Pixies, The Cure
+  81     44      8  Jakob                            Tides From Nebula, Maserati, sleepmakeswaves
+  82     44     11  Dozer                            Slomosa, Sasquatch, Valley of the Sun
+  83     43      4  Iggy Pop                         New Order, The Clash, Joy Division
+  84     43      4  Mazzy Star                       Pixies, The Smiths, Sufjan Stevens
+  85     43      3  FC Kahuna                        Perry Farrell, UNKLE, Orbital
+  86     43      3  Leftfield                        Perry Farrell, UNKLE, Orbital
+  87     42      5  Gang Of Four                     Joy Division, The Jesus and Mary Chain, Sonic Youth
+  88     42      4  R Plus                           Perry Farrell, Röyksopp, Beki Mari
+  89     42      3  Simon & Garfunkel                The Beach Boys, Dusty Springfield, The Beatles
+  90     42      3  Van Halen                        ZZ Top, Black Sabbath, Led Zeppelin
+  91     42      6  Band of Horses                   Arcade Fire, The National, Silversun Pickups
+  92     42      1  American Football                Neutral Milk Hotel
+  93     41      3  Jakatta                          Chicane, Orbital, Groove Armada
+  94     41      6  REZN                             Khan, Green Lung, Elder
+  95     40      5  Worries And Other Plants         Cari Cari, Room Service, Jack Tully & The Seers
+  96     40      4  Duran Duran                      New Order, U2, The Cure
+  97     40      4  Lady Gaga                        Taylor Swift, Michael Jackson, Dua Lipa
+  98     40      5  William Orbit                    Chicane, Orbital, Sasha
+  99     40     15  Asteroid                         Greenleaf, The Kings Of Frog Island, Black Lung
+ 100     40      4  Psychic Bloom                    Mr. Airplane Man, Magic Shoppe, The Confederate Dead
+ 101     39      3  Elton John                       The Beach Boys, U2, The Beatles
+ 102     39      3  Guns N' Roses                    Pink Floyd, Black Sabbath, Metallica
+ 103     39      4  The Strokes                      Arcade Fire, Pixies, The Smiths
+ 104     39      2  Timo Maas                        Perry Farrell, UNKLE
+ 105     39      4  Echo & the Bunnymen              New Order, Joy Division, The Jesus and Mary Chain
+ 106     39      4  The Psychedelic Furs             New Order, Joy Division, The Jesus and Mary Chain
+ 107     39      4  The The                          New Order, Joy Division, The Jesus and Mary Chain
+ 108     39      6  Margarita Witch Cult             Green Lung, Slomosa, Black Lung
+ 109     39      6  Galaxie 500                      Spiritualized, Spacemen 3, The Jesus and Mary Chain
+ 110     38     12  Earthless                        Causa Sui, The Kings Of Frog Island, Swan Valley Heights
+ 111     38      3  The Breeders                     Dinosaur Jr., The Jesus and Mary Chain, Sonic Youth
+ 112     38      4  Paul Oakenfold                   Chicane, Underworld, YORK
+ 113     38      5  Solarstone                       Chicane, YORK, Ferry Corsten
+ 114     37      7  Yeah Yeah Yeahs                  The Chemical Brothers, Phantogram, Caesars
+ 115     37      3  Fragma                           Chicane, ATB, Delerium
+ 116     37      3  The Thrillseekers                Chicane, Solarstone, YORK
+ 117     37      2  Fluke                            Perry Farrell, Orbital
+ 118     37      3  The Beta Band                    Spiritualized, The Flaming Lips, The Brian Jonestown Massacre
+ 119     37      2  Tonstartssbandht                 Papa M, Spacemen 3
+ 120     36      2  Working Men's Club               Perry Farrell, Andy Bell
+ 121     36     11  Oh Hiroshima                     Tides From Nebula, sleepmakeswaves, God Is An Astronaut
+ 122     36      5  Bad Liquor Pond                  Night Beats, Magic Shoppe, The Warlocks
+ 123     36      6  Moby                             The Chemical Brothers, Röyksopp, Still Corners
+ 124     36      4  Fugazi                           Dinosaur Jr., Sonic Youth, Television
+ 125     35     10  If These Trees Could Talk        Tides From Nebula, sleepmakeswaves, God Is An Astronaut
+ 126     35      3  America                          Pink Floyd, Dire Straits, The Beatles
+ 127     35      4  Beach House                      Phantogram, The Smiths, Sufjan Stevens
+ 128     35      5  Pulp                             The Stone Roses, The Jesus and Mary Chain, Noel Gallagher's High Flying Birds
+ 129     35      2  Peter Hook                       Perry Farrell, Public Service Broadcasting
+ 130     35      4  Miley Cyrus                      Taylor Swift, Robyn, Dua Lipa
+ 131     35      5  Wooden Shjips                    Night Beats, The Brian Jonestown Massacre, The Warlocks
+ 132     35      3  Roy Orbison                      The Beach Boys, Dusty Springfield, Dion
+ 133     35      1  Nalin & Kane                     Chicane
+ 134     35      3  Fujiya & Miyagi                  Perry Farrell, The Limiñanas, Soulwax
+ 135     35     11  John Garcia                      Sasquatch, Valley of the Sun, Greenleaf
+ 136     35      4  Katy Perry                       Taylor Swift, Dua Lipa, Lana Del Rey
+ 137     34      3  sombr                            Taylor Swift, Tame Impala, Lana Del Rey
+ 138     34      3  Ariana Grande                    Taylor Swift, Dua Lipa, Lana Del Rey
+ 139     34      2  Mint Royale                      Perry Farrell, David Holmes
+ 140     34      2  Propellerheads                   Perry Farrell, David Holmes
+ 141     34      3  Selena Gomez                     Taylor Swift, Dua Lipa, Lana Del Rey
+ 142     34      2  Fischerspooner                   Perry Farrell, Ladytron
+ 143     34      4  Halsey                           Taylor Swift, Post Malone, Panic! At The Disco
+ 144     34      4  Soundgarden                      Black Sabbath, Pixies, Metallica
+ 145     34      3  Camila Cabello                   Taylor Swift, Dua Lipa, Brendon Urie
+ 146     34      3  Blue Öyster Cult                Black Sabbath, Led Zeppelin, Jimi Hendrix
+ 147     34      2  Chappell Roan                    Taylor Swift, Florence + The Machine
+ 148     34      2  Justin Bieber                    Taylor Swift, Post Malone
+ 149     34      3  The Greenhornes                  Mr. Airplane Man, The Brian Jonestown Massacre, Mattiel
+ 150     33      3  Derek & The Dominos              Dire Straits, Led Zeppelin, Jimi Hendrix
