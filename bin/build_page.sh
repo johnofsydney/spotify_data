@@ -87,19 +87,27 @@ artist_ids=$( { jq -s '[.[] | .artist | select(.id) | {key: .name, value: .id}]'
 # Weekly positions from history/rankings.csv: every run date, the weights stamp
 # each was scored with, and each artist's rank per date (null when outside the
 # top 50 that week). Feeds the trend on each favourites row and the chart.
+# "detail" additionally carries the raw per-category measurements, but only for
+# the last two dates - enough to explain a rank move, without the whole
+# history's columns riding along in every page load.
 history=$(python3 - "$root/history/rankings.csv" <<'PY'
 import csv, json, sys, os
 path = sys.argv[1]
 if not os.path.exists(path):
-    print('{"dates":[],"weights":[],"ranks":{}}'); sys.exit()
+    print('{"dates":[],"weights":[],"ranks":{},"detail":{}}'); sys.exit()
 rows = list(csv.DictReader(open(path, encoding="utf-8")))
 dates = sorted({r["date"] for r in rows})
 idx = {d: i for i, d in enumerate(dates)}
 weights = {r["date"]: r.get("weights", "") for r in rows}
 ranks = {}
+cats = ["yearly", "top", "spread", "tracks", "followed", "dedicated", "favourite", "activity", "top_artists"]
+last_two = set(dates[-2:])
+detail = {d: {} for d in last_two}
 for r in rows:
     ranks.setdefault(r["artist"], [None] * len(dates))[idx[r["date"]]] = int(r["rank"])
-print(json.dumps({"dates": dates, "weights": [weights[d] for d in dates], "ranks": ranks},
+    if r["date"] in last_two:
+        detail[r["date"]][r["artist"]] = {c: float(r[c]) for c in cats if r.get(c) not in (None, "")}
+print(json.dumps({"dates": dates, "weights": [weights[d] for d in dates], "ranks": ranks, "detail": detail},
                  separators=(",", ":"), ensure_ascii=False))
 PY
 )
@@ -309,6 +317,7 @@ name or a line to follow one artist; a dashed line marks a change of weights,
 where positions jump for reasons that are not listening. Below the floor means
 outside the top 50.</p>
 <div id="bump" class="bump"></div>
+<p class="note" id="rankSummary"></p>
 </div>
 <div id="unfollowedsection" hidden>
 <h3 class="subhead">3. Not followed yet</h3>
@@ -622,6 +631,30 @@ document.getElementById('favs').innerHTML = favs.map(a => {
   let lastW = box.clientWidth;
   window.addEventListener('resize', () => { if (box.clientWidth !== lastW) { lastW = box.clientWidth; draw(); } });
 })();
+// A one-line readout of what moved since the last run: new entries, biggest
+// climbs and falls, and who dropped out of the top 20 - the chart shows the
+// shape of it, this names it.
+(() => {
+  if (hist.dates.length < 2) return;
+  const cur = hist.dates.length - 1, prev = cur - 1;
+  const top20 = favs.slice(0, 20).map(a => a.name);
+  const rankAt = (n, i) => (hist.ranks[n] || [])[i] ?? null;
+  const prevTop20 = Object.keys(hist.ranks).filter(n => rankAt(n, prev) !== null && rankAt(n, prev) <= 20);
+  const changes = top20.map(n => ({name: n, now: rankAt(n, cur), was: rankAt(n, prev)}));
+  const entries = changes.filter(c => c.was === null || c.was > 20).map(c => c.name);
+  const moved = changes.filter(c => c.was !== null && c.was <= 20 && c.now !== c.was);
+  const climbed = moved.filter(c => c.now < c.was).sort((a, b) => (b.was - b.now) - (a.was - a.now));
+  const fell = moved.filter(c => c.now > c.was).sort((a, b) => (b.now - b.was) - (a.now - a.was));
+  const dropped = prevTop20.filter(n => !top20.includes(n));
+  const rankTag = c => esc(c.name) + ' (#' + c.was + '&rarr;#' + c.now + ')';
+  const bits = [];
+  if (entries.length) bits.push('New: ' + entries.map(esc).join(', ') + '.');
+  if (climbed.length) bits.push('Up: ' + climbed.slice(0, 5).map(rankTag).join(', ') + '.');
+  if (fell.length) bits.push('Down: ' + fell.slice(0, 5).map(rankTag).join(', ') + '.');
+  if (dropped.length) bits.push('Dropped out of the top 20: ' + dropped.map(esc).join(', ') + '.');
+  document.getElementById('rankSummary').innerHTML = bits.length ? bits.join(' ') :
+    'No change in the top 20 since last run.';
+})();
 // Following is not scored (it docks whoever I have not got round to yet), so
 // the gap becomes a to-do instead: favourites on the page I do not follow.
 const unfollowed = favs.filter(a => a.fol !== 'y');
@@ -903,12 +936,14 @@ render();
 // the table is currently sorted, same as the favourites rank column above.
 {
   const byDate = clubAlbums.slice().sort((x, y) => (x.date || '') < (y.date || '') ? -1 : (x.date || '') > (y.date || '') ? 1 : 0);
-  const numbered = byDate.map((a, i) => Object.assign({n: i + 1}, a));
+  const countryOf = a => clubCountries[(a.artist || '').split(',')[0].trim()] || '';
+  const numbered = byDate.map((a, i) => Object.assign({n: i + 1, country: countryOf(a)}, a));
   const columns = [
     {key: 'n', label: '#', cls: 'pin r', value: a => a.n, asc: true},
     {key: 'album', label: 'Album', cls: 'pin n', value: a => a.album.toLowerCase(), asc: true},
     {key: 'artist', label: 'Artist', cls: 'left', value: a => a.artist.toLowerCase(), asc: true},
     {key: 'date', label: 'Release date', value: a => a.date || '', asc: true},
+    {key: 'country', label: 'Country', value: a => a.country || 'zz', asc: true},
     {key: 'added_by', label: 'Added by', cls: 'left', value: a => a.added_by || '', asc: true}
   ];
   let sort = {key: 'n', asc: true};
@@ -936,6 +971,7 @@ render();
     '<td class="pin n" title="' + esc(a.album) + '">' + esc(a.album) + '</td>' +
     '<td class="left">' + artistLink(a.artist) + '</td>' +
     '<td>' + esc(a.date || '') + '</td>' +
+    '<td>' + esc(a.country) + '</td>' +
     '<td class="left">' + esc(a.added_by || '') + '</td></tr>').join('') + '</tbody>';
   const table = document.getElementById('clubtable');
   const render = () => { table.innerHTML = header() + rows(sorted()); };

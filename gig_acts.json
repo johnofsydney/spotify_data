@@ -1994,7 +1994,100 @@
  },
  "abc": {
   "name": "ABC",
-  "kind": "pending"
+  "kind": "similar",
+  "guess": true,
+  "candidates": 3,
+  "id": "2s79xe5F6eUQkjwjww27Fh",
+  "related": [
+   {
+    "id": "6loBF9iQdE11WSX29fNKqY",
+    "name": "Howard Jones"
+   },
+   {
+    "id": "0f3kLT4wvi2mFHlHJgV8Hl",
+    "name": "Kajagoogoo"
+   },
+   {
+    "id": "0L9xkvBPcEp1nrhDrodxc5",
+    "name": "Level 42"
+   },
+   {
+    "id": "5jVeqi3PNaTOajfvBa4uFn",
+    "name": "Thompson Twins"
+   },
+   {
+    "id": "5PYuBRQMHh7nWmdV076sH9",
+    "name": "Heaven 17"
+   },
+   {
+    "id": "3iUjRVvYCsMfz7tuAQtBDI",
+    "name": "Ultravox"
+   },
+   {
+    "id": "7Fo8TAyGJr4VmhE68QamMf",
+    "name": "Talk Talk"
+   },
+   {
+    "id": "4W2dcPOyD7eSfJCPHCfwoA",
+    "name": "Living In A Box"
+   },
+   {
+    "id": "1aX2dmV8XoHYCOQRxjPESG",
+    "name": "The Human League"
+   },
+   {
+    "id": "0EX1yiXXmblRFdw2pb10NF",
+    "name": "Belouis Some"
+   },
+   {
+    "id": "530Sdm7eqqzWBdDmILMgnu",
+    "name": "Robert Palmer"
+   },
+   {
+    "id": "3sc7iUG1Wwpwx7bHeZolgx",
+    "name": "Bananarama"
+   },
+   {
+    "id": "6zpPKMhpOoG646kJgZ7RKf",
+    "name": "Johnny Hates Jazz"
+   },
+   {
+    "id": "0s0rOb0gT2S9N0SDcjtPC4",
+    "name": "Alison Moyet"
+   },
+   {
+    "id": "6Zh3xrWlA0SA9Fsfj9AVwm",
+    "name": "Wang Chung"
+   },
+   {
+    "id": "3LtBdgNHdH0Ix8hCFZ4NJG",
+    "name": "Blancmange"
+   },
+   {
+    "id": "1G1mX30GpUJqOr1QU2eBSs",
+    "name": "Yazoo"
+   },
+   {
+    "id": "1mZu3rO7qSD09GdDpePHhY",
+    "name": "Frankie Goes To Hollywood"
+   },
+   {
+    "id": "7wJ9NwdRWtN92NunmXuwBk",
+    "name": "Orchestral Manoeuvres In The Dark"
+   },
+   {
+    "id": "06tPmk0aHzCFK0T96YzXnN",
+    "name": "The Blow Monkeys"
+   }
+  ],
+  "top_tracks": [
+   "6HvUtPLqkP0t6zd6YNdWby",
+   "7abGerACQx9G1OBqHYFKAb",
+   "4EEI0LQLYddKqvQ3dfc3WR",
+   "5OtbeQksu0wey8lWQ7fYgR",
+   "0sa8nuKdxsMUHUS2aKdMZZ"
+  ],
+  "checked": "2026-12-14"
  },
  "abc new year s eve": {
   "name": "ABC New Year's Eve",
@@ -13126,7 +13219,100 @@
  },
  "avalanches": {
   "name": "The Avalanches",
-  "kind": "pending"
+  "kind": "similar",
+  "guess": true,
+  "candidates": 3,
+  "id": "3C8RpaI3Go0yFF9whvKoED",
+  "related": [
+   {
+    "id": "1HvH97rzvCH6lfnLlgyfke",
+    "name": "Genesis Owusu"
+   },
+   {
+    "id": "27JCep1zDO3K8GY50trDo6",
+    "name": "Nikki Nair"
+   },
+   {
+    "id": "34QizBjxVeMcA5HlZpKxxE",
+    "name": "Portraits Of Tracy"
+   },
+   {
+    "id": "1Eh9aVm0Dp1H04l6mfpsmA",
+    "name": "Baby Marlboro"
+   },
+   {
+    "id": "4b99uGDv75xD1n2QHuPRDN",
+    "name": "Jessy Lanza"
+   },
+   {
+    "id": "066X20Nz7iquqkkCW6Jxy6",
+    "name": "LCD Soundsystem"
+   },
+   {
+    "id": "1siDtHIKhnkrABgaicXLr5",
+    "name": "Khadija Al Hanafi"
+   },
+   {
+    "id": "3UtzOHYm3lQALkKzVD4wyO",
+    "name": "Fcukers"
+   },
+   {
+    "id": "0cLrgpG3pW4MX4nD8h6qCc",
+    "name": "El Michels Affair"
+   },
+   {
+    "id": "4TZieE5978SbTInJswaay2",
+    "name": "Grace Ives"
+   },
+   {
+    "id": "6O4EGCCb6DoIiR6B1QCQgp",
+    "name": "Toro y Moi"
+   },
+   {
+    "id": "6XYvaoDGE0VmRt83Jss9Sn",
+    "name": "King Gizzard & The Lizard Wizard"
+   },
+   {
+    "id": "3MekbRujJg5VZThubOlrkR",
+    "name": "Ninajirachi"
+   },
+   {
+    "id": "01PnN11ovfen6xUOHfNpn3",
+    "name": "Overmono"
+   },
+   {
+    "id": "0vTVU0KH0CVzijsoKGsTPl",
+    "name": "Barry Can't Swim"
+   },
+   {
+    "id": "5LfO4rbJarBvHjB34mU9m2",
+    "name": "Westside Cowboy"
+   },
+   {
+    "id": "0GmYGGZZIU8vHbI0bAXZun",
+    "name": "This Is Lorelei"
+   },
+   {
+    "id": "18w9tq3c2x11niEFNYqeex",
+    "name": "Sophia Stel"
+   },
+   {
+    "id": "37uLId6Z5ZXCx19vuruvv5",
+    "name": "Hot Chip"
+   },
+   {
+    "id": "5tOWIviwLM1EIqGAbF8VSU",
+    "name": "SebastiAn"
+   }
+  ],
+  "top_tracks": [
+   "32oEEIjEsjx4oB2bMnNYYs",
+   "08DdQe8ybw5ya8ZMeYXkIu",
+   "1wgcrcrL6yP5ssiBE8HXoH",
+   "1AAYbsAIgEJMbxgLgpjE9y",
+   "3f3HHRPF5vAo90GwdpDMaQ"
+  ],
+  "checked": "2026-12-14"
  },
  "aviva pinkus": {
   "name": "Aviva Pinkus",
@@ -17054,7 +17240,99 @@
  },
  "belinda carlisle": {
   "name": "Belinda Carlisle",
-  "kind": "pending"
+  "kind": "similar",
+  "id": "7xkAwz0bQTGDSbkofyQt3U",
+  "guess": false,
+  "related": [
+   {
+    "id": "51l0uqRxGaczYr4271pVIC",
+    "name": "The Bangles"
+   },
+   {
+    "id": "0kObWap02DEg9EAJ3PBxzf",
+    "name": "Starship"
+   },
+   {
+    "id": "2ekjTXgjxbWwBX5lTAj4DU",
+    "name": "Eric Carmen"
+   },
+   {
+    "id": "2BTZIqw0ntH9MvilQ3ewNY",
+    "name": "Cyndi Lauper"
+   },
+   {
+    "id": "6kz53iCdBSqhQCZ21CoLcc",
+    "name": "Culture Club"
+   },
+   {
+    "id": "3oZa8Xs6IjlIUGLAhVyK4G",
+    "name": "Irene Cara"
+   },
+   {
+    "id": "2SHhfs4BiDxGQ3oxqf0UHY",
+    "name": "Roxette"
+   },
+   {
+    "id": "3Y3xIwWyq5wnNHPp5gPjOW",
+    "name": "Kenny Loggins"
+   },
+   {
+    "id": "5PN2aHIvLEM98XIorsPMhE",
+    "name": "Kim Carnes"
+   },
+   {
+    "id": "4463nfFMmK1cwAWBQDwT5e",
+    "name": "Laura Branigan"
+   },
+   {
+    "id": "1BwHztAQKypBuy5WBEdJnG",
+    "name": "Jennifer Warnes"
+   },
+   {
+    "id": "1zuJe6b1roixEKMOtyrEak",
+    "name": "Tina Turner"
+   },
+   {
+    "id": "0SD4eZCN4Kr0wQk56hCdh2",
+    "name": "Bonnie Tyler"
+   },
+   {
+    "id": "7gcCQIlkkfbul5Mt0jBQkg",
+    "name": "Dave Stewart"
+   },
+   {
+    "id": "5MspMQqdVbdwP6ax3GXqum",
+    "name": "Annie Lennox"
+   },
+   {
+    "id": "2TzHIUhVpeeDxyJPpQfnV3",
+    "name": "Katrina & The Waves"
+   },
+   {
+    "id": "0NKDgy9j66h3DLnN8qu1bB",
+    "name": "Eurythmics"
+   },
+   {
+    "id": "1XE70WwxhnrXNAJYQQ9ygx",
+    "name": "Bill Medley"
+   },
+   {
+    "id": "3sc7iUG1Wwpwx7bHeZolgx",
+    "name": "Bananarama"
+   },
+   {
+    "id": "4C3uGP8vRDzxrhJxZiOjTe",
+    "name": "Tiffany"
+   }
+  ],
+  "top_tracks": [
+   "05yiiw2F3XXoighyveZTDs",
+   "0CtduAlrLZclZOELOAOkjV",
+   "1kjTCwyPUosmaLeGKRV3Xx",
+   "2Y3Iyuk9Da80zc8gsPJ0rd",
+   "30qALg0sHPghHR0YGfZ9Pn"
+  ],
+  "checked": "2026-12-14"
  },
  "bella backe": {
   "name": "Bella Backe",
@@ -20675,7 +20953,99 @@
  },
  "blind girls": {
   "name": "Blind Girls",
-  "kind": "pending"
+  "kind": "similar",
+  "id": "4A2P0pDxaRoEWu9fTPNXMr",
+  "guess": false,
+  "related": [
+   {
+    "id": "0HzDn36ZNGZBYOGWp96Eeh",
+    "name": "Nuvolascura"
+   },
+   {
+    "id": "1vpYjbSBj9NQLuLik0nzy2",
+    "name": "Frail Hands"
+   },
+   {
+    "id": "4631Pvd3BZZlqz5HZ3Gc6E",
+    "name": "Senza"
+   },
+   {
+    "id": "4Nq1P1SOkKWDqlx2TJkUdv",
+    "name": "Gillian Carter"
+   },
+   {
+    "id": "12QhXwxSPz6xu42dDkDuCV",
+    "name": "Ostraca"
+   },
+   {
+    "id": "1ewqGyCnudA1zNv0v0EKxK",
+    "name": "Lord Snow"
+   },
+   {
+    "id": "02v4kg2EvyHHZbB5TExRWk",
+    "name": "drive your plow over the bones of the dead"
+   },
+   {
+    "id": "087dxTWzkw5RjrjOiJCfBH",
+    "name": "Frail Body"
+   },
+   {
+    "id": "05WgLjPQXUFOyh6mlBAHs2",
+    "name": "For Your Health"
+   },
+   {
+    "id": "2sD7VsNmPmCHScTPHcE2AJ",
+    "name": "Mahria"
+   },
+   {
+    "id": "07KqlFZozlBforlhkomHgN",
+    "name": "Eyelet"
+   },
+   {
+    "id": "0tXHQvA9jHMWjtEd7YNaXS",
+    "name": "Mondrary"
+   },
+   {
+    "id": "6lhZIeQ5NXTQi2Ub6PtGnT",
+    "name": "To Be Gentle"
+   },
+   {
+    "id": "65uyu4a9failY8o2HL1PM1",
+    "name": "OLTH"
+   },
+   {
+    "id": "6ZebABTLXYVoI8bcQt60Ou",
+    "name": "Crowning"
+   },
+   {
+    "id": "0O0AiVkL5dWr9uN4Y8lM6i",
+    "name": "letters to catalonia"
+   },
+   {
+    "id": "4kHgtwUBy4WYHZjEvXacFR",
+    "name": "Terry Green"
+   },
+   {
+    "id": "70S5f2A1T7bnkVhXntlWAn",
+    "name": "Othiel"
+   },
+   {
+    "id": "7HUaFFb7vHJVzGAqwEBLJo",
+    "name": "Jeromes Dream"
+   },
+   {
+    "id": "2tO2cUHwvI7eQrs3QKyFkp",
+    "name": "Sesame"
+   }
+  ],
+  "top_tracks": [
+   "3nYehWU4FspiEJwZ2FKCDA",
+   "29mdNnsrdodgQakxGk5Xo5",
+   "2FpWZUoLUeMno3ey6Gmhsa",
+   "3I6UQE87fE3OO94PqpTirs",
+   "78MuMsSZJfUDGEFkoaM6Sp"
+  ],
+  "checked": "2026-12-14"
  },
  "blipskii": {
   "name": "blipskii",
@@ -21562,7 +21932,99 @@
  },
  "blu cantrell": {
   "name": "Blu Cantrell",
-  "kind": "pending"
+  "kind": "similar",
+  "id": "6vytZ677lz4LzCrUDcDokM",
+  "guess": false,
+  "related": [
+   {
+    "id": "4d3yvTptO48nOYTPBcPFZC",
+    "name": "Eve"
+   },
+   {
+    "id": "2P3cjUru4H3fhSXXNxE9kA",
+    "name": "Blackstreet"
+   },
+   {
+    "id": "3AuMNF8rQAKOzjYppFNAoB",
+    "name": "Kelly Rowland"
+   },
+   {
+    "id": "1Y8cdNmUJH7yBTd9yOvr5i",
+    "name": "Destiny's Child"
+   },
+   {
+    "id": "1XkoF8ryArs86LZvFOkbyr",
+    "name": "Mary J. Blige"
+   },
+   {
+    "id": "0IF46mUS8NXjgHabxk2MCM",
+    "name": "Kelis"
+   },
+   {
+    "id": "5tth2a3v0sWwV1C7bApBdX",
+    "name": "Lil' Kim"
+   },
+   {
+    "id": "0TImkz4nPqjegtVSMZnMRq",
+    "name": "TLC"
+   },
+   {
+    "id": "2jw70GZXlAI8QzWeY2bgRc",
+    "name": "Nelly Furtado"
+   },
+   {
+    "id": "27FGXRNruFoOdf1vP8dqcH",
+    "name": "Cassie"
+   },
+   {
+    "id": "3ScY9CQxNLQei8Umvpx5g6",
+    "name": "Fat Joe"
+   },
+   {
+    "id": "2NdeV5rLm47xAvogXrYhJX",
+    "name": "Ciara"
+   },
+   {
+    "id": "2WKdxPFRD7IqZvlIAvhMgY",
+    "name": "Fugees"
+   },
+   {
+    "id": "5Y5TRrQiqgUO4S36tzjIRZ",
+    "name": "Timbaland"
+   },
+   {
+    "id": "5P2rwRBgIN450RaJxdjYdA",
+    "name": "Kardinal Offishall"
+   },
+   {
+    "id": "3r17AfJCCUqC9Lf0OAc73G",
+    "name": "Fergie"
+   },
+   {
+    "id": "6wPhSqRtPu1UhRCDX5yaDJ",
+    "name": "The Pussycat Dolls"
+   },
+   {
+    "id": "0kJMPTXq7h3ztpDukSx5iD",
+    "name": "Pras"
+   },
+   {
+    "id": "1YfEcTuGvBQ8xSD1f53UnK",
+    "name": "Busta Rhymes"
+   },
+   {
+    "id": "0iVrCROxeyon7MZUW3MfzT",
+    "name": "Montell Jordan"
+   }
+  ],
+  "top_tracks": [
+   "4EJPFBPoRdsyXhiCtHBsVN",
+   "1BPybPVkDfUjFDvqG04l58",
+   "6HM18FSTstRueubQd2qOud",
+   "03RNk3jtO2WnfjPYNHDk1o",
+   "6D0od3Hw7Lr8YWum1RuPz2"
+  ],
+  "checked": "2026-12-14"
  },
  "blurter": {
   "name": "Blurter",
@@ -27198,7 +27660,99 @@
  },
  "cascada": {
   "name": "Cascada",
-  "kind": "pending"
+  "kind": "similar",
+  "id": "0N0d3kjwdY2h7UVuTdJGfp",
+  "guess": false,
+  "related": [
+   {
+    "id": "37DdwREpvvQHmGLFEZ4h0Q",
+    "name": "Basshunter"
+   },
+   {
+    "id": "5wTdspmxzb8V4ZjvDodpBo",
+    "name": "A Touch Of Class"
+   },
+   {
+    "id": "6MF9fzBmfXghAz953czmBC",
+    "name": "Taio Cruz"
+   },
+   {
+    "id": "6LqNN22kT3074XbTVUrhzX",
+    "name": "Kesha"
+   },
+   {
+    "id": "5M5PjPSiKeXynM6Ohu350r",
+    "name": "O-Zone"
+   },
+   {
+    "id": "6kBjAFKyd0he7LiA5GQ3Gz",
+    "name": "Aqua"
+   },
+   {
+    "id": "4z4m1P0iX2nRSPDBEZ8LBT",
+    "name": "DJ Sammy"
+   },
+   {
+    "id": "7Ip2u3e5Nv6fFb5xyIHxEE",
+    "name": "DEV"
+   },
+   {
+    "id": "2tbvDi9eXf9XXp06LupkED",
+    "name": "Alice Deejay"
+   },
+   {
+    "id": "7C64wNX3howEFZjAYRKsfP",
+    "name": "The Cataracs"
+   },
+   {
+    "id": "64rxQRJsLgZwHHyWKB8fiF",
+    "name": "Eiffel 65"
+   },
+   {
+    "id": "4D75GcNG95ebPtNvoNVXhz",
+    "name": "AFROJACK"
+   },
+   {
+    "id": "1Cs0zKBU1kc0i8ypK3B9ai",
+    "name": "David Guetta"
+   },
+   {
+    "id": "0cwmNvclzPd8mQnoHuIksj",
+    "name": "Vengaboys"
+   },
+   {
+    "id": "3sgFRtyBnxXD5ESfmbK4dl",
+    "name": "LMFAO"
+   },
+   {
+    "id": "0jnsk9HBra6NMjO2oANoPY",
+    "name": "Flo Rida"
+   },
+   {
+    "id": "085pc2PYOi8bGKj0PNjekA",
+    "name": "will.i.am"
+   },
+   {
+    "id": "26dSoYclwsYLMAKD3tpOr4",
+    "name": "Britney Spears"
+   },
+   {
+    "id": "64M6ah0SkkRsnPGtGiRAbb",
+    "name": "Bebe Rexha"
+   },
+   {
+    "id": "698hF4vcwHwPy8ltmXermq",
+    "name": "Far East Movement"
+   }
+  ],
+  "top_tracks": [
+   "74PyndGWYtfs86n60lAsYW",
+   "0fw7GNhguLX3KI0eoLioDS",
+   "0O4rbnRGXHiBHuqJemvTyv",
+   "18rHGxr6QDiPieSTo7cUGL",
+   "40aG6sP7TMy3x1J1zGW8su"
+  ],
+  "checked": "2026-12-14"
  },
  "casette": {
   "name": "Casette",
@@ -28381,7 +28935,100 @@
  },
  "cece peniston": {
   "name": "CeCe Peniston",
-  "kind": "pending"
+  "kind": "similar",
+  "guess": true,
+  "candidates": 3,
+  "id": "5UoVLCWzOKMIJ9iioof9OD",
+  "related": [
+   {
+    "id": "6tsRo8ErXzpHk3tQeH6GBW",
+    "name": "Black Box"
+   },
+   {
+    "id": "4eQJIXFEujzhTVVS1gIfu5",
+    "name": "Deee-Lite"
+   },
+   {
+    "id": "6otgz5gkB40UnWFwTy0VDh",
+    "name": "Madison Avenue"
+   },
+   {
+    "id": "0vUJ3QLN3MlRfjOc2LjGWp",
+    "name": "Inner City"
+   },
+   {
+    "id": "2sIx6SmAMw9IBySG3Uj0jf",
+    "name": "Soul II Soul"
+   },
+   {
+    "id": "2ga5ADaBpljQ3YrCh99ZMq",
+    "name": "Jocelyn Brown"
+   },
+   {
+    "id": "07lbidCU8ZwtNCUrmaO0QU",
+    "name": "Bizarre Inc"
+   },
+   {
+    "id": "3dE92yGWcrboP1kC5SWyqu",
+    "name": "Todd Terry"
+   },
+   {
+    "id": "4bmymFwDu9zLCiTRUmrewb",
+    "name": "Spiller"
+   },
+   {
+    "id": "1yjuFciXmV3NaPCzwwHclC",
+    "name": "The Bucketheads"
+   },
+   {
+    "id": "3lcbKPLl0ci2mKRdcP5Etf",
+    "name": "M People"
+   },
+   {
+    "id": "6mQfAAqZGBzIfrmlZCeaYT",
+    "name": "Chaka Khan"
+   },
+   {
+    "id": "60FV7KyxIH9FH1uq7u8inP",
+    "name": "The Shapeshifters"
+   },
+   {
+    "id": "2Cd98zHVdZeOCisc6Gi2sB",
+    "name": "Technotronic"
+   },
+   {
+    "id": "6gkWznnJkdkwRPVcmnrays",
+    "name": "Sister Sledge"
+   },
+   {
+    "id": "2WvLeseDGPX1slhmxI59G3",
+    "name": "Robin S"
+   },
+   {
+    "id": "5TGTpu4g8siFOIctZuQO7y",
+    "name": "Sylvester"
+   },
+   {
+    "id": "2wnJCxpnKAagrdBJAvaDrQ",
+    "name": "Rozalla"
+   },
+   {
+    "id": "2sd9Q3r0Jhqpe3w9WVuG43",
+    "name": "Crystal Waters"
+   },
+   {
+    "id": "3S34Unhn5yRcaH5K9aU5Et",
+    "name": "Candi Staton"
+   }
+  ],
+  "top_tracks": [
+   "5CclTLa2xkTNej1mFqKBjH",
+   "4ittLrABpdawPHaAstBMHw",
+   "1Z1BvDuDYOaQaQtoeCDSuA",
+   "1HEuUUZ0InMfBmHQs0q0Qb",
+   "5Rg4i5SEzUXAiztaIwG3Qd"
+  ],
+  "checked": "2026-12-14"
  },
  "cedar": {
   "name": "Cedar",
@@ -37769,7 +38416,99 @@
  },
  "d a d": {
   "name": "D-A-D",
-  "kind": "pending"
+  "kind": "similar",
+  "id": "2I6gQ8HicF6er2NgjfkwGd",
+  "guess": false,
+  "related": [
+   {
+    "id": "71fY009eJ8QSpSNGDSkSuK",
+    "name": "Dizzy Mizz Lizzy"
+   },
+   {
+    "id": "4UuWBD7VIbkAGTdRlMEjCH",
+    "name": "Magtens Korridorer"
+   },
+   {
+    "id": "7ig8pUnno95YNA9MclOveH",
+    "name": "Mustasch"
+   },
+   {
+    "id": "5wjWVkOivGXpuprKis1UCL",
+    "name": "Jesper Binzer"
+   },
+   {
+    "id": "4OGo8f0tdKloP3IZwvnLqt",
+    "name": "Pretty Maids"
+   },
+   {
+    "id": "3E7a8hr6HWP69W9VpavNSi",
+    "name": "The Sandmen"
+   },
+   {
+    "id": "15BYnFahZPTexrVSiqxbK7",
+    "name": "Sort Sol"
+   },
+   {
+    "id": "7CGoviGsNXYmGOBkXk8dtW",
+    "name": "Danko Jones"
+   },
+   {
+    "id": "57b3sKD9pGilMb2QlMqArq",
+    "name": "Hardcore Superstar"
+   },
+   {
+    "id": "0L5fC7Ogm2YwgqVCRcF1bT",
+    "name": "Volbeat"
+   },
+   {
+    "id": "4NPIUulkJi56Hj95u671sM",
+    "name": "Sator"
+   },
+   {
+    "id": "11BUDylkl50Y6dsbZMZiCG",
+    "name": "Nephew"
+   },
+   {
+    "id": "4ASJkb9HOe3Vz5ZaXOjnfN",
+    "name": "Backyard Babies"
+   },
+   {
+    "id": "6vxJe361JSKmxXcI8uJpyM",
+    "name": "Johnny Madsen"
+   },
+   {
+    "id": "1lsXuaLnHnfL7GoJXKkUtH",
+    "name": "The Hellacopters"
+   },
+   {
+    "id": "3BVkDHWRvLJEyKdvhLbjsq",
+    "name": "W.A.S.P."
+   },
+   {
+    "id": "2ZQifdPOptKHxTaYTLh0BC",
+    "name": "Kim Larsen"
+   },
+   {
+    "id": "6v8pFbihIDnlV6freVYMmZ",
+    "name": "Carpark North"
+   },
+   {
+    "id": "1SOLZF8LfpKPPFocCIcmM4",
+    "name": "Scandinavian Strings"
+   },
+   {
+    "id": "4RqlUMU9O5BNUhsRaukbRZ",
+    "name": "Talisman"
+   }
+  ],
+  "top_tracks": [
+   "5ZuXgk0enEvv2HlnUe2rj3",
+   "1mLiW0DfcGvUZqaNZo4jPd",
+   "3d9gqhinex5YmGMww1T07N",
+   "7J0or3SaqruGcPxihtqmEq",
+   "3KQY15OuoGgoVCDuyBTyF9"
+  ],
+  "checked": "2026-12-14"
  },
  "d d mirage": {
   "name": "D.D Mirage",
@@ -43678,7 +44417,99 @@
  },
  "diana king": {
   "name": "Diana King",
-  "kind": "pending"
+  "kind": "similar",
+  "id": "221iMiF62DFPnVuCLJakP1",
+  "guess": false,
+  "related": [
+   {
+    "id": "3aTuTR5Nf6pVW3837q2ZL7",
+    "name": "Maxi Priest"
+   },
+   {
+    "id": "73ZPfpfg1LBVvDEArK4l5B",
+    "name": "Des'ree"
+   },
+   {
+    "id": "15CJJkRAJlTG8kA8Eo1f4x",
+    "name": "Lutricia McNeal"
+   },
+   {
+    "id": "7zYGAXxAaq15C9eM29M8Fj",
+    "name": "Eternal"
+   },
+   {
+    "id": "0Ttph0pOZiPNTD3y2wUUb6",
+    "name": "Shanice"
+   },
+   {
+    "id": "3uZFBSsMiooimnprFL9jD1",
+    "name": "Snow"
+   },
+   {
+    "id": "26PDtWYDJ1KD0brukKsJH1",
+    "name": "Jennifer Paige"
+   },
+   {
+    "id": "1XCorAp4vtEceWjPgyiiw6",
+    "name": "Shola Ama"
+   },
+   {
+    "id": "5fikk4h5qbEebqK2Fc6e48",
+    "name": "En Vogue"
+   },
+   {
+    "id": "2sIx6SmAMw9IBySG3Uj0jf",
+    "name": "Soul II Soul"
+   },
+   {
+    "id": "5TDVKqW9uhqGjwwwKGuma4",
+    "name": "All Saints"
+   },
+   {
+    "id": "0AcEt9ujUBWQ50cZsaskWo",
+    "name": "Shinehead"
+   },
+   {
+    "id": "4KHdmkq99PXA6QEJ2lKpA3",
+    "name": "Heavy D & The Boyz"
+   },
+   {
+    "id": "6tsRo8ErXzpHk3tQeH6GBW",
+    "name": "Black Box"
+   },
+   {
+    "id": "4zVfvSWs6FvSD6B5lQGs2S",
+    "name": "Peter Andre"
+   },
+   {
+    "id": "3lcbKPLl0ci2mKRdcP5Etf",
+    "name": "M People"
+   },
+   {
+    "id": "7ypgj95aGInvJMJbMv78wB",
+    "name": "Jade"
+   },
+   {
+    "id": "6RQkaOWddQmiLLJqSgnTbm",
+    "name": "Chaka Demus & Pliers"
+   },
+   {
+    "id": "7krx6UBDKLwE0q3s3fesqF",
+    "name": "C & C Music Factory"
+   },
+   {
+    "id": "1IO0GVa1xjkFMXsg66FiE9",
+    "name": "Lumidee"
+   }
+  ],
+  "top_tracks": [
+   "3ldG6XCLDXxWg1N6XhrSKo",
+   "5nRBw0eIbbXWn5zCoSc5aL",
+   "0soG1Osm7zHML0nmmvFAQJ",
+   "2RXOXKIx5mOUgYWMYwoW1t",
+   "4nX7ekgnl0IM3FSDSmVPU6"
+  ],
+  "checked": "2026-12-14"
  },
  "diana krall": {
   "name": "Diana Krall",
@@ -44476,7 +45307,100 @@
  },
  "diploid": {
   "name": "Diploid",
-  "kind": "pending"
+  "kind": "similar",
+  "guess": true,
+  "candidates": 3,
+  "id": "5cHyn8n6z9F9OcAfHCLahJ",
+  "related": [
+   {
+    "id": "6ACXLDElAzc0tZUR2xU77E",
+    "name": "Trophy Hunt"
+   },
+   {
+    "id": "1WDwRwbPx5MpuzcPKavNIq",
+    "name": "VIRGINS"
+   },
+   {
+    "id": "1Txu02kJhqfDIBq9ImdqVe",
+    "name": "Idylls"
+   },
+   {
+    "id": "5FE7UP0GHYliWgo7XgZuoh",
+    "name": "Thin"
+   },
+   {
+    "id": "05FR0VPDa08LqPin2ahr3H",
+    "name": "Obroa-Skai"
+   },
+   {
+    "id": "2I4SgURjsCbk3xIR5c9W27",
+    "name": "Flesh Born"
+   },
+   {
+    "id": "7glQlt6fEUIvK4hgvcdFVB",
+    "name": "Speedrone"
+   },
+   {
+    "id": "5TEIPKXvlXFDSYqyXTdXj7",
+    "name": "World Narcosis"
+   },
+   {
+    "id": "4xtiCozyKvfYWjIKeKYAus",
+    "name": "Doom Beach"
+   },
+   {
+    "id": "3xljvFxvCqTgCfXAO2AH1L",
+    "name": "Terminal Bliss"
+   },
+   {
+    "id": "1EHXSfBwurWVIyVu5CkmGO",
+    "name": "Vulturepeak"
+   },
+   {
+    "id": "7ah8xedN08gC7yifDJkcpM",
+    "name": "Heel Turn"
+   },
+   {
+    "id": "4eWFIJvWy1gYokVr7NgdLm",
+    "name": "Long Distance Runner"
+   },
+   {
+    "id": "5nUR1LQzICv3oB9FqcY237",
+    "name": "Gay Kiss"
+   },
+   {
+    "id": "7rTy9fwCWfFcBxKc0unPAT",
+    "name": "Weak Wrists"
+   },
+   {
+    "id": "7BYsvlLIVOQ2fLeIdkfepE",
+    "name": "badhippy"
+   },
+   {
+    "id": "3L7Xokfo6nhJ3w6XZ3Kk5f",
+    "name": "Calvaiire"
+   },
+   {
+    "id": "0FeVNY1TMoHRYspWevCTdL",
+    "name": "Lowhangers"
+   },
+   {
+    "id": "2y9PLDGfS0weSgJRlwCrPN",
+    "name": "Grafnár"
+   },
+   {
+    "id": "3mYLxoYqMY3ZpDnwHlOzHH",
+    "name": "COCKRING"
+   }
+  ],
+  "top_tracks": [
+   "0IxYdqaky8wyBNK3jUjTcp",
+   "5qdIfW7oVgUs4pQjHuRuKg",
+   "2yEsE1JbJX3d7aiLfgytBy",
+   "3WLeGrCMGagurhyhaXzJ1n",
+   "0Zpq3siSuUu3jsmNoHzyS9"
+  ],
+  "checked": "2026-12-14"
  },
  "dirt road wave": {
   "name": "Dirt Road Wave",
@@ -44778,7 +45702,8 @@
  },
  "disco club summer festival": {
   "name": "Disco Club: Summer Festival",
-  "kind": "pending"
+  "kind": "unmatched",
+  "checked": "2026-12-14"
  },
  "disco dora": {
   "name": "Disco Dora",
@@ -47475,7 +48400,99 @@
  },
  "dove ellis": {
   "name": "Dove Ellis",
-  "kind": "pending"
+  "kind": "similar",
+  "id": "6tGT6SMlubqjTWDxBhSgg9",
+  "guess": false,
+  "related": [
+   {
+    "id": "5zaSiNpGxS2lOvZTIZiOQX",
+    "name": "Racing Mount Pleasant"
+   },
+   {
+    "id": "0WCo84qtCKfbyIf1lqQWB4",
+    "name": "Geese"
+   },
+   {
+    "id": "10aehkZWLg2dqDftjp5SXk",
+    "name": "Way Dynamic"
+   },
+   {
+    "id": "2TGA8WEasn5tdn6MZ7FWzw",
+    "name": "Champion Trees"
+   },
+   {
+    "id": "0kGweFvHWUfh6oLnookVeO",
+    "name": "Cameron Winter"
+   },
+   {
+    "id": "0GmYGGZZIU8vHbI0bAXZun",
+    "name": "This Is Lorelei"
+   },
+   {
+    "id": "4j7DrazfBZLLD0OrVoAtEe",
+    "name": "Wednesday"
+   },
+   {
+    "id": "1RCFAywt6h42PGjgTOBNfa",
+    "name": "Mouseatouille"
+   },
+   {
+    "id": "0qmHQLCyJrgGFtqLDSRHJ4",
+    "name": "Cardinals"
+   },
+   {
+    "id": "7naOvlP3zuvwVn7hiSeGwJ",
+    "name": "Greg Freeman"
+   },
+   {
+    "id": "1jX7jSANud3GSSMfs41KPs",
+    "name": "Truthpaste"
+   },
+   {
+    "id": "4tK6Z8fK7Sc9133byjPGIT",
+    "name": "MJ Lenderman"
+   },
+   {
+    "id": "6m207mDPCrde3IiOjJpuJg",
+    "name": "Fat, Evil Children"
+   },
+   {
+    "id": "5LfO4rbJarBvHjB34mU9m2",
+    "name": "Westside Cowboy"
+   },
+   {
+    "id": "63tTs259cHmrkQ7lGTmDdp",
+    "name": "Victoryland"
+   },
+   {
+    "id": "0RhsllRA8vVKWSiBxuF77H",
+    "name": "Dermot Henry"
+   },
+   {
+    "id": "6hYlNLoZJg74dVhA8FHIc0",
+    "name": "Water From Your Eyes"
+   },
+   {
+    "id": "7a0nCvxmDN4c68agh8ajMn",
+    "name": "Dutch Interior"
+   },
+   {
+    "id": "3ME5MgDqwM6G3UDLmwjftA",
+    "name": "Frog"
+   },
+   {
+    "id": "3IxsVnysqUrIyJ3eKdpugA",
+    "name": "Friendship"
+   }
+  ],
+  "top_tracks": [
+   "4KU1tXxB4PiiVDhWQvA0Gi",
+   "4eaWT26MQU3xfjni9MySYF",
+   "0o1TOuRqbAP2RspbKZmq7P",
+   "2sPxoBsNCYaS82IZFfqz98",
+   "3qZeprTEN2hAWi19KZbcMg"
+  ],
+  "checked": "2026-12-14"
  },
  "down and out": {
   "name": "Down & Out",
@@ -52695,7 +53712,99 @@
  },
  "eliza hull": {
   "name": "Eliza Hull",
-  "kind": "pending"
+  "kind": "similar",
+  "id": "1zccMq9Jsy1X4Cs6uQ1T4M",
+  "guess": false,
+  "related": [
+   {
+    "id": "5YONmUkKMhcZ425zGUfhqF",
+    "name": "Hannah Cameron"
+   },
+   {
+    "id": "0EqpUDs5z7k4rhUs0DHc9R",
+    "name": "Queenie"
+   },
+   {
+    "id": "3buQrSt7xCVPHZMpd6mSCu",
+    "name": "Georgia Mooney"
+   },
+   {
+    "id": "6piqSq2bQWxxrpx9fFov7t",
+    "name": "Valborg Ólafs"
+   },
+   {
+    "id": "0XzEGzY0liHz43Fzm7HvEq",
+    "name": "Daisy Kilbourne"
+   },
+   {
+    "id": "18cq8XMTcrO1l1HkbpkLIP",
+    "name": "Tabitha Smyth"
+   },
+   {
+    "id": "7aV8iILLbGRnVynKsdOXa0",
+    "name": "ivies"
+   },
+   {
+    "id": "3csQxUAg0Rphx7uRZdsgLw",
+    "name": "Stine Grøn"
+   },
+   {
+    "id": "2O0pWoVhWXSByvqyxGvr7Z",
+    "name": "Wilma Holmes"
+   },
+   {
+    "id": "1Nc6IASW8aYsp2qXizF6rZ",
+    "name": "Henry Coke"
+   },
+   {
+    "id": "2EsJCBlZQSKzOj8lcxr9N8",
+    "name": "Mumble Tide"
+   },
+   {
+    "id": "3Oe0xe3bUCkzX0fcgQYy0q",
+    "name": "Long Call"
+   },
+   {
+    "id": "32FYyRx1y1ex3jHHAgLMC7",
+    "name": "Podsongs"
+   },
+   {
+    "id": "4WGpMtr9ad50DyrAJxckcA",
+    "name": "Margo Mann"
+   },
+   {
+    "id": "2vfDwM6xqZbOjg5h6VLoke",
+    "name": "Charm of Finches"
+   },
+   {
+    "id": "3wayc8vDx8ukvWV17IBZE1",
+    "name": "Reb Fountain"
+   },
+   {
+    "id": "4JGkrBhftea9A6352eBxcF",
+    "name": "Kelcey Ayer"
+   },
+   {
+    "id": "5Y6Atfcu08QMULKvZvl5XI",
+    "name": "Sally Stenning"
+   },
+   {
+    "id": "34IeX9oov4lkjQF5ug72D9",
+    "name": "Isabeau Waia'u Walker"
+   },
+   {
+    "id": "76Aq3gEKMQIw6IwkqneYfn",
+    "name": "Mathilde Anne"
+   }
+  ],
+  "top_tracks": [
+   "0jEyvfg5Sz43RqVzkfLhBY",
+   "7G8raDAV9johjDlXtoNlFj",
+   "2UsZ4i49LzC9xytfh5MDyp",
+   "0K8t786N7i2BKTNdJ2hSyN",
+   "1SIeWjfratp3xTkbzpdrvM"
+  ],
+  "checked": "2026-12-14"
  },
  "elke schultz": {
   "name": "Elke Schultz",
@@ -57086,7 +58195,99 @@
  },
  "fab four": {
   "name": "The Fab Four",
-  "kind": "pending"
+  "kind": "similar",
+  "id": "0hKKZ3XZ2uQD5j1EIrFFf7",
+  "guess": false,
+  "related": [
+   {
+    "id": "4eXxWfWrSvqWFoKnu3YgvG",
+    "name": "Newcastle Road"
+   },
+   {
+    "id": "5FuvR7Tu8y77JHCfQwafwm",
+    "name": "Rubber Band"
+   },
+   {
+    "id": "4FJBpz41P3FY63RgdOB5U6",
+    "name": "The Echelons"
+   },
+   {
+    "id": "4BgGQdAoy4gNyV82DcyaZb",
+    "name": "The Yule Logs"
+   },
+   {
+    "id": "6NijV7RxzzdDq0GsbXRja8",
+    "name": "Nowhere Men"
+   },
+   {
+    "id": "2HDXZxA8fs9Xj0TJvhwYu5",
+    "name": "Stormy Weather"
+   },
+   {
+    "id": "6nff09HvuBvJQPS5VnTlJM",
+    "name": "The Midtown Men"
+   },
+   {
+    "id": "5Dm0dq1qSRHVJebBc3w7x8",
+    "name": "Bill Kennedy"
+   },
+   {
+    "id": "4GTfvd8hHBXKmxQLYOAMyI",
+    "name": "Sonic Surf City"
+   },
+   {
+    "id": "4I9RD8eWeP9tDpn62RWxRo",
+    "name": "The Mistletones"
+   },
+   {
+    "id": "3QeCfDSpqDYsEGXU0L3Qil",
+    "name": "Lord Douglas Byron"
+   },
+   {
+    "id": "5l1JT9nO6vqjoeLnl8yL73",
+    "name": "Three Aces & A Joker"
+   },
+   {
+    "id": "2a9qOSLKjWHy9hZCmCeG9e",
+    "name": "Billy Band"
+   },
+   {
+    "id": "6BDG5lVPfV1LhNLFilFUkE",
+    "name": "The Malibooz"
+   },
+   {
+    "id": "5YEcRSWjMUDMtfeVm8VkWO",
+    "name": "Alan Bernhoft"
+   },
+   {
+    "id": "368QQvIamnKKKUiYskBRZN",
+    "name": "The Bongos"
+   },
+   {
+    "id": "6sMbJYNAYUfXr84UvWS9VH",
+    "name": "Galaxies"
+   },
+   {
+    "id": "5a3xR15E057KUoCW5uA1t1",
+    "name": "Weazeldust"
+   },
+   {
+    "id": "2RtaQ1A3WsRMLa1QWVuYde",
+    "name": "Kludo White"
+   },
+   {
+    "id": "6dNJdxcfApzuUCZgMgMdck",
+    "name": "Brave Combo"
+   }
+  ],
+  "top_tracks": [
+   "5sCMsM7hFlYuNFob1KXGd6",
+   "2uYeSTaHMOsny17jOSE7uX",
+   "3edQ4T63wYLYVtHaLCoPMA",
+   "2bon56PXbc2CKYc1E6qxq8",
+   "0JAhDpqv6Pch6nIwtVzgIa"
+  ],
+  "checked": "2026-12-14"
  },
  "fabulous contraption": {
   "name": "Fabulous Contraption",
@@ -65709,7 +66910,99 @@
  },
  "gia margaret": {
   "name": "Gia Margaret",
-  "kind": "pending"
+  "kind": "similar",
+  "id": "7fnMav7xXJwwjbyWbSjF4C",
+  "guess": false,
+  "related": [
+   {
+    "id": "5zb7wVUx1vTXLB6HX26EnX",
+    "name": "Oberhofer"
+   },
+   {
+    "id": "77Rj6PHmQJFb8nbSH62y68",
+    "name": "Owen Pallett"
+   },
+   {
+    "id": "48BPwCMBASOwyaLkrgkBSG",
+    "name": "Ann Annie"
+   },
+   {
+    "id": "3lZVea5vMblL5FgiuWNeXD",
+    "name": "Feeling Blew"
+   },
+   {
+    "id": "0BNz24TKUn8Ov1ApFkLzA1",
+    "name": "Emile Mosseri"
+   },
+   {
+    "id": "2YYeCX4JhxVDbNfQR79ElJ",
+    "name": "Brad Oberhofer"
+   },
+   {
+    "id": "4MrQDA45Gd0llLrwFUzimG",
+    "name": "Flawed Mangoes"
+   },
+   {
+    "id": "2gzcB4vMIStEDZiQlvywGm",
+    "name": "The Vernon Spring"
+   },
+   {
+    "id": "0VIiIxTNLeJOPoMLabwNtr",
+    "name": "Florist"
+   },
+   {
+    "id": "3m2JMbwYgxHsgGHo3Ifdie",
+    "name": "Luisa Marion"
+   },
+   {
+    "id": "73MDShZzdL4vUGMkmXOG6X",
+    "name": "Haley Heynderickx"
+   },
+   {
+    "id": "4Rus30xX4FOv2cyeFI79Qh",
+    "name": "Elijah Fox"
+   },
+   {
+    "id": "0qzzGu8qpbXYpzgV52wOFT",
+    "name": "Bibio"
+   },
+   {
+    "id": "3kbxSeLvtQJkPCCh3ESKoe",
+    "name": "Video Days"
+   },
+   {
+    "id": "26MsHzLvNrTnU4QOKd9nXO",
+    "name": "Hana Stretton"
+   },
+   {
+    "id": "0klU31gyC6EZqKgLvVANCy",
+    "name": "tomcbumpz"
+   },
+   {
+    "id": "31klRMTQJ94NrxwIZJwJBY",
+    "name": "Yehezkel Raz"
+   },
+   {
+    "id": "7kSP0XY1UueKCMOGJhIV9N",
+    "name": "Masakatsu Takagi"
+   },
+   {
+    "id": "46QrQRXLvHhE54yH8J1fX7",
+    "name": "Vines"
+   },
+   {
+    "id": "3haVJx9TUcufYl1rPyH0iv",
+    "name": "Peter Broderick"
+   }
+  ],
+  "top_tracks": [
+   "24QnH4LamDh2UhhmHyXjE8",
+   "19jTCAxeVnkwKnWHSsdg0i",
+   "6IGq3RtjQ7o25MvImbKzRQ",
+   "2pYPEQSS326aYrLDXB4aS5",
+   "7IAJGCMkGDw9qM8UymtQoY"
+  ],
+  "checked": "2026-12-14"
  },
  "gigi rose": {
   "name": "Gigi Rose",
@@ -67190,7 +68483,99 @@
  },
  "gosika": {
   "name": "Gosika",
-  "kind": "pending"
+  "kind": "similar",
+  "id": "3JmEYpW5dPqVjThQEVbKLx",
+  "guess": false,
+  "related": [
+   {
+    "id": "7CaxbWiE57aPSc9wSnrC8E",
+    "name": "Gorgatron"
+   },
+   {
+    "id": "0FqSeResNKjcfK5wxXWnKj",
+    "name": "Spiritual Deception"
+   },
+   {
+    "id": "16k99xbYCpmWHoNZIbEguX",
+    "name": "Arise From Worms"
+   },
+   {
+    "id": "54hHvaP9y5oUGIZu5qg1wE",
+    "name": "Dog Tired"
+   },
+   {
+    "id": "09MzluVcf4z6MYjDLjuloa",
+    "name": "Godslut"
+   },
+   {
+    "id": "4yR1EVekWfi6T81yeVLTQA",
+    "name": "The Curse Made Flesh"
+   },
+   {
+    "id": "5GDFd20klrIuqrYDaOBqCG",
+    "name": "Intrepid"
+   },
+   {
+    "id": "2lIa3Ecutow4oBcKn3I4Ke",
+    "name": "Ravaged By The Yeti"
+   },
+   {
+    "id": "5LLvF5fnwqrmYWUj07asot",
+    "name": "Werewolves"
+   },
+   {
+    "id": "4Wl6PA1ABnzNQMnZd5cOOd",
+    "name": "Apogean"
+   },
+   {
+    "id": "46XPKhmZCbqaixuDpJsC4S",
+    "name": "Esodic"
+   },
+   {
+    "id": "3txcOpo6vlP0515bsl3jB0",
+    "name": "Xenosis"
+   },
+   {
+    "id": "5Aa9MZcjlFt2UbAlpyqTJn",
+    "name": "Celestial Scourge"
+   },
+   {
+    "id": "5C9G0P2L1oJicfvyDWRVat",
+    "name": "Freedom of Fear"
+   },
+   {
+    "id": "47zVXI4xGA5LmcGLhQkbSM",
+    "name": "Dissentient"
+   },
+   {
+    "id": "2HmMBFbrM4HtB6qzrmIeZi",
+    "name": "Victims of Contagion"
+   },
+   {
+    "id": "6ukSejOc0g8aGYslB16BDX",
+    "name": "Surgent"
+   },
+   {
+    "id": "1eCN54wbZcl5ipqb5u9LpK",
+    "name": "Carnal Savagery"
+   },
+   {
+    "id": "0y0jhJGgy98Whl3y5PsikD",
+    "name": "Eaten by Sharks"
+   },
+   {
+    "id": "3XoDjY6V07YGHB3bw8ux1k",
+    "name": "Celestial Sanctuary"
+   }
+  ],
+  "top_tracks": [
+   "6Ivgc0j89UsN5SGYuwpVQV",
+   "0xpmp7ozDhXmCnIBTmOZq7",
+   "4oBdMJBM9LEXjywg0mfGfT",
+   "3mvBLPdf42dk9ARw0Z9bNx",
+   "7tUsp70h0tWzLqSY3aJg6y"
+  ],
+  "checked": "2026-12-14"
  },
  "grace alexandra": {
   "name": "Grace Alexandra",
@@ -69736,7 +71121,100 @@
  },
  "gusto gusto": {
   "name": "Gusto Gusto",
-  "kind": "pending"
+  "kind": "similar",
+  "guess": true,
+  "candidates": 3,
+  "id": "6Wzi5jtc3bUbRCDa8xDS65",
+  "related": [
+   {
+    "id": "0NnVIhgFcdWRS4KDp6apKb",
+    "name": "Yurt Party"
+   },
+   {
+    "id": "0PMXT94QvouAOWxIK1dGAW",
+    "name": "Queen Kong"
+   },
+   {
+    "id": "0h8Rn0bzRuZIeuxISpIt5p",
+    "name": "Hello Tut Tut"
+   },
+   {
+    "id": "5GChCweKLeDm50dV2hnBYp",
+    "name": "Kallisto"
+   },
+   {
+    "id": "1XwWYdADnyQgbNfUne1sJS",
+    "name": "Greshka"
+   },
+   {
+    "id": "3psDjgu6lluBg3xFHOaKs0",
+    "name": "No Soap, Radio"
+   },
+   {
+    "id": "34JVnSRns9UE6jZOszrGmM",
+    "name": "Firetail"
+   },
+   {
+    "id": "7t4uTmD07qu8vQhyhU8LSa",
+    "name": "Headphones Jones"
+   },
+   {
+    "id": "5RNBQyLcfEDORJqU2nQkGi",
+    "name": "Bethlehem Casuals"
+   },
+   {
+    "id": "61hqfmMlgUtMplAAQl1Bfv",
+    "name": "Beat Fiasco"
+   },
+   {
+    "id": "5GwJf4rmQaNtNKph66vuxw",
+    "name": "shoom"
+   },
+   {
+    "id": "5o4Nc91pEuj7CScPNWSCs4",
+    "name": "Brennenstuhl"
+   },
+   {
+    "id": "6wylRAZvyqAVuzTps3CMom",
+    "name": "Nifty´s"
+   },
+   {
+    "id": "2q3Kc1ILDKgx63x7FZdaW9",
+    "name": "Bu Von Blume"
+   },
+   {
+    "id": "5U5fvUFqDH0XZWAslwhL63",
+    "name": "TRUTH ≠ TRIBE"
+   },
+   {
+    "id": "3B4OSYlS9rR3jrzl8FmA2a",
+    "name": "Le Beaubo"
+   },
+   {
+    "id": "3jwQvfI7ttx3qmFxXeVGTP",
+    "name": "The Breaks"
+   },
+   {
+    "id": "1KIpVzzt5I1x7rEamnPfiK",
+    "name": "Victory Soul Orchestra"
+   },
+   {
+    "id": "614GuLkaWGKWxfIGF5Idmt",
+    "name": "The Midnight Alliance"
+   },
+   {
+    "id": "7uqinGOYAPlVEln1tDJ0ZI",
+    "name": "The Seduceaphones"
+   }
+  ],
+  "top_tracks": [
+   "16PKtyinKt8HcGdPgMmGch",
+   "76AwMiMuNV1FlbGrHWJtOy",
+   "74CjhHicLGdk1onqAujagQ",
+   "1Nn5FJooJwS4gV5e760A30",
+   "5EgQ990mftJVxGhl3yDcCO"
+  ],
+  "checked": "2026-12-14"
  },
  "h1ghr season": {
   "name": "H1GHR SEASON",
@@ -77064,7 +78542,99 @@
  },
  "hu": {
   "name": "The Hu",
-  "kind": "pending"
+  "kind": "similar",
+  "id": "0b2B3PwcYzQAhuJacmcYgc",
+  "guess": false,
+  "related": [
+   {
+    "id": "4FmJD0mpgQ70SNt2EKK8tq",
+    "name": "Miracle Of Sound"
+   },
+   {
+    "id": "3uliAYf4KyTkBpVf3BiWVv",
+    "name": "SKÁLD"
+   },
+   {
+    "id": "4jpaXieuls7LVzG1uma5Rs",
+    "name": "Avatar"
+   },
+   {
+    "id": "67ps5pbKVO7V9Fcb4lTIXz",
+    "name": "Wind Rose"
+   },
+   {
+    "id": "7sTKZr30LqC928DZ5P9mNQ",
+    "name": "Heilung"
+   },
+   {
+    "id": "0WPCPYm5IDNtQjuJOGNPcy",
+    "name": "Brothers of Metal"
+   },
+   {
+    "id": "4Lm0pUvmisUHMdoky5ch2I",
+    "name": "Apocalyptica"
+   },
+   {
+    "id": "5t28BP42x2axFnqOOMg3CM",
+    "name": "Five Finger Death Punch"
+   },
+   {
+    "id": "2cToF7GZou0LEixRBI9WVN",
+    "name": "Jonny Hawkins"
+   },
+   {
+    "id": "3pulcT2wt7FEG10lQlqDJL",
+    "name": "Amon Amarth"
+   },
+   {
+    "id": "3o2dn2O0FCVsWDFSh8qxgG",
+    "name": "Sabaton"
+   },
+   {
+    "id": "3TOqt5oJwL9BE2NG9MEwDa",
+    "name": "Disturbed"
+   },
+   {
+    "id": "0BEI7i5sgUuivcfwXLzFmM",
+    "name": "Serj Tankian"
+   },
+   {
+    "id": "5X0N2k3qMnI8kSrGJT3kfT",
+    "name": "Eluveitie"
+   },
+   {
+    "id": "3jTlKw98Ql1jGRPYqhqHap",
+    "name": "Skindred"
+   },
+   {
+    "id": "4HFpzehKjow2WqU4EJ6Wy9",
+    "name": "Bloodywood"
+   },
+   {
+    "id": "2YRpsoIsb4KGe66E7hfEx5",
+    "name": "Matthew K. Heafy"
+   },
+   {
+    "id": "3HVdAiMNjYrQIKlOGxoGh5",
+    "name": "Rob Zombie"
+   },
+   {
+    "id": "0rEuaTPLMhlViNCJrg3NEH",
+    "name": "Beast In Black"
+   },
+   {
+    "id": "3OpqU68JpZlzvjAJj3B2Da",
+    "name": "Alestorm"
+   }
+  ],
+  "top_tracks": [
+   "2ZrXjxtER38OLNZrcqapb3",
+   "3yBr5dRJAbjppfxZg3OUWZ",
+   "7LSn5it9bQhJqyfEq1PM3l",
+   "7nqgVLMje8RzKrmNH2D6dg",
+   "5eQz0izxq1Hm5IH4MbCaHx"
+  ],
+  "checked": "2026-12-14"
  },
  "hubcaps": {
   "name": "Hubcaps",
@@ -78038,7 +79608,100 @@
  },
  "hybrid minds": {
   "name": "Hybrid Minds",
-  "kind": "pending"
+  "kind": "similar",
+  "guess": true,
+  "candidates": 4,
+  "id": "05lF0DUkLJqiW5o70SScyR",
+  "related": [
+   {
+    "id": "6m8itYST9ADjBIYevXSb1r",
+    "name": "Wilkinson"
+   },
+   {
+    "id": "3yDDYheQFqfhKZXdjFQuuP",
+    "name": "goddard."
+   },
+   {
+    "id": "2XRjIwgD0UiJXtx7Xzfy7w",
+    "name": "Charlotte Haining"
+   },
+   {
+    "id": "5pL8Q5xbDLEDE6JvYMXX9u",
+    "name": "Nu:Logic"
+   },
+   {
+    "id": "79PzyYqAyunWsVH4tY4vpr",
+    "name": "Pola & Bryson"
+   },
+   {
+    "id": "6SZvMOzWVSx6cWYGRrZh6d",
+    "name": "Monrroe"
+   },
+   {
+    "id": "1MW1wqNtF2hNgsPfGDhrHB",
+    "name": "Catching Cairo"
+   },
+   {
+    "id": "7vgZqCNS2Nah7tlpo7ZjC4",
+    "name": "Alexa Harley"
+   },
+   {
+    "id": "5TgQ66WuWkoQ2xYxaSTnVP",
+    "name": "Netsky"
+   },
+   {
+    "id": "51ferxocEKt0vjxzUsqyFX",
+    "name": "Emily Makis"
+   },
+   {
+    "id": "7pDBRy9uWy1zq5b0uXIABQ",
+    "name": "Nu:Tone"
+   },
+   {
+    "id": "1Jv2F8VFJsSr2XKte0vpbQ",
+    "name": "A Little Sound"
+   },
+   {
+    "id": "5xdizdgbQQvGAgAolGhpXr",
+    "name": "Friction"
+   },
+   {
+    "id": "2IP71LH7CbwddhsEXBI0fy",
+    "name": "1991"
+   },
+   {
+    "id": "1QMgre3BHX161ZHtWMUu6S",
+    "name": "Dimension"
+   },
+   {
+    "id": "75HK7rgkmDMTnWwwmcN53N",
+    "name": "Andy C"
+   },
+   {
+    "id": "0QaSiI5TLA4N7mcsdxShDO",
+    "name": "Sub Focus"
+   },
+   {
+    "id": "6QYdXToMo4XHnG1AnEVZYJ",
+    "name": "K Motionz"
+   },
+   {
+    "id": "0bxHci3JIhhKA53n8rH3tT",
+    "name": "High Contrast"
+   },
+   {
+    "id": "01K8GEMGGxtrQ4xjDmNLPs",
+    "name": "Logistics"
+   }
+  ],
+  "top_tracks": [
+   "2jtlU6H5C9WFB0x72f6YGo",
+   "5soWKIkC6GnpZT99IatCYq",
+   "6OcqU6LL9lAjxF2IdCLC6O",
+   "487Ump1JOYK3wSqB6KIOUd",
+   "4JnimorZCaqxTjClLY2nGD"
+  ],
+  "checked": "2026-12-14"
  },
  "i": {
   "name": "I",
@@ -83116,7 +84779,100 @@
  },
  "jaguar": {
   "name": "Jaguar",
-  "kind": "pending"
+  "kind": "similar",
+  "guess": true,
+  "candidates": 3,
+  "id": "2eXoEyhoSxGu7BFgHYLZiI",
+  "related": [
+   {
+    "id": "5SzxM9jZridZ5PiPbrHCdR",
+    "name": "Tytan"
+   },
+   {
+    "id": "4sWMI7YTP9rDfT7ebSsj2S",
+    "name": "Witchfynde"
+   },
+   {
+    "id": "0LRGRmVKnmhwnmAWWTxn8Z",
+    "name": "Savage"
+   },
+   {
+    "id": "6pp5z0t1YNfIRPIUb96UaO",
+    "name": "Chariot"
+   },
+   {
+    "id": "49meX9BCE9fdYxkv03iUtH",
+    "name": "Battleaxe"
+   },
+   {
+    "id": "0z1mEaZbxEwWWaZLsl46Wt",
+    "name": "Ostrogoth"
+   },
+   {
+    "id": "2JFzqHBpmyG5sii0vrnG1l",
+    "name": "Bitches Sin"
+   },
+   {
+    "id": "0R97Zv1iQRPyj4xPQfk1iV",
+    "name": "Mindless Sinner"
+   },
+   {
+    "id": "10GbS2wXfgCC9Zo29FHhgu",
+    "name": "Blitzkrieg"
+   },
+   {
+    "id": "65OModkIbyPG2IJV9LvmWm",
+    "name": "Tank"
+   },
+   {
+    "id": "6OVwBFKanMnyAvKvAQLotW",
+    "name": "Gotham City"
+   },
+   {
+    "id": "1EH9eSje47IiRyVsq3gfkl",
+    "name": "Raven"
+   },
+   {
+    "id": "1xUfcMarTKfum1EE0swabo",
+    "name": "Attacker"
+   },
+   {
+    "id": "3dZ9rVCmmqqn2lIWec80ZL",
+    "name": "Dark Star"
+   },
+   {
+    "id": "18KnUqz6bt99kVkCyQd1QL",
+    "name": "Witch Cross"
+   },
+   {
+    "id": "4nCR8CC7LUWd8mbBD4ksD4",
+    "name": "victim"
+   },
+   {
+    "id": "7h4Yzrj5efSdRp7gT78mSB",
+    "name": "Crossfire"
+   },
+   {
+    "id": "1urVyLjfYpkhcORUXUgy0p",
+    "name": "Gravestone"
+   },
+   {
+    "id": "1LNgvz72fQVLe7ZNIw6Ipo",
+    "name": "Satan"
+   },
+   {
+    "id": "5VuuqhhYM8cRN6yA0qrq6R",
+    "name": "Holocaust"
+   }
+  ],
+  "top_tracks": [
+   "1LPrDpGE0GhYUbC7749GDi",
+   "0C6lHCJHkcjLW0jr0DU9tD",
+   "2xAdXR9FJXdpeAMUd638py",
+   "2yGAN0WWWK1F9yGV9nOZok",
+   "4EwV2R3Gj61v6liXm3SHLD"
+  ],
+  "checked": "2026-12-14"
  },
  "jaguar jonze": {
   "name": "Jaguar Jonze",
@@ -87279,7 +89035,99 @@
  },
  "jimi the kween": {
   "name": "Jimi the Kween",
-  "kind": "pending"
+  "kind": "similar",
+  "id": "0GsG618ekRVVUw6shNuxT7",
+  "guess": false,
+  "related": [
+   {
+    "id": "4iK9LUQulxNjKxUQLAkIRs",
+    "name": "De Facto!!"
+   },
+   {
+    "id": "12i3Fuy843h7dY8wKp51u2",
+    "name": "HAI-LIFE"
+   },
+   {
+    "id": "68i7ezU149Uwm2KtqdPR74",
+    "name": "DJ Fruit Salad"
+   },
+   {
+    "id": "6VyjQGeO7nYahMpxkDSIAm",
+    "name": "Rockafellas"
+   },
+   {
+    "id": "6ODWCHwaxlbZ1ldPVlJqGD",
+    "name": "Darley"
+   },
+   {
+    "id": "1qn1rOuNCOu5SVaX0jgX7N",
+    "name": "The Lunar Society"
+   },
+   {
+    "id": "0P6OwtBYDXTCwksGaLFrts",
+    "name": "Chusap"
+   },
+   {
+    "id": "3wPGh0biziAGs3SlOkgZ5M",
+    "name": "Pirra"
+   },
+   {
+    "id": "4NStEEdNYCLBx2jwKGQhju",
+    "name": "Tina Says"
+   },
+   {
+    "id": "23npLTzKWtM5hAarOFpj6m",
+    "name": "The Gun"
+   },
+   {
+    "id": "45nmkIvpt1SCzsEENmhbJF",
+    "name": "Akala Newman"
+   },
+   {
+    "id": "5UeTExBbZXlzxbTtLXVoGj",
+    "name": "Alexa Leary"
+   },
+   {
+    "id": "0WU6YsmacGUm67dyOlTuzz",
+    "name": "DJ Resonate"
+   },
+   {
+    "id": "4bxUDYFtReRPY0uBnNyqFr",
+    "name": "Djanaba"
+   },
+   {
+    "id": "16cM5HFziqNPx2h4esvrOd",
+    "name": "BAVHU"
+   },
+   {
+    "id": "6DNQ1OEIfs3rBZzVuNU9EF",
+    "name": "Mowgli May"
+   },
+   {
+    "id": "28wXHbAlURouynzrnyTtv3",
+    "name": "AL!i"
+   },
+   {
+    "id": "1mxim9F0ZLP3iAEXT9YJ7B",
+    "name": "Jazzy Dale"
+   },
+   {
+    "id": "5N2sBmG2YLyvfoeKlmPQ6W",
+    "name": "Adam Noviello"
+   },
+   {
+    "id": "7gwCSMsg9puZVf7TxdPb57",
+    "name": "Paul Marshman"
+   }
+  ],
+  "top_tracks": [
+   "1FmggCwPGBdk0R6HJGPVNo",
+   "4MdFNU1CTGDco6Hqva7Sku",
+   "2aMdEevkOr5m1McjSrYvmz",
+   "5GAExis0jnpH1o6cPnGRta",
+   "7dZD7qeN1C8Jc3zufux7kC"
+  ],
+  "checked": "2026-12-14"
  },
  "jimmy barnes": {
   "name": "Jimmy Barnes",
@@ -87776,7 +89624,99 @@
  },
  "joan as police woman": {
   "name": "Joan as Police Woman",
-  "kind": "pending"
+  "kind": "similar",
+  "id": "6PBv8t9YTLggA9ZMwpeoqj",
+  "guess": false,
+  "related": [
+   {
+    "id": "3lmR0qMiGuoIF9UC54egcG",
+    "name": "Aldous Harding"
+   },
+   {
+    "id": "0ZUyFEafMwocvApBjTXvdo",
+    "name": "This Is The Kit"
+   },
+   {
+    "id": "75OpU10VolujEA1pl0h1dX",
+    "name": "Nadine Shah"
+   },
+   {
+    "id": "6cLEWhEKQl6nAvgr60M7zC",
+    "name": "Beth Orton"
+   },
+   {
+    "id": "3dmSPhg0tdao8ePj4pySJ5",
+    "name": "Tindersticks"
+   },
+   {
+    "id": "3TScZ6zJkavDy0tqoGqiCf",
+    "name": "John Grant"
+   },
+   {
+    "id": "0fqE57gXXTTqxXlFYVNG2u",
+    "name": "Jesca Hoop"
+   },
+   {
+    "id": "7t00AYOoiQrcgNlpTkNer6",
+    "name": "King Hannah"
+   },
+   {
+    "id": "7JY39clELNh1MLQBJs6MAk",
+    "name": "Mike Lindsay"
+   },
+   {
+    "id": "62NNHMoDbLSbR3THDaFNO7",
+    "name": "Rustin Man"
+   },
+   {
+    "id": "0jkK3K1ATFFHofEWjd2i00",
+    "name": "Laura Veirs"
+   },
+   {
+    "id": "4oCcCzMjKNCjQTzxtVlOJT",
+    "name": "Loma"
+   },
+   {
+    "id": "55dlp5I9jyc4UjzlrcKMnq",
+    "name": "Isobel Campbell"
+   },
+   {
+    "id": "2zAvisjImPICTNsRgagqlV",
+    "name": "Bonnie Prince Billy"
+   },
+   {
+    "id": "67pQ8Yr09zDDzzwWw3EG9R",
+    "name": "Martha Wainwright"
+   },
+   {
+    "id": "6VJZYivuYJGCrPuOAnI7Qo",
+    "name": "ANOHNI"
+   },
+   {
+    "id": "3pGgFAbmQ22e2LWjOtv5jH",
+    "name": "Melanie De Biasio"
+   },
+   {
+    "id": "2Lhs0asnFQiLuntn3s8p78",
+    "name": "Lambchop"
+   },
+   {
+    "id": "6ZWUhhSv3IahZyW5keNSxK",
+    "name": "Kristin Hersh"
+   },
+   {
+    "id": "7gqsi6aBSkRMJoL9psKqMr",
+    "name": "Bill Callahan"
+   }
+  ],
+  "top_tracks": [
+   "1bdwq9uYcFg3VuH8hRuKtn",
+   "5hSvum2N5pY3xtWtr7VKBk",
+   "5vUmlY6P9ZA3WoosABRUpp",
+   "6a8IhAkRuNI6IaLXSfjCIL",
+   "4cJ5AWBpMPnZ4Df6gFwz70"
+  ],
+  "checked": "2026-12-14"
  },
  "joanna weinberg": {
   "name": "Joanna Weinberg",
@@ -87784,7 +89724,99 @@
  },
  "joanne": {
   "name": "Joanne",
-  "kind": "pending"
+  "kind": "similar",
+  "id": "0aHcdeP3SwSYZsCtUbvSf7",
+  "guess": false,
+  "related": [
+   {
+    "id": "3fyHEOOcbca0AhyPGLErpG",
+    "name": "BZ"
+   },
+   {
+    "id": "1umoTEAL97Q6OAS1KX2RX3",
+    "name": "TV Rock"
+   },
+   {
+    "id": "7IVNy1O72ZhnPrY8OgsQQW",
+    "name": "Solitaire"
+   },
+   {
+    "id": "3KT9AeoTUPHKnntwQxlP9S",
+    "name": "Young Divas"
+   },
+   {
+    "id": "2ZW29i2YE4YDQf6WemPJ4W",
+    "name": "Paul Mac"
+   },
+   {
+    "id": "6ieVhWXtOmK6DO6dmX7Eko",
+    "name": "Sneaky Sound System"
+   },
+   {
+    "id": "2ERiiffNNJ0ChWyGeNje3h",
+    "name": "T-Shirt"
+   },
+   {
+    "id": "34sQ4BJAwfwQsn9OgJtIzj",
+    "name": "The Potbelleez"
+   },
+   {
+    "id": "3NjAruKAeWHL1nCIoGESIF",
+    "name": "Dukes of Windsor"
+   },
+   {
+    "id": "2bop3g5CenEGW8U6PwTwNA",
+    "name": "Cabin Crew"
+   },
+   {
+    "id": "1FVde0sblgQ8qHuxKjyWiB",
+    "name": "The Similou"
+   },
+   {
+    "id": "6QLt0DLtZG2ksJhs7XS8a1",
+    "name": "Slinkee Minx"
+   },
+   {
+    "id": "3YUrEElXpqiPSbffh9XXZd",
+    "name": "Rogue Traders"
+   },
+   {
+    "id": "5GcJzBKJAFdVLk5gaW0qDH",
+    "name": "Euphoria"
+   },
+   {
+    "id": "0qSZNPG4MgTFT1WQ7F2nIq",
+    "name": "Moustache"
+   },
+   {
+    "id": "6lFnLt6t0Wyq87KQK19BkA",
+    "name": "Nikki Webster"
+   },
+   {
+    "id": "5M0fvL9GMc2zTuIIQwresj",
+    "name": "Vanessa Amorosi"
+   },
+   {
+    "id": "2CiKl2xJiNEEUbUO5FpeDI",
+    "name": "Dannii"
+   },
+   {
+    "id": "49NJc5qDmCRsN3SsBAqEa4",
+    "name": "Natalie Bassingthwaighte"
+   },
+   {
+    "id": "07lgEPGfoA4Lqos6YGYPDU",
+    "name": "Ricki-Lee"
+   }
+  ],
+  "top_tracks": [
+   "325FgLfQLrjhAeLCBVNvLt",
+   "7H1ZlpSpcrCwcfpxNLcfsb",
+   "6szO4p7tbq9oALQ87wvwBa",
+   "2EG9yhWvvOZYwAKwmGoRGX",
+   "5sHg6GHd2J0EvA4mMQ7l1L"
+  ],
+  "checked": "2026-12-14"
  },
  "joaq": {
   "name": "JOAQ",
@@ -89221,7 +91253,8 @@
  },
  "jon cleary and the absolute monster gentlemen": {
   "name": "Jon Cleary & The Absolute Monster Gentlemen",
-  "kind": "pending"
+  "kind": "unmatched",
+  "checked": "2026-12-14"
  },
  "jonah kagen": {
   "name": "Jonah Kagen",
@@ -90234,7 +92267,99 @@
  },
  "joshua burnside": {
   "name": "Joshua Burnside",
-  "kind": "pending"
+  "kind": "similar",
+  "id": "244AFgFclA9c1IcjWOAqoV",
+  "guess": false,
+  "related": [
+   {
+    "id": "5vQdYaBacVe00yHMbpnRVa",
+    "name": "Niamh Regan"
+   },
+   {
+    "id": "52HjDHLlkCYt5Pemr9wefL",
+    "name": "Anna Mieke"
+   },
+   {
+    "id": "4h3AcEZW420n041l42tmFH",
+    "name": "Laura Quirke"
+   },
+   {
+    "id": "34Or4SetJBRvrlE8AO1qDO",
+    "name": "Ye Vagabonds"
+   },
+   {
+    "id": "6Th5PnKHXHqchkCl7pXeHz",
+    "name": "Lewis McLaughlin"
+   },
+   {
+    "id": "1UQRtt7eHW6Bt4INNTUtb3",
+    "name": "Johnny Flynn"
+   },
+   {
+    "id": "65e1Cbe2aHPAXiLWBJaYbk",
+    "name": "Rachel Sermanni"
+   },
+   {
+    "id": "2QDqviufSdQFiUgF6HsvfM",
+    "name": "Rua Rí"
+   },
+   {
+    "id": "0WJc0VDtzsLIk33XRB20Dy",
+    "name": "Fionn Regan"
+   },
+   {
+    "id": "3TzSVg2vePWnfYCTNo3Mx6",
+    "name": "Lemoncello"
+   },
+   {
+    "id": "69piW3ldzIeMfFEVN6rT4T",
+    "name": "DUG"
+   },
+   {
+    "id": "6P6SqdQjXIzTWKj5QBWliY",
+    "name": "Alana Henderson"
+   },
+   {
+    "id": "3ZKyADicHqelBDeADLutiu",
+    "name": "Flyte"
+   },
+   {
+    "id": "3hThC58n5Lt8GC656aSYNQ",
+    "name": "Rónán Ó Snodaigh"
+   },
+   {
+    "id": "4RhFWLvAR5H5uXvjWVmxMG",
+    "name": "David Keenan"
+   },
+   {
+    "id": "6BJ7iUkCa68mX6UnFBwzsV",
+    "name": "Cinder Well"
+   },
+   {
+    "id": "7BHdwnkL0tV0SpfhTVRTjU",
+    "name": "Myles O'Reilly"
+   },
+   {
+    "id": "6TTJ0xLPPNDyv4bXyukzU4",
+    "name": "Sam Amidon"
+   },
+   {
+    "id": "3fZ2IQpHixtBtUtDo7MWpV",
+    "name": "Lisa O'Neill"
+   },
+   {
+    "id": "0rTLBFOKCk6yirTHkvuA6g",
+    "name": "Niall McCabe"
+   }
+  ],
+  "top_tracks": [
+   "5JBK4HU3NZimthlUxfRomf",
+   "3jaRg4yL7C5HtFKGyZwz73",
+   "5K0E0tF6ijFnQ7FGvatgl9",
+   "43vE0o1CMPiG0PfDUSgsRU",
+   "08TCGyfnBK1c4D1lrGqaxN"
+  ],
+  "checked": "2026-12-14"
  },
  "joshua idehen": {
   "name": "Joshua Idehen",
@@ -96010,7 +98135,100 @@
  },
  "kito": {
   "name": "Kito",
-  "kind": "pending"
+  "kind": "similar",
+  "guess": true,
+  "candidates": 3,
+  "id": "3FLUBwpAnaIlIKeaBfsxFe",
+  "related": [
+   {
+    "id": "2kLa7JZu4Ijdz1Gle2khZh",
+    "name": "TSHA"
+   },
+   {
+    "id": "0GG2cWaonE4JPrjcCCQ1EG",
+    "name": "SG Lewis"
+   },
+   {
+    "id": "5ITI6SEoUZMIXXkzCfr4oE",
+    "name": "Aluna"
+   },
+   {
+    "id": "2izgj6WOKJsuCRCQUKOoVO",
+    "name": "Nonô"
+   },
+   {
+    "id": "28yVvEvA2lT3K5RNIhV1Dj",
+    "name": "BAYNK"
+   },
+   {
+    "id": "0Fb9qTWnjsB90xH3zWr4oa",
+    "name": "Kareen Lomax"
+   },
+   {
+    "id": "43UmVQp9qZILibJ5vHq21k",
+    "name": "Austin Millz"
+   },
+   {
+    "id": "0XSz7OqyhKBKRq4ZU8WpAo",
+    "name": "kamille"
+   },
+   {
+    "id": "1kMPdZQVdUhMDKDWOJM5iK",
+    "name": "Tkay Maidza"
+   },
+   {
+    "id": "6UtYvUtXnmg5EtllDFlWp8",
+    "name": "CHIKA"
+   },
+   {
+    "id": "3NKVm2Jedcf6ibJr6pMUVx",
+    "name": "Jayda G"
+   },
+   {
+    "id": "0Adbm5kzcPUxFybf9fhjgG",
+    "name": "Coco & Breezy"
+   },
+   {
+    "id": "2s6lxOYvvCvzpHtd3VyuMj",
+    "name": "Uffie"
+   },
+   {
+    "id": "1np8xozf7ATJZDi9JX8Dx5",
+    "name": "salute"
+   },
+   {
+    "id": "5d6YpWfrSRRZBTgfLt0xcz",
+    "name": "Tara Carosielli"
+   },
+   {
+    "id": "26OrZl5U3VNGHU9qUj8EcM",
+    "name": "Shift K3Y"
+   },
+   {
+    "id": "3zOUpziwcfY2bCh4VyJ4Am",
+    "name": "NJOMZA"
+   },
+   {
+    "id": "3VwKSHAfgzV1DOHV0aANCI",
+    "name": "TOKiMONSTA"
+   },
+   {
+    "id": "4csQIMQm6vI2A2SCVDuM2z",
+    "name": "Hayden James"
+   },
+   {
+    "id": "31Eea8xaK1xAMyJy2iWE0z",
+    "name": "Eden Prince"
+   }
+  ],
+  "top_tracks": [
+   "4qrP6yd1i6ZRP543jECwIg",
+   "7ETxvXQ5oWFRfAfaIEimAG",
+   "4cCfprh4NrvyLGKN2rOCO7",
+   "3IqwOIVNLdBs7av6n8Plrt",
+   "2m3RjRXib3un5AEh08k8Fe"
+  ],
+  "checked": "2026-12-14"
  },
  "kitty daisy and lewis": {
   "name": "Kitty, Daisy & Lewis",
@@ -98790,7 +101008,100 @@
  },
  "lachie gill": {
   "name": "Lachie Gill",
-  "kind": "pending"
+  "kind": "similar",
+  "guess": true,
+  "candidates": 2,
+  "id": "3Zzo9G7beienFXgXl0N3IJ",
+  "related": [
+   {
+    "id": "3rdrSPCm79giupKxBpbaa1",
+    "name": "Chriddy Black"
+   },
+   {
+    "id": "691ZVArJAwoNrE53KuQUZx",
+    "name": "Robbie Dolan"
+   },
+   {
+    "id": "5iNiEMqAmikr9NHQlaujGg",
+    "name": "Ethan Beckton"
+   },
+   {
+    "id": "3U0qz6QvONMmrEb3gO1jZN",
+    "name": "Mason Watts"
+   },
+   {
+    "id": "00eBZtIQVnVtZHOW1qDDDn",
+    "name": "Matthew Nolan"
+   },
+   {
+    "id": "7sk728qlOvcqjDkAe7oEum",
+    "name": "James Bradshaw"
+   },
+   {
+    "id": "5jBXUdZ1qWKhy263U0nXPs",
+    "name": "Atticus Blue"
+   },
+   {
+    "id": "5tPTpbUqEfk2JU979vtzzM",
+    "name": "Reagan Beem"
+   },
+   {
+    "id": "3ytwXQ80jtpvShWpla6pje",
+    "name": "Daniel Shaw"
+   },
+   {
+    "id": "5xoERNSvFkLef8Lkupbu4t",
+    "name": "Jamie Grey"
+   },
+   {
+    "id": "41l2yNxDG4VydqE4lvbm1y",
+    "name": "Bradley Marshall"
+   },
+   {
+    "id": "6o48etq0sWdCaAjVq1i9Fb",
+    "name": "Tim Gallagher"
+   },
+   {
+    "id": "0sYD7tLwt7uBajEg4adh6u",
+    "name": "Ewan Mainwood"
+   },
+   {
+    "id": "3PCLW19fnTodpwRbFn8ky7",
+    "name": "Justin Miguel"
+   },
+   {
+    "id": "3pg3Sp6CAX6gAt0ppey9dA",
+    "name": "Luca George"
+   },
+   {
+    "id": "42QiPMyPh52FgtTOt2ckqs",
+    "name": "AYDAN"
+   },
+   {
+    "id": "55VbVrjmAWcvCknVFfPzvK",
+    "name": "Grace Davies"
+   },
+   {
+    "id": "5QclwTG2aoAwoeBBphkegt",
+    "name": "Michael Rice"
+   },
+   {
+    "id": "4MNXrE9MKatoDYCexgnXVi",
+    "name": "Finnian Johnson"
+   },
+   {
+    "id": "2lE0RqKJ3Exo9JkO9ngkK0",
+    "name": "Theoni Marks"
+   }
+  ],
+  "top_tracks": [
+   "4th2RfrPS88V3yY33N0nRJ",
+   "3Xm6fysXfjFtabHYe4cifr",
+   "157KFG8lqxLxejMIwDsBl4",
+   "5WFQjkbMCTkq5oK1VkG6NX",
+   "6zcbD3JSXLcBMHjOEreQHA"
+  ],
+  "checked": "2026-12-14"
  },
  "lachlan": {
   "name": "LACHLAN",
@@ -105894,7 +108205,99 @@
  },
  "luca fogale": {
   "name": "Luca Fogale",
-  "kind": "pending"
+  "kind": "similar",
+  "id": "3GKdEPHUSBp3iNT4SG2Med",
+  "guess": false,
+  "related": [
+   {
+    "id": "2NuHJNDBd9Vq4k09qrXibo",
+    "name": "Jordan Hart"
+   },
+   {
+    "id": "1hJO0ngj5eZT0uNzuZpXi8",
+    "name": "Boundary Run"
+   },
+   {
+    "id": "4S3VOqqGguEZu3vbJMig4t",
+    "name": "Garrett Kato"
+   },
+   {
+    "id": "3cqjRMFHyTEbY3Gq1P7sAl",
+    "name": "Blakey"
+   },
+   {
+    "id": "19OAtq7pNHnBRKJORFeahx",
+    "name": "Hayden Calnin"
+   },
+   {
+    "id": "2gzH4rGNFJeNg13yv2uI4L",
+    "name": "Jon Bryant"
+   },
+   {
+    "id": "6Gt5kTPVe7tuYK44gRPVdJ",
+    "name": "sød ven"
+   },
+   {
+    "id": "5Ld19xtpAR80G2boTcHaVx",
+    "name": "Harrison Storm"
+   },
+   {
+    "id": "0A3HlWZGV8WrCcqxKM2neg",
+    "name": "Riley Pearce"
+   },
+   {
+    "id": "3LE4OOntA2Yq3x1TTuQURx",
+    "name": "Ed Patrick"
+   },
+   {
+    "id": "5eNDu0xRakAeO0Za8pRIuG",
+    "name": "Portair"
+   },
+   {
+    "id": "6DchmKCVOKK707FCrLFFDW",
+    "name": "Ed Prosek"
+   },
+   {
+    "id": "4e96iK3tKVtBuCdQPjoik8",
+    "name": "Voyageur"
+   },
+   {
+    "id": "4BXF9pCPS864m8VMjuR4Pl",
+    "name": "Davis John Patton"
+   },
+   {
+    "id": "3UAk61T8PItbpgEi9u7ofY",
+    "name": "Andrew Belle"
+   },
+   {
+    "id": "1PoeBBWMjWc0F7MeduJE2k",
+    "name": "The Neighborly"
+   },
+   {
+    "id": "6CQ7EYVHudzCArbeXZYV4e",
+    "name": "Marti West"
+   },
+   {
+    "id": "0f1BcubFYDkGOTA0bJ0u1w",
+    "name": "Emily Rowed"
+   },
+   {
+    "id": "0gX4Kuwic0S5GfOp1oBZYC",
+    "name": "Secret Nation"
+   },
+   {
+    "id": "5a1CkvrJSjRH8ZzWTMRsCd",
+    "name": "Nathan Ball"
+   }
+  ],
+  "top_tracks": [
+   "63RRLZOcm6hiSIIFp6OQb8",
+   "0CvfF9nVKddYyBAWR4zleK",
+   "26EkeLeja4s2vPZbjg2X3z",
+   "2HhfQkUXa5XJ5Kn5AcIfdc",
+   "1qC6SZaWSp1mc5KlTQqTTA"
+  ],
+  "checked": "2026-12-14"
  },
  "luca garcia": {
   "name": "Luca Garcia",
@@ -106856,7 +109259,100 @@
  },
  "luka bloom": {
   "name": "Luka Bloom",
-  "kind": "pending"
+  "kind": "similar",
+  "guess": true,
+  "candidates": 3,
+  "id": "39E69agNUFWOZEzO24bjpo",
+  "related": [
+   {
+    "id": "1zm4Wf8g8vXufWAKhYtZvb",
+    "name": "Martyn Joseph"
+   },
+   {
+    "id": "16jnz1GU2KwCtBMc7zmClK",
+    "name": "Mike Scott"
+   },
+   {
+    "id": "08YnZ1u94kQ47JW7wVUume",
+    "name": "Declan O'Rourke"
+   },
+   {
+    "id": "7lqVTxfOywIDg6yGHUiwTJ",
+    "name": "Mary Coughlan"
+   },
+   {
+    "id": "25uHIpsCWoj8wEHFOEhbuV",
+    "name": "Emily Barker"
+   },
+   {
+    "id": "6YUCNP1BG3eCUWQ3zdSSRk",
+    "name": "Thea Gilmore"
+   },
+   {
+    "id": "7zzsdcNemyhcNk2wpNsXZt",
+    "name": "Sinéad Lohan"
+   },
+   {
+    "id": "2szQRWh2F0RUs9bkbepwok",
+    "name": "Hothouse Flowers"
+   },
+   {
+    "id": "2SEqd0JPAWEv39Pm4wMShS",
+    "name": "Freddie White"
+   },
+   {
+    "id": "1z98aCtgTzyUkAHR50ryFN",
+    "name": "Teddy Thompson"
+   },
+   {
+    "id": "5w75MoT8FfcGOMgjgrj1cz",
+    "name": "Richard Thompson"
+   },
+   {
+    "id": "7lauB9o5ZYmU5lTBOw7w8L",
+    "name": "Paul Brady"
+   },
+   {
+    "id": "0TeVWuc8Sw05X4Qkl3AA5r",
+    "name": "Joe Henry"
+   },
+   {
+    "id": "05ogEz22oUgv0NcSmfWpbW",
+    "name": "Steve Wickham"
+   },
+   {
+    "id": "50SDcJ4wO9jS355IoJc7O9",
+    "name": "Eleanor McEvoy"
+   },
+   {
+    "id": "2cn0bqmFh4gwh06tnEAQni",
+    "name": "Kieran Goss"
+   },
+   {
+    "id": "1YHKDPqd413c6QH1d3Pgua",
+    "name": "Susan O'Neill"
+   },
+   {
+    "id": "2MWKhzU2iggdtLs4xLTqrP",
+    "name": "John Gorka"
+   },
+   {
+    "id": "25W55yzID8F5bRKG8Zg2IA",
+    "name": "Mary Black"
+   },
+   {
+    "id": "3aQzmN6t6h7hpWAjN1L0pJ",
+    "name": "Heidi Talbot"
+   }
+  ],
+  "top_tracks": [
+   "2PXbSyLoEti71VDLKNpfHv",
+   "7kN5we68BBXSrwdEDvqTVT",
+   "3DBEUYIAOduUbyAMvOR47M",
+   "6wIxdXQTs0ofHsoOCgGX8S",
+   "2SebWF7cPp0h9WWt1vuD06"
+  ],
+  "checked": "2026-12-14"
  },
  "luke saunders": {
   "name": "Luke Saunders",
@@ -107682,7 +110178,99 @@
  },
  "maelo ruiz": {
   "name": "Maelo Ruiz",
-  "kind": "pending"
+  "kind": "similar",
+  "id": "3HyrDGPLI0c9Rd8luuO0zw",
+  "guess": false,
+  "related": [
+   {
+    "id": "3L3YHYkS8b2vgAbnqBTXrE",
+    "name": "David Pabon"
+   },
+   {
+    "id": "7wOZy3KdFVVINgNFFxkxwO",
+    "name": "Jerry Rivera"
+   },
+   {
+    "id": "5Wg6XnPTp0xXxFCjywwR9I",
+    "name": "Eddie Santiago"
+   },
+   {
+    "id": "2EIZodXJHserIu4pGNfD3Z",
+    "name": "Willie Gonzalez"
+   },
+   {
+    "id": "1zng9JZpblpk48IPceRWs8",
+    "name": "Grupo Niche"
+   },
+   {
+    "id": "1iVpMZKqpnZWfCXO2vIozm",
+    "name": "Mickey Taveras"
+   },
+   {
+    "id": "4vOycwLXdkMMzpZW04VW5m",
+    "name": "Tito Nieves"
+   },
+   {
+    "id": "27vNK840zYq6IfDijHPsv1",
+    "name": "Gilberto Santa Rosa"
+   },
+   {
+    "id": "4N5fp4zhTsVITZTVfsXpc2",
+    "name": "Víctor Manuelle"
+   },
+   {
+    "id": "1S0uvW1rgvtkNGma9su3fJ",
+    "name": "Rey Ruiz"
+   },
+   {
+    "id": "4152ZUds7gXsqYQexUonDP",
+    "name": "Grupo Galé"
+   },
+   {
+    "id": "3HpdzWUn8T827FFvfJhioT",
+    "name": "Viti Ruiz"
+   },
+   {
+    "id": "2BXQwWUSIivZCgT0EqLx6g",
+    "name": "Hansel Y Raul"
+   },
+   {
+    "id": "2rwLjVHS15sfzciKXXNbgA",
+    "name": "Yiyo Sarante"
+   },
+   {
+    "id": "4dboOLuCgBpq31GG6xov2S",
+    "name": "Los Titanes"
+   },
+   {
+    "id": "54U4dKVzcGNdXoi0wncIE9",
+    "name": "Óscar Quesada"
+   },
+   {
+    "id": "2kgCV0fFS0wt3q6M5B39nH",
+    "name": "Tito Rojas"
+   },
+   {
+    "id": "3Yg61bt7pZYX1bbMXEj8oY",
+    "name": "Tony Vega"
+   },
+   {
+    "id": "6RMWFexOHVj5ctezneQH5v",
+    "name": "Andy Montañez"
+   },
+   {
+    "id": "2pZ81eCkqxemIjqqfE1fhE",
+    "name": "Guayacán Orquesta"
+   }
+  ],
+  "top_tracks": [
+   "2ozSogNm6z9G2Uv6a9iji4",
+   "2YzhQEikYymq0HR9oc0EGT",
+   "5WyX397vZTvYQwSrylCka0",
+   "2URe3fGSKuCh8v0d49lsNU",
+   "7FntdQdzMcHcD4QhItlq9s"
+  ],
+  "checked": "2026-12-14"
  },
  "maggie pills": {
   "name": "The Maggie Pills",
@@ -109163,7 +111751,99 @@
  },
  "malugi": {
   "name": "Malugi",
-  "kind": "pending"
+  "kind": "similar",
+  "id": "50udUOTR7dQUgyPwPuCLM6",
+  "guess": false,
+  "related": [
+   {
+    "id": "7mycnkT3eOskxxGbN9skkV",
+    "name": "Diffrent"
+   },
+   {
+    "id": "0qqVoFZdP1OB0N9FkGfJ4D",
+    "name": "Janis Zielinski"
+   },
+   {
+    "id": "2b1Yc522In2BV3Q1fj2JzY",
+    "name": "DATSKO"
+   },
+   {
+    "id": "0fwVrpm40ibmSV0BNqbQgT",
+    "name": "Baron Von Trax"
+   },
+   {
+    "id": "3gWrhUgsZptXzw4SHZUgOl",
+    "name": "WOLTERS"
+   },
+   {
+    "id": "7fv38XqMnjKou11W8jG4aK",
+    "name": "DJ IP"
+   },
+   {
+    "id": "1crvHImsszKXTJr4wsOPhe",
+    "name": "Kyle Starkey"
+   },
+   {
+    "id": "38nG2aneQSUwlhbhXXZhxl",
+    "name": "Benwal"
+   },
+   {
+    "id": "2A4uiWrfuBpVFugyvxAt4c",
+    "name": "Pegassi"
+   },
+   {
+    "id": "5ye3YheRaIaodo3nid7Wxz",
+    "name": "Upper90"
+   },
+   {
+    "id": "4lBSzo2LS8asEzoePv6VLM",
+    "name": "DJ Daddy Trance"
+   },
+   {
+    "id": "6fm5VHP6gIiZZsOhphNpXy",
+    "name": "Luvstruck"
+   },
+   {
+    "id": "3f0kobRhjLIHJna3UsEqim",
+    "name": "Clouds"
+   },
+   {
+    "id": "72w1EkEE1vlElW5FnbVAiY",
+    "name": "Jim Jonathan"
+   },
+   {
+    "id": "5CyxC6fwavhoRAf1n9n7wh",
+    "name": "Centre Court"
+   },
+   {
+    "id": "4udW3rcRXEmwm706eR5h8u",
+    "name": "t e s t p r e s s"
+   },
+   {
+    "id": "5tcwaJBUyEdxQxvieuQxU7",
+    "name": "DJ HEARTSTRING"
+   },
+   {
+    "id": "266LAiHzDxPPRJldh2CPX0",
+    "name": "Ollie Lishman"
+   },
+   {
+    "id": "7zlHS8g9lQlu3aHWNe4Pfr",
+    "name": "MCYL"
+   },
+   {
+    "id": "6xjjzzfzi4sSbwwZvRYENH",
+    "name": "NewTone"
+   }
+  ],
+  "top_tracks": [
+   "6Gzd1wfVKRoBg9EhcC1ytq",
+   "733ZMpt1GGJNAdCUM1BwFm",
+   "2MNZoKTpk2jYMIjTKihdaH",
+   "0SyWhkrm6yBPgqliVB7MP9",
+   "0cYXIJD4CcPiQOwpbNkXbC"
+  ],
+  "checked": "2026-12-14"
  },
  "malux": {
   "name": "Malux",
@@ -113834,7 +116514,100 @@
  },
  "merve": {
   "name": "Merve",
-  "kind": "pending"
+  "kind": "similar",
+  "guess": true,
+  "candidates": 2,
+  "id": "2KpZq6v5x1ChEAg4hDZIzf",
+  "related": [
+   {
+    "id": "3IhYyWDfulEGRueyoKc2i9",
+    "name": "AUNTY EL"
+   },
+   {
+    "id": "4JHCLSfZ83hTXUsYAaJpke",
+    "name": "MOOD"
+   },
+   {
+    "id": "1ZSkSa0zHZZGdUioi49SeM",
+    "name": "Majitope"
+   },
+   {
+    "id": "7sAet76XSd7BFuM8uJSrb3",
+    "name": "Digital Witchcraft with Habersham"
+   },
+   {
+    "id": "0sOfl4n1FDYFrvmPN0o1IN",
+    "name": "Like Glue"
+   },
+   {
+    "id": "3fwom3Ogbg0GiUmlIvrfyj",
+    "name": "Highland Bird"
+   },
+   {
+    "id": "4CExzaZUvy1LFL7GcFVhrM",
+    "name": "Wired7i"
+   },
+   {
+    "id": "7ujzbc00iulzWkHSdw0eG8",
+    "name": "UMM"
+   },
+   {
+    "id": "2cZAnj7pCvv9l65VYC6xvb",
+    "name": "Arle Quinn"
+   },
+   {
+    "id": "4LGYPL7TjMLeV2VXz8835r",
+    "name": "Paulina Steel"
+   },
+   {
+    "id": "27zbmLhNHbe0QHpBT7Ci3z",
+    "name": "BeMyGuest"
+   },
+   {
+    "id": "0GsCU8ZNG9JWJRdJxACcxj",
+    "name": "DJ Applebad"
+   },
+   {
+    "id": "4mRi0ovKa1tAnjt3LTLW4N",
+    "name": "Jazzykat"
+   },
+   {
+    "id": "3AK2SpgbcjYMQu3K7uMR8f",
+    "name": "Tronso & Superanders"
+   },
+   {
+    "id": "4tgiT9cE1UMRTV9k9fTL0I",
+    "name": "Frank K Pini/alex Apple Vs Alex Prati/marco Larini"
+   },
+   {
+    "id": "5MX7Y7guF0kZsXQgYzhZJf",
+    "name": "Funk Harmony Park"
+   },
+   {
+    "id": "08bSCDvKFIKiEMTubAGXy0",
+    "name": "Chemical Modulation"
+   },
+   {
+    "id": "3prkc4nlDgxRx7EA1OaPoL",
+    "name": "Corcra"
+   },
+   {
+    "id": "6jogwN7NLzYGj3IBkDaH89",
+    "name": "Oddtechaudio"
+   },
+   {
+    "id": "4rIVS8dMY9pjOI2vaY5Bei",
+    "name": "Geedubya"
+   }
+  ],
+  "top_tracks": [
+   "5hdtrIcWbEVL4Z6bNhgVdL",
+   "68Gkp29Z1ihqMLqJp9I1No",
+   "54JCrZ6yl8JhPUErW3V6CJ",
+   "7nGaDTbNDTs8WJOFbXBfT7",
+   "7vrcK23PxyfUMS6Xczr2p4"
+  ],
+  "checked": "2026-12-14"
  },
  "meshky": {
   "name": "Meshky",
@@ -113937,7 +116710,99 @@
  },
  "metric": {
   "name": "Metric",
-  "kind": "pending"
+  "kind": "similar",
+  "id": "1rCIEwPp5OnXW0ornlSsRl",
+  "guess": false,
+  "related": [
+   {
+    "id": "1l9d7B8W0IHy3LqWsxP2SH",
+    "name": "Phantogram"
+   },
+   {
+    "id": "053q0ukIDRgzwTr4vNSwab",
+    "name": "Grimes"
+   },
+   {
+    "id": "3TNt4aUIxgfy9aoaft5Jj2",
+    "name": "Yeah Yeah Yeahs"
+   },
+   {
+    "id": "3jOstUTkEu2JkjvRdBA5Gu",
+    "name": "Weezer"
+   },
+   {
+    "id": "26T3LtbuGT1Fu9m0eRq5X3",
+    "name": "Cage The Elephant"
+   },
+   {
+    "id": "2n6FviARgtjjimZXu18uRM",
+    "name": "Le Tigre"
+   },
+   {
+    "id": "0SwO7SWeDHJijQ3XNS7xEE",
+    "name": "MGMT"
+   },
+   {
+    "id": "7gjAu1qr5C2grXeQFFOGeh",
+    "name": "Passion Pit"
+   },
+   {
+    "id": "1tqZaCwM57UFKjWoYwMLrw",
+    "name": "The Cardigans"
+   },
+   {
+    "id": "3kVUvbeRdcrqQ3oHk5hPdx",
+    "name": "GROUPLOVE"
+   },
+   {
+    "id": "74XFHRwlV6OrjEM0A2NCMF",
+    "name": "Paramore"
+   },
+   {
+    "id": "6Jrxnp0JgqmeUX1veU591p",
+    "name": "Santigold"
+   },
+   {
+    "id": "6zvul52xwTWzilBZl6BUbT",
+    "name": "Pixies"
+   },
+   {
+    "id": "0XNa1vTidXlvJ2gHSsRi4A",
+    "name": "Franz Ferdinand"
+   },
+   {
+    "id": "5SHQUMAmEK5KmuSb0aDvsn",
+    "name": "Hole"
+   },
+   {
+    "id": "3HJIB8sYPyxrFGuwvKXSLR",
+    "name": "TV On The Radio"
+   },
+   {
+    "id": "6CWTBjOJK75cTE8Xv8u1kj",
+    "name": "Feist"
+   },
+   {
+    "id": "0C0XlULifJtAgn6ZNCW2eu",
+    "name": "The Killers"
+   },
+   {
+    "id": "40Yq4vzPs9VNUrIBG5Jr2i",
+    "name": "The Smashing Pumpkins"
+   },
+   {
+    "id": "0epOFNiUfyON9EYx7Tpr6V",
+    "name": "The Strokes"
+   }
+  ],
+  "top_tracks": [
+   "0cahtHEywK64NSWqm2SDTi",
+   "60TThBDrPpek5k520l0W0L",
+   "72hSmnleYTiiOo23q8ZJIS",
+   "6JhUq57XpJeNMxboI4Ne3S",
+   "5yaEx1flpZmNBiPyAT8iUx"
+  ],
+  "checked": "2026-12-14"
  },
  "mia koden": {
   "name": "Mia Koden",
@@ -115248,7 +118113,100 @@
  },
  "mikeq": {
   "name": "MikeQ",
-  "kind": "pending"
+  "kind": "similar",
+  "guess": true,
+  "candidates": 2,
+  "id": "0H2tgKu7aoe1YVflaRWH6o",
+  "related": [
+   {
+    "id": "2xNGjguhmBjjP3ViK07IJO",
+    "name": "Byrell The Great"
+   },
+   {
+    "id": "01dZpQXrsBQyTI3TC3tYAO",
+    "name": "Warren B."
+   },
+   {
+    "id": "6W5grmdNl1vuIaB4B0yPND",
+    "name": "Sugur Shane"
+   },
+   {
+    "id": "73C4in0N0LZovDdQBtCoez",
+    "name": "Ash B."
+   },
+   {
+    "id": "5auaHQB2vtaJTdrppcTAEw",
+    "name": "Divoli S'vere"
+   },
+   {
+    "id": "13gzY5N96fkEIK8jJBHQUs",
+    "name": "Prince Airick"
+   },
+   {
+    "id": "4hdXSEG7wOvPJSTv2dKKU0",
+    "name": "IAM2LIVE"
+   },
+   {
+    "id": "6f7VuR9EQ1JqkWXqGwvVH5",
+    "name": "Kevin Jz Prodigy"
+   },
+   {
+    "id": "6XsYyM6VcCkFglSRqzUMXJ",
+    "name": "Vjuan Allure"
+   },
+   {
+    "id": "4z77fjfHsC4fG2aQPzAM1B",
+    "name": "Loffe Beats"
+   },
+   {
+    "id": "4vTr4hPE8WSlvgo9dkSZNW",
+    "name": "B. Ames"
+   },
+   {
+    "id": "3QOXHCj0WrJNsTcR2FucQ0",
+    "name": "Leggoh"
+   },
+   {
+    "id": "78fCa4sp8Kkan0M6aIeZnS",
+    "name": "Koppi Mizrahi"
+   },
+   {
+    "id": "2mVUdPq7evlUNzq2rYys8S",
+    "name": "Proper Villains"
+   },
+   {
+    "id": "4t8qRr48RwXk9mlzuiriy8",
+    "name": "Ts Madison"
+   },
+   {
+    "id": "5BxeaoiMA5GsRKFE0yCYtR",
+    "name": "Ynfynyt Scroll"
+   },
+   {
+    "id": "1tPCPj6UWSQ3VSQ8xwZ4ZJ",
+    "name": "Kevin Aviance"
+   },
+   {
+    "id": "6MoQZOH2KnQrJhVtO9VoXC",
+    "name": "Cakes da Killa"
+   },
+   {
+    "id": "62EtucF20PtIgqzJJzE6Dm",
+    "name": "Cherie Lily"
+   },
+   {
+    "id": "4lcAwldRw3SfyyEmL80Hpo",
+    "name": "Icon Sinia Alaia"
+   }
+  ],
+  "top_tracks": [
+   "607iqTCELM1TcCdziMcRrT",
+   "4J1AnCdae0k9iEcZSfJuUq",
+   "1XYbVhEVZQCpTRvClEdVDT",
+   "6LCnMa3kIVVueE4jmp87ct",
+   "0pm8B5cFKIEx7C5kTY9B4n"
+  ],
+  "checked": "2026-12-14"
  },
  "mila bea": {
   "name": "Mila Bea",
@@ -115450,7 +118408,99 @@
  },
  "milk carton kids": {
   "name": "The Milk Carton Kids",
-  "kind": "pending"
+  "kind": "similar",
+  "id": "7fxtWEwKKrFaykKItspdYg",
+  "guess": false,
+  "related": [
+   {
+    "id": "4OyRutd80DZC22C4pl63l7",
+    "name": "The Barr Brothers"
+   },
+   {
+    "id": "0syIRg9MPSpJIC0QCPUaHB",
+    "name": "Beta Radio"
+   },
+   {
+    "id": "3DkhgIw7lIyxekurpXNTrm",
+    "name": "Darlingside"
+   },
+   {
+    "id": "7FfxvcUIbQ1VxrApeoq8ql",
+    "name": "Eddie Berman"
+   },
+   {
+    "id": "5G49Sq5mMzAkGL4ZP6eVPY",
+    "name": "The Staves"
+   },
+   {
+    "id": "5Bcrb5qQMVTEbJ43fdIS4A",
+    "name": "Mipso"
+   },
+   {
+    "id": "6nFBonVf7Lqaj05R0v5VGJ",
+    "name": "Sarah Jarosz"
+   },
+   {
+    "id": "1f3ubTd6eyxuy30ddDJQQa",
+    "name": "Aoife O'Donovan"
+   },
+   {
+    "id": "4M5nCE77Qaxayuhp3fVn4V",
+    "name": "Iron & Wine"
+   },
+   {
+    "id": "2HcZuUtnktqMHm4H1R9gAR",
+    "name": "Great Lake Swimmers"
+   },
+   {
+    "id": "6ps9u0MZquDDBReh8XuBeY",
+    "name": "Andrea von Kampen"
+   },
+   {
+    "id": "79JJCxCCfJ8HufX6w8q2k4",
+    "name": "Damien Jurado"
+   },
+   {
+    "id": "4qKpLkR911SUlnd4HAtF79",
+    "name": "Nathaniel Rateliff"
+   },
+   {
+    "id": "5fIZHCg2de8322HZodBDWL",
+    "name": "The Secret Sisters"
+   },
+   {
+    "id": "251UrhgNbMr15NLzQ2KyKq",
+    "name": "Rayland Baxter"
+   },
+   {
+    "id": "7bsyET4aRFBJ9dOtGeHCX5",
+    "name": "The Brother Brothers"
+   },
+   {
+    "id": "0RLSq3hJOLcEezH3rTpnsB",
+    "name": "Humbird"
+   },
+   {
+    "id": "7kZBQcHbD4IKKEJIMnrRWC",
+    "name": "The Ballroom Thieves"
+   },
+   {
+    "id": "7m8wSQRZkjgoPYXNPMRgVS",
+    "name": "Kenneth Pattengale & Joey Ryan"
+   },
+   {
+    "id": "7ytgyYmtUPfxXHsXEvgObK",
+    "name": "John Craigie"
+   }
+  ],
+  "top_tracks": [
+   "6RGGOBfNQLOvQhyl1oG2oD",
+   "497HORXNOEEyahsRNmKVHL",
+   "6Hm8qbvIicqaQmAWyevlda",
+   "0AGVj2qdD3aQw3ymOdc3Eb",
+   "6UXVFOpFv2WQSs3RF4OC8E"
+  ],
+  "checked": "2026-12-14"
  },
  "milkpaste": {
   "name": "Milkpaste",
@@ -121431,7 +124481,99 @@
  },
  "nekrogoblikon": {
   "name": "Nekrogoblikon",
-  "kind": "pending"
+  "kind": "similar",
+  "id": "3FILKvtNoiEfCJO9qVNCNF",
+  "guess": false,
+  "related": [
+   {
+    "id": "7u12AuhJ5AaJIgZAZe0US8",
+    "name": "Metalocalypse: Dethklok"
+   },
+   {
+    "id": "0zDqgJmDuaocA7TMvJX1d1",
+    "name": "Æther Realm"
+   },
+   {
+    "id": "2o7QyPui5TXjRsBbOfNNap",
+    "name": "Okilly Dokilly"
+   },
+   {
+    "id": "7F9ZL4TJNr8AoU0UUQX8ih",
+    "name": "Archspire"
+   },
+   {
+    "id": "5ctFffJBdJe8PZL7W7NeML",
+    "name": "Fleshgod Apocalypse"
+   },
+   {
+    "id": "6aMTDnpTXKCqaHFZ04SWFz",
+    "name": "Brendon Small"
+   },
+   {
+    "id": "4jpaXieuls7LVzG1uma5Rs",
+    "name": "Avatar"
+   },
+   {
+    "id": "2W2H6mzoE0HqDLM7ux6FbO",
+    "name": "Corpsegrinder"
+   },
+   {
+    "id": "6yCjbLFZ9qAnWfsy9ujm5Y",
+    "name": "Zeal & Ardor"
+   },
+   {
+    "id": "3OpqU68JpZlzvjAJj3B2Da",
+    "name": "Alestorm"
+   },
+   {
+    "id": "1QGGbVQUyQPNKGH6eZd2yG",
+    "name": "Troldhaugen"
+   },
+   {
+    "id": "2YRpsoIsb4KGe66E7hfEx5",
+    "name": "Matthew K. Heafy"
+   },
+   {
+    "id": "3dnH7fdVm2X07MK6Fkbhbt",
+    "name": "Gwar"
+   },
+   {
+    "id": "2kfVqdz3lJshqH9GUHhtMr",
+    "name": "Psychostick"
+   },
+   {
+    "id": "76xrrejizyQpKukBIhnf3D",
+    "name": "Shadow of Intent"
+   },
+   {
+    "id": "5q6QQFwE4elu0q1HA10HTb",
+    "name": "Synestia"
+   },
+   {
+    "id": "6irKXFXk2sPNmHtKqmrfuU",
+    "name": "Unleash The Archers"
+   },
+   {
+    "id": "0wOwVOP7Ce98ZKtQ1CrJ68",
+    "name": "Netherwalker"
+   },
+   {
+    "id": "4DSNcg40nf6T3eNAObq1Lo",
+    "name": "The Browning"
+   },
+   {
+    "id": "1OuVfOMfsB33KJ7EVpVmFv",
+    "name": "Cask"
+   }
+  ],
+  "top_tracks": [
+   "6FpLFF8cOc9abIq9zRIMZu",
+   "7tjqrnfgnTH0cKJot3CN0Y",
+   "6HTmhwhzaqZflDaN3PquWP",
+   "5nbfF5CT6ZFHiEldrlCuHk",
+   "7kpIhXE6F04QEbtNEuhcG0"
+  ],
+  "checked": "2026-12-14"
  },
  "nemzzz": {
   "name": "Nemzzz",
@@ -124792,7 +127934,100 @@
  },
  "oathbreaker": {
   "name": "Oathbreaker",
-  "kind": "pending"
+  "kind": "similar",
+  "guess": true,
+  "candidates": 4,
+  "id": "5kDp9RPBnmQzBLwVnVyVvz",
+  "related": [
+   {
+    "id": "4rHZDNrVu2XkdO7eysOHei",
+    "name": "Julie Christmas"
+   },
+   {
+    "id": "3SwRHVTRoAEOkggZnCSFzt",
+    "name": "Ragana"
+   },
+   {
+    "id": "16HYItTmZdhXM4Yz0CPtVy",
+    "name": "CELESTE"
+   },
+   {
+    "id": "4KoZpKiPeX4jIi7Euwcfuo",
+    "name": "Thou"
+   },
+   {
+    "id": "38eUVFRyGFT6VnEbaFRScQ",
+    "name": "Conjurer"
+   },
+   {
+    "id": "088AzItIc1cw6IsZWCyLvw",
+    "name": "Pijn"
+   },
+   {
+    "id": "1Uwe1MbiKnPHAFh3qMWuNp",
+    "name": "Portrayal of Guilt"
+   },
+   {
+    "id": "3uHCTHxtg3IVAvhyrYsZvI",
+    "name": "Rolo Tomassi"
+   },
+   {
+    "id": "61D6KlxqzZEAWfD2CGc6Qp",
+    "name": "White Ward"
+   },
+   {
+    "id": "1cbBzQxiKcZCsit68iTbTJ",
+    "name": "Lantlôs"
+   },
+   {
+    "id": "28fPw9HF6V1N9EeJU7NQRA",
+    "name": "Dimscûa"
+   },
+   {
+    "id": "1VFYpTpgmp7ANXqok2dTg3",
+    "name": "The Body"
+   },
+   {
+    "id": "4hAqIOkN2Q4apnbcOUUb7h",
+    "name": "SubRosa"
+   },
+   {
+    "id": "655AEE6ifgDJ3TYkhHdP48",
+    "name": "Mizmor"
+   },
+   {
+    "id": "1K4ZUQr2eaIqDLS8o5Gesh",
+    "name": "Altar Of Plagues"
+   },
+   {
+    "id": "32xWwz2gIfDyoKrUo9ros1",
+    "name": "Latitudes"
+   },
+   {
+    "id": "2HLQr8aUMombMeuIEDv6wA",
+    "name": "Svalbard"
+   },
+   {
+    "id": "2uyWd9ObO64Qngrfj61YNy",
+    "name": "LLNN"
+   },
+   {
+    "id": "4skBbkxAjVaqb2f2RBxpuM",
+    "name": "Black Bile"
+   },
+   {
+    "id": "1wou9vWv5PgrTn3pu3TydQ",
+    "name": "Show Me A Dinosaur"
+   }
+  ],
+  "top_tracks": [
+   "52d2xpxw3RTytL9Emg8TU3",
+   "2bNNsHc4EXkN0E7eWypyay",
+   "6KbxyoWdcgvM3E31piEdU0",
+   "04yH4KdODb3Tl2Zzd3Oo1H",
+   "6n0Qy0a2ee8Nt2ySveThQf"
+  ],
+  "checked": "2026-12-14"
  },
  "obvious": {
   "name": "The Obvious",
@@ -126374,7 +129609,100 @@
  },
  "onarse": {
   "name": "ONARSÉ",
-  "kind": "pending"
+  "kind": "similar",
+  "guess": true,
+  "candidates": 2,
+  "id": "6CAUkiRbGtMSIIOlUXrEDa",
+  "related": [
+   {
+    "id": "5DepBLeDSmxRMPoNdwyVsP",
+    "name": "ADONIX"
+   },
+   {
+    "id": "3DGbcsiVBKRAGdiJUupLnv",
+    "name": "DORAH"
+   },
+   {
+    "id": "6hpj5gbu90rNBzOne2bIJb",
+    "name": "dekerim"
+   },
+   {
+    "id": "7KnVrQg3x6tsbvawsNVvrv",
+    "name": "Kat Black"
+   },
+   {
+    "id": "1dd5fMNCNcyE9o0ZbKx9Y2",
+    "name": "CANDYHEART"
+   },
+   {
+    "id": "4GjooL05IFmezNkXoWzx3w",
+    "name": "Tim Grein"
+   },
+   {
+    "id": "32kyMpFxrSM0sDMYg7BhpP",
+    "name": "JBRT"
+   },
+   {
+    "id": "4nQtXuZwvnnDSrut3nuyHO",
+    "name": "Speed89"
+   },
+   {
+    "id": "4VCMe9tPuPGkeqTtsjtF70",
+    "name": "Frankie Elyse"
+   },
+   {
+    "id": "02aalU9hWXhzqcl0eohgCt",
+    "name": "Kacy"
+   },
+   {
+    "id": "4Lw1aggf0HlY3AJb9ArIC4",
+    "name": "JØEL"
+   },
+   {
+    "id": "5hn6qe7OYi7BYe63e3Reg1",
+    "name": "Mr. Yang"
+   },
+   {
+    "id": "4h0dsBtdGqNjTVzOoGrCB8",
+    "name": "THE BRUM"
+   },
+   {
+    "id": "5GHmzs8KmK4VonyEUkFmrl",
+    "name": "EnerChi"
+   },
+   {
+    "id": "0BWZd8KIzKzSPgMoFYP9SP",
+    "name": "Fer Fox"
+   },
+   {
+    "id": "1kGvH9vElfXBpOpm2MUGY4",
+    "name": "Lyah Noir"
+   },
+   {
+    "id": "2Xxo4fSZWVCThwbnrcKqSp",
+    "name": "Traumtherapie"
+   },
+   {
+    "id": "3D772gjnhHyTXKInwGusYA",
+    "name": "Festa Force"
+   },
+   {
+    "id": "7MWl5cCVpn9gUDGS91xzCc",
+    "name": "XoHolix"
+   },
+   {
+    "id": "0j2h9KHXpDQtPrN3HXIFEg",
+    "name": "Azhar Sistorms"
+   }
+  ],
+  "top_tracks": [
+   "3utqaAKU00nHsMYwFk47xd",
+   "4dgjzLK5xjT5APh9fTkEGK",
+   "5o2Laau0Ql3yCM9FJzTbR5",
+   "6LCtcw0VL4tWwF3rd2Mwyd",
+   "7ytZS4eoaxLPXG0FsnvSJH"
+  ],
+  "checked": "2026-12-14"
  },
  "once upon a time": {
   "name": "Once Upon a Time",
@@ -126977,7 +130305,99 @@
  },
  "orcutt shelley miller": {
   "name": "Orcutt Shelley Miller",
-  "kind": "pending"
+  "kind": "similar",
+  "id": "0m2UovS6OpaxRZ3e30plk1",
+  "guess": false,
+  "related": [
+   {
+    "id": "4kc1yUJ71zLwHOkDLDBdqT",
+    "name": "pôt-pot"
+   },
+   {
+    "id": "3oxlQvJbiZ8bioc2884tIn",
+    "name": "Winged Wheel"
+   },
+   {
+    "id": "2g4lvjVSHVht7kc9nKgH11",
+    "name": "Eli Winter"
+   },
+   {
+    "id": "56NuyJiasD7jZqwSPRg1th",
+    "name": "BASIC"
+   },
+   {
+    "id": "4TjUJXgZJ2K1eepRhtWu4j",
+    "name": "Water Damage"
+   },
+   {
+    "id": "6kGqdMrX1clLXAOCnA7S6h",
+    "name": "Brown Spirits"
+   },
+   {
+    "id": "4oEYPeWBiiKJ2kCTKurrRu",
+    "name": "Golomb"
+   },
+   {
+    "id": "5YzxnqzalLKWWTVHbKDOKP",
+    "name": "Shrunken Elvis"
+   },
+   {
+    "id": "4baoJpmag8XuVTvvP8FSuy",
+    "name": "Rún"
+   },
+   {
+    "id": "6todtULM7YRvjmFxWLbnv9",
+    "name": "CHIME OBLIVION"
+   },
+   {
+    "id": "2wchVPJSq9fwdaeVgSkir9",
+    "name": "Ava Mendoza"
+   },
+   {
+    "id": "0nKsRgTAYDLjDyFgwoCIfK",
+    "name": "Motherfuckers JMB & Co"
+   },
+   {
+    "id": "101AG1feC4qDdmxaPrb8yl",
+    "name": "Freckle"
+   },
+   {
+    "id": "6HYULXDmqaMjtPYOgDxPzS",
+    "name": "Mikel Patrick Avery"
+   },
+   {
+    "id": "3AXSl1X1SWsnSxMyBho8Xd",
+    "name": "human language"
+   },
+   {
+    "id": "7uVynPDWBSuIkL6uTAQSxt",
+    "name": "Natural Information Society"
+   },
+   {
+    "id": "4mcZCcwv1aujV1BJliZe76",
+    "name": "Bonner Kramer"
+   },
+   {
+    "id": "3k0IXWX8xnrjkS266AEWkJ",
+    "name": "Earth Ball"
+   },
+   {
+    "id": "1aKntJOvL31FldHaObXhnS",
+    "name": "Billy Fuller"
+   },
+   {
+    "id": "2jedm3LmimlIaT20u3NXEA",
+    "name": "Setting"
+   }
+  ],
+  "top_tracks": [
+   "6NvJkb1VLBkhnErYjPAzg7",
+   "54AryAlNZZjE2Uy9sqMy9l",
+   "5vvTCFLcovEdmVNv4ZF43I",
+   "7LO6eSj0Q01KiwwRy9yXD7",
+   "3t1SBlhKpT8AhPCljbj8wV"
+  ],
+  "checked": "2026-12-14"
  },
  "orey eyed": {
   "name": "orey eyed",
@@ -129580,7 +133000,99 @@
  },
  "paris paloma": {
   "name": "Paris Paloma",
-  "kind": "pending"
+  "kind": "similar",
+  "id": "2EXpthNgSeTDeX8nGwxppp",
+  "guess": false,
+  "related": [
+   {
+    "id": "40Aif8AfzbNGA2s52ESEE2",
+    "name": "SOFIA ISELLA"
+   },
+   {
+    "id": "1WgXqy2Dd70QQOU7Ay074N",
+    "name": "AURORA"
+   },
+   {
+    "id": "3bAJYz1UylrqS4DgaU9aOu",
+    "name": "Chloe Ament"
+   },
+   {
+    "id": "7iNrvS80wnHDGVxw3qNRiI",
+    "name": "CHINCHILLA"
+   },
+   {
+    "id": "1E6ADXoD9nUhFEwKgwjEdh",
+    "name": "PEGGY"
+   },
+   {
+    "id": "1iCnM8foFssWlPRLfAbIwo",
+    "name": "Gigi Perez"
+   },
+   {
+    "id": "3rRyfgGByetsaaujkjQ7rY",
+    "name": "Yaelokre"
+   },
+   {
+    "id": "2FXC3k01G6Gw61bmprjgqS",
+    "name": "Hozier"
+   },
+   {
+    "id": "70876OxjZoMWimkWA2Iduq",
+    "name": "Josie Edwards"
+   },
+   {
+    "id": "5NhgsV7qPWHZqYEMKzbYvo",
+    "name": "Faouzia"
+   },
+   {
+    "id": "1moxjboGR7GNWYIMWsRjgG",
+    "name": "Florence + The Machine"
+   },
+   {
+    "id": "7GlBOeep6PqTfFi59PTUUN",
+    "name": "Chappell Roan"
+   },
+   {
+    "id": "797SPxZf82IYq3XCM8c9AM",
+    "name": "Lilith Max"
+   },
+   {
+    "id": "6xRbdqe7I2llmjw533rYnG",
+    "name": "Amélie Farren"
+   },
+   {
+    "id": "7E2aQQjErJocovYFjYLzWU",
+    "name": "Emei"
+   },
+   {
+    "id": "0SQG4wPVUlfbmbGQfqB47y",
+    "name": "Alexandria"
+   },
+   {
+    "id": "1hH4ajSTZKIBhwRymnZi5R",
+    "name": "Ella Red"
+   },
+   {
+    "id": "6CwfuxIqcltXDGjfZsMd9A",
+    "name": "MARINA"
+   },
+   {
+    "id": "33NVpKoXjItPwUJTMZIOiY",
+    "name": "David Kushner"
+   },
+   {
+    "id": "57nPqD7z62gDdq37US9XJR",
+    "name": "Arcane"
+   }
+  ],
+  "top_tracks": [
+   "4B0cJGASxVICLW2AsBZhiE",
+   "0e00DiF2T9znEdmWakYSC3",
+   "7buthCT0ygAmfSN8iAjmMU",
+   "58VTP6KnZs12PcAj5rMJ4W",
+   "4ni2PRjuIORNFXvWB74SqX"
+  ],
+  "checked": "2026-12-14"
  },
  "park rd": {
   "name": "PARK RD",
@@ -131692,7 +135204,100 @@
  },
  "periphery": {
   "name": "Periphery",
-  "kind": "pending"
+  "kind": "similar",
+  "guess": true,
+  "candidates": 2,
+  "id": "6d24kC5fxHFOSEAmjQPPhc",
+  "related": [
+   {
+    "id": "23ytwhG1pzX6DIVWRWvW1r",
+    "name": "TesseracT"
+   },
+   {
+    "id": "2UoOdQyBGyzrEfxcY77ce0",
+    "name": "ERRA"
+   },
+   {
+    "id": "71IBhhBhtPLZ8OyVuXOw77",
+    "name": "Monuments"
+   },
+   {
+    "id": "7nCgNmfYJcsVy3vOOzExYS",
+    "name": "The Contortionist"
+   },
+   {
+    "id": "2i7CQcVBh2K6uOR3CH09M1",
+    "name": "Veil Of Maya"
+   },
+   {
+    "id": "65C6Unk7nhg2aCnVuAPMo8",
+    "name": "Animals As Leaders"
+   },
+   {
+    "id": "3ALVPmg5sZexSVD2m9atEt",
+    "name": "Invent Animate"
+   },
+   {
+    "id": "0xpJGyjbEzkWSNfcf2tcMl",
+    "name": "Intervals"
+   },
+   {
+    "id": "13GH7wviJQ9gfZmr1pXHS4",
+    "name": "Unprocessed"
+   },
+   {
+    "id": "0FwKUhicEd5QdZMl5NIXF3",
+    "name": "Karmanjakah"
+   },
+   {
+    "id": "1DgmdsnwOexqTH8ohPCFAU",
+    "name": "Volumes"
+   },
+   {
+    "id": "4HgqjpBaWctBWVHafQIpRt",
+    "name": "Born Of Osiris"
+   },
+   {
+    "id": "0uNj4RxFjG0iVPlZS753en",
+    "name": "After The Burial"
+   },
+   {
+    "id": "3ggwAqZD3lyT2sbovlmfQY",
+    "name": "Meshuggah"
+   },
+   {
+    "id": "6z3BjfmgvDUIHaJ0UPTtrQ",
+    "name": "Protest The Hero"
+   },
+   {
+    "id": "6o8sDniHcZPM1SixvjKiYS",
+    "name": "NOVELISTS"
+   },
+   {
+    "id": "48zUWAXpgEXfpttz23pCNQ",
+    "name": "Oceans Ate Alaska"
+   },
+   {
+    "id": "01DWiz55UPC4lQOGIo4z5n",
+    "name": "vianova"
+   },
+   {
+    "id": "0v2e0oznnTaIXKLGKHphfX",
+    "name": "Polaris"
+   },
+   {
+    "id": "0z4ODfFM8PGE0A9r0tZ75J",
+    "name": "Vildhjarta"
+   }
+  ],
+  "top_tracks": [
+   "7s1qpqm8n0r0FXyvgKSeqM",
+   "2TnB5UKg5hbNsmG2YfyaBd",
+   "40c1SisyYlKg5s95qrUaZ2",
+   "5Oz6FLsF4F8iHpDyD2WNeV",
+   "2WhmM3WdrfNJ4vSAbG2uS5"
+  ],
+  "checked": "2026-12-14"
  },
  "perseverance qualia": {
   "name": "Perseverance Qualia",
@@ -132941,7 +136546,99 @@
  },
  "pnau": {
   "name": "PNAU",
-  "kind": "pending"
+  "kind": "similar",
+  "id": "6n28c9qs9hNGriNa72b26u",
+  "guess": false,
+  "related": [
+   {
+    "id": "4WUGQykLBGFfsl0Qjl6TDM",
+    "name": "The Magician"
+   },
+   {
+    "id": "61lyPtntblHJvA7FMMhi7E",
+    "name": "Duke Dumont"
+   },
+   {
+    "id": "3TaUSUXn41GixL7zbvrIDt",
+    "name": "A-Trak"
+   },
+   {
+    "id": "4csQIMQm6vI2A2SCVDuM2z",
+    "name": "Hayden James"
+   },
+   {
+    "id": "6nS5roXSAGhTGr34W6n7Et",
+    "name": "Disclosure"
+   },
+   {
+    "id": "1bj5GrcLom5gZFF5t949Xl",
+    "name": "Martin Solveig"
+   },
+   {
+    "id": "1VJ0briNOlXRtJUAzoUJdt",
+    "name": "FISHER"
+   },
+   {
+    "id": "4Wjf8diP59VmPG7fi4y724",
+    "name": "Cedric Gervais"
+   },
+   {
+    "id": "5sm0jQ1mq0dusiLtDJ2b4R",
+    "name": "Eric Prydz"
+   },
+   {
+    "id": "0GG2cWaonE4JPrjcCCQ1EG",
+    "name": "SG Lewis"
+   },
+   {
+    "id": "3t5xRXzsuZmMDkQzgOX35S",
+    "name": "Robin Schulz"
+   },
+   {
+    "id": "7keGfmQR4X5w0two1xKZ7d",
+    "name": "Kungs"
+   },
+   {
+    "id": "2x7EATekOPhFGRx3syMGEC",
+    "name": "The Knocks"
+   },
+   {
+    "id": "2WBJQGf1bT1kxuoqziH5g4",
+    "name": "Purple Disco Machine"
+   },
+   {
+    "id": "5nki7yRhxgM509M5ADlN1p",
+    "name": "Oliver Heldens"
+   },
+   {
+    "id": "4TvhRzxIL1le2PWCeUqxQw",
+    "name": "The Blessed Madonna"
+   },
+   {
+    "id": "586uxXMyD5ObPuzjtrzO1Q",
+    "name": "SOFI TUKKER"
+   },
+   {
+    "id": "3CGuwWgoCYSO5Z72H5G2Ec",
+    "name": "Kita Alexander"
+   },
+   {
+    "id": "3K2zB87GZv1krx031en5VA",
+    "name": "La Roux"
+   },
+   {
+    "id": "4WN5naL3ofxrVBgFpguzKo",
+    "name": "Rudimental"
+   }
+  ],
+  "top_tracks": [
+   "6JIC3hbC28JZKZ8AlAqX8h",
+   "6bv2p1uph0nVQRPIrkLYmm",
+   "0TouC5CDvcsluzTi1oSRJD",
+   "2Rhh3ZhukJfTKoBVzIYTaf",
+   "3EPvV4vwFz6qxy87IH2eKm"
+  ],
+  "checked": "2026-12-14"
  },
  "point north": {
   "name": "Point North",
@@ -133719,7 +137416,99 @@
  },
  "portrayal of guilt": {
   "name": "Portrayal of Guilt",
-  "kind": "pending"
+  "kind": "similar",
+  "id": "1Uwe1MbiKnPHAFh3qMWuNp",
+  "guess": false,
+  "related": [
+   {
+    "id": "1i5rlthy5CmAYWaFOB0jhz",
+    "name": "Full Of Hell"
+   },
+   {
+    "id": "6F6C7Szo2ndt2re6G6WE54",
+    "name": "Gaza"
+   },
+   {
+    "id": "7qJAdLZaVxXOznfskTwxdf",
+    "name": "Palehorse"
+   },
+   {
+    "id": "4yRSUmhuSJ3KcIMljdh4fH",
+    "name": "Chat Pile"
+   },
+   {
+    "id": "7kHzfxMLtVHHb523s43rY1",
+    "name": "Converge"
+   },
+   {
+    "id": "37hhPwqpgSJ3sVixiThL0l",
+    "name": "Truck Violence"
+   },
+   {
+    "id": "2wPJk7rbYOFBnU3lBZS5gX",
+    "name": "Chained to the Bottom of the Ocean"
+   },
+   {
+    "id": "4MNRq5U6hOzLfyFpbK8fJb",
+    "name": "Crippling Alcoholism"
+   },
+   {
+    "id": "23Skjj6LyKEVkNIUFrLBUY",
+    "name": "Agriculture"
+   },
+   {
+    "id": "5u1YdY7ZKkBNRvsAQXhFVy",
+    "name": "Roman Candle"
+   },
+   {
+    "id": "5kDp9RPBnmQzBLwVnVyVvz",
+    "name": "Oathbreaker"
+   },
+   {
+    "id": "1NpADGb1btspZlMhPNFUnl",
+    "name": "SLOWHOLE"
+   },
+   {
+    "id": "1VFYpTpgmp7ANXqok2dTg3",
+    "name": "The Body"
+   },
+   {
+    "id": "3XmsLcTDR20TF8CGBThNEx",
+    "name": "Primitive Man"
+   },
+   {
+    "id": "5HGVfYG0uRucsGExfOpEie",
+    "name": "Knoll"
+   },
+   {
+    "id": "4KoZpKiPeX4jIi7Euwcfuo",
+    "name": "Thou"
+   },
+   {
+    "id": "12QhXwxSPz6xu42dDkDuCV",
+    "name": "Ostraca"
+   },
+   {
+    "id": "7H1H7fhCA84oS0uv4lqyRC",
+    "name": "Admiral Angry"
+   },
+   {
+    "id": "69a2GzMCkrrTrN9iVmP8Ys",
+    "name": "Nails"
+   },
+   {
+    "id": "0La7dwvDr7tD8omdqnkLpw",
+    "name": "holder"
+   }
+  ],
+  "top_tracks": [
+   "00NNJFKqdqOAKQoeaGYRad",
+   "3JETAvoeP49q5CGwnHoVjs",
+   "5piInbSmGpQeePc4px8Fcy",
+   "0j8mUZ3ZjPrS4ORMxCH0Ac",
+   "01ItcEdLO1DJp88yzcnDG2"
+  ],
+  "checked": "2026-12-14"
  },
  "post heaven": {
   "name": "Post Heaven",
@@ -138110,7 +141899,99 @@
  },
  "red leather": {
   "name": "Red Leather",
-  "kind": "pending"
+  "kind": "similar",
+  "id": "2qltFRTCjw1j67Da9FR8F1",
+  "guess": false,
+  "related": [
+   {
+    "id": "6YmJPuYzqe1HsJArGYcHBJ",
+    "name": "WesGhost"
+   },
+   {
+    "id": "5b0j3TTNSKCByBq4rHYKvG",
+    "name": "Promoting Sounds"
+   },
+   {
+    "id": "3CwWzT9t3z7DARyhDIzwIG",
+    "name": "Sawyer Hill"
+   },
+   {
+    "id": "6LjkIWiJeOIVgXnFADQYn4",
+    "name": "LaLion"
+   },
+   {
+    "id": "2EhWa1Qx6iLvuql6JafBCe",
+    "name": "RedGhost"
+   },
+   {
+    "id": "0Repe2EiNjaFAFIukrroUM",
+    "name": "Ren"
+   },
+   {
+    "id": "3HedFe4b2Nqeg1CEzmt6ZI",
+    "name": "Marino"
+   },
+   {
+    "id": "1TpOqFPZPxxeuLHL3oSl2t",
+    "name": "Diggy Graves"
+   },
+   {
+    "id": "5yw4tA8D5uG7tT3NaDvq10",
+    "name": "Stellar"
+   },
+   {
+    "id": "4t5uGGNiFjujYEEyVVDEwc",
+    "name": "Alfie Castley"
+   },
+   {
+    "id": "0OEYE03fBF2VoTBxGuaUxL",
+    "name": "Chri$tian Gate$"
+   },
+   {
+    "id": "27edmR0EqnlQYsj80VTusr",
+    "name": "Jack Harris"
+   },
+   {
+    "id": "5COD136qwj9wtuea78EGbF",
+    "name": "Parker Jack"
+   },
+   {
+    "id": "5webehDlzqsSapoO8wmwNA",
+    "name": "Chyde"
+   },
+   {
+    "id": "7mkjJXcIIgW5F92qaNFV98",
+    "name": "Eon Zero"
+   },
+   {
+    "id": "0bFEOKy3T1knA0g7ZaPnHe",
+    "name": "Connor Kauffman"
+   },
+   {
+    "id": "5Qqx3JIJnK5mtk7U4tC4Vb",
+    "name": "Inpatient"
+   },
+   {
+    "id": "1t6HSm0c9XHmo2uM37JPCc",
+    "name": "Citycreed"
+   },
+   {
+    "id": "4iDroUFo89Y7YBsdDTBmTD",
+    "name": "Sueco"
+   },
+   {
+    "id": "5wPHD9nWphKcikUhKUzIdY",
+    "name": "RudyWade"
+   }
+  ],
+  "top_tracks": [
+   "32IRGXo4s0dGQ0uQlEE3S1",
+   "6yXPJF7K7bzo3KyATuihgQ",
+   "67S36xm9CcgfVZ9EqI66PB",
+   "5OW4d2mqIDxm6bYtDAMA7s",
+   "6dAW7zYowBHrMOvdnn1LGz"
+  ],
+  "checked": "2026-12-14"
  },
  "red40pa nclub": {
   "name": "RED40PA!NCLUB",
@@ -141483,7 +145364,8 @@
  },
  "rojdar b2b ryan marshall": {
   "name": "Rojdar b2b Ryan Marshall",
-  "kind": "pending"
+  "kind": "unmatched",
+  "checked": "2026-12-14"
  },
  "rommulas": {
   "name": "rommulas",
@@ -141680,7 +145562,99 @@
  },
  "ronan keating": {
   "name": "Ronan Keating",
-  "kind": "pending"
+  "kind": "similar",
+  "id": "3nlHsNqwCSvT988ZfSW1Yh",
+  "guess": false,
+  "related": [
+   {
+    "id": "6X9aYHnQ75YI8o08aoa0iS",
+    "name": "Boyzone"
+   },
+   {
+    "id": "1XgFuvRd7r5g0h844A5ZUQ",
+    "name": "Take That"
+   },
+   {
+    "id": "2u0gw0uCWBMiqV7h0N8kai",
+    "name": "Wet Wet Wet"
+   },
+   {
+    "id": "2HcwFjNelS49kFbfvMxQYw",
+    "name": "Robbie Williams"
+   },
+   {
+    "id": "3ZcbVcd3fsf9qKK02UVzGB",
+    "name": "Gary Barlow"
+   },
+   {
+    "id": "5lKZWd6HiSCLfnDGrq9RAm",
+    "name": "Leona Lewis"
+   },
+   {
+    "id": "2yEkZBBjhzKzt6LF5XMaFi",
+    "name": "Blue"
+   },
+   {
+    "id": "7rftfGIYEeZ79sLb58ZBDi",
+    "name": "GABRIELLE"
+   },
+   {
+    "id": "5Z1CCuBsyhEHngq3U5IraY",
+    "name": "Westlife"
+   },
+   {
+    "id": "7KMqksf0UMdyA0UCf4R3ux",
+    "name": "James Blunt"
+   },
+   {
+    "id": "6JMHws5haIO6V35YNYDnDw",
+    "name": "Atomic Kitten"
+   },
+   {
+    "id": "3LpLGlgRS1IKPPwElnpW35",
+    "name": "James Morrison"
+   },
+   {
+    "id": "0grdhNhiRLFBaFVyybqsj6",
+    "name": "Richard Marx"
+   },
+   {
+    "id": "3NRFinRTEqUCfaTTZmk8ek",
+    "name": "Savage Garden"
+   },
+   {
+    "id": "2d3VHzlOEwXvmBdS4pzOPL",
+    "name": "LeAnn Rimes"
+   },
+   {
+    "id": "6YHEMoNPbcheiWS2haGzkn",
+    "name": "Michael Bolton"
+   },
+   {
+    "id": "4S9EykWXhStSc15wEx8QFK",
+    "name": "Céline Dion"
+   },
+   {
+    "id": "6ydoSd3N2mwgwBHtF6K7eX",
+    "name": "Calum Scott"
+   },
+   {
+    "id": "6edGSAX5dVpeJVwu1Q0NwJ",
+    "name": "Lighthouse Family"
+   },
+   {
+    "id": "1VbWUxZTRNY2gw3qZ1tg9W",
+    "name": "The Corrs"
+   }
+  ],
+  "top_tracks": [
+   "0gcjc7Vt5xtcfmJgf6g2IO",
+   "7tbJozWewwmFvTkXCUFtt0",
+   "0N3CBsugr7qK6uH1zciadD",
+   "1vlTMKVV0FxG6CxGTmSY3t",
+   "5yoDJ8ecxfy27dCG8NqP22"
+  ],
+  "checked": "2026-12-14"
  },
  "room full of pussy": {
   "name": "Room Full of Pussy",
@@ -142882,11 +146856,196 @@
  },
  "rules": {
   "name": "RULES",
-  "kind": "pending"
+  "kind": "similar",
+  "guess": true,
+  "candidates": 2,
+  "id": "3CYrfsHEf7AZRlKUvzTnpA",
+  "related": [
+   {
+    "id": "3bUHVz55uXLTtxggKQyXIO",
+    "name": "SHYA"
+   },
+   {
+    "id": "5QLHxIflbfcyiniywmSNiP",
+    "name": "Jamie McCool"
+   },
+   {
+    "id": "6KGv020mJkIjQH5YPDSBcZ",
+    "name": "Astrality"
+   },
+   {
+    "id": "6zd0ClAbzCmZ9qReLzekUV",
+    "name": "Courtney Storm"
+   },
+   {
+    "id": "41TOmzyp8cryPs7PXHKdb7",
+    "name": "NORRA"
+   },
+   {
+    "id": "37fzXndf2fxVrk7qarhyo0",
+    "name": "Leo Stannard"
+   },
+   {
+    "id": "7nq7r3on1FX8ztpwOHqHbF",
+    "name": "MA:RK"
+   },
+   {
+    "id": "31sy2Lzz49t83efKMvk3qV",
+    "name": "Mizmo"
+   },
+   {
+    "id": "6b5YOgXIliAozdo49vUCJQ",
+    "name": "Izzy Bizu"
+   },
+   {
+    "id": "1cyoaS6fUKVqileyv1iues",
+    "name": "James French"
+   },
+   {
+    "id": "2Qf8oz2NeIs8FVCJSsXkWH",
+    "name": "Tailor"
+   },
+   {
+    "id": "28ntgpEkMU9Zm7F3gLDMhZ",
+    "name": "oskar med k"
+   },
+   {
+    "id": "7fuOjHjKRKBlYUz1lTZ7WQ",
+    "name": "MURPHY"
+   },
+   {
+    "id": "4hheW577K2nAMAwDuTGAA4",
+    "name": "heylucas"
+   },
+   {
+    "id": "4mI8m4MJtY9yKLsxxa3Ri2",
+    "name": "Bandit"
+   },
+   {
+    "id": "3DVYnBKNeZTLLPvMaEbmzC",
+    "name": "ERIICE"
+   },
+   {
+    "id": "3wahfqLrbSHbC1kK8CUVz2",
+    "name": "Valentino"
+   },
+   {
+    "id": "0HWNrAbt6scbsPPgcIgrZ5",
+    "name": "MIND"
+   },
+   {
+    "id": "3GxiyVFhM1CWoYBMfZ9hYG",
+    "name": "Lincoln Jesser"
+   },
+   {
+    "id": "1mrrvBvbrm28iYaPlJ9mG5",
+    "name": "Alex Adair"
+   }
+  ],
+  "top_tracks": [
+   "1R8qJRSmyAbEew2mtPQFJo",
+   "24IEGudSMPFjk1U7klc4zp",
+   "6WAx8NDZE4V1EW7nCAU7tt",
+   "4Uyiz6UWIQc9VCPXOJxstd",
+   "3CACvRHYHPTGuaRnwGZXYu"
+  ],
+  "checked": "2026-12-14"
  },
  "rumahoy": {
   "name": "Rumahoy",
-  "kind": "pending"
+  "kind": "similar",
+  "id": "52aKFP2BnAa28POINNExhE",
+  "guess": false,
+  "related": [
+   {
+    "id": "7rdELsS0UW8P27qyWJsiSG",
+    "name": "Lagerstein"
+   },
+   {
+    "id": "3WKWdx78zcqsj2RkN5ldqR",
+    "name": "Grailknights"
+   },
+   {
+    "id": "6zcmCjWWCCfegPGLlniQNg",
+    "name": "The Dread Crew of Oddwood"
+   },
+   {
+    "id": "07uNcj311mngQCjVgjmpUp",
+    "name": "Christopher Bowes and His Plate of Beans"
+   },
+   {
+    "id": "0ykT1si9XRFPmEvWOnf4YI",
+    "name": "Turisas"
+   },
+   {
+    "id": "607n9JAE5u7CeBNqgW2LEx",
+    "name": "Sabadu"
+   },
+   {
+    "id": "2egqZI7Cz9JqioUoUBxM9H",
+    "name": "Drakum"
+   },
+   {
+    "id": "3OpqU68JpZlzvjAJj3B2Da",
+    "name": "Alestorm"
+   },
+   {
+    "id": "16f8bHHqNwQWgqWMYyS9ij",
+    "name": "Ye Banished Privateers"
+   },
+   {
+    "id": "2ztj3MdrAuEMrU1P4HrZwH",
+    "name": "Hulkoff"
+   },
+   {
+    "id": "2INeE2VBbawRQNI6ezc4lN",
+    "name": "Victorius"
+   },
+   {
+    "id": "3t5X2CVDf5mrlIx1SdvWYM",
+    "name": "Orden Ogan"
+   },
+   {
+    "id": "0vG2fneoreq5RYr8Fef08H",
+    "name": "Majesty"
+   },
+   {
+    "id": "4zAK8a87dIdPw6xRYvsr4c",
+    "name": "Storm Seeker"
+   },
+   {
+    "id": "3LBx7vONslSdXt0mL2TNzv",
+    "name": "Mongol"
+   },
+   {
+    "id": "5izojMQQmFqRKeW6Y3RaVA",
+    "name": "SpellBlast"
+   },
+   {
+    "id": "09b5OcuIELTdD7FfzQzcdB",
+    "name": "Elvenking"
+   },
+   {
+    "id": "4ijzdQPQtKqKGXx762wQJN",
+    "name": "Skiltron"
+   },
+   {
+    "id": "4mCThE6GfGfwmtkZNOGyHn",
+    "name": "Strident"
+   },
+   {
+    "id": "4ZGFYwFpBWxq6FxqilvRJT",
+    "name": "Dragony"
+   }
+  ],
+  "top_tracks": [
+   "0mjsa3dVnbf2qmIsIUN2gY",
+   "4YV0G7ak8djqs6pvqYuV1c",
+   "014xRw9i6HlTR1rQJ01vqZ",
+   "3BUKdhXuyBkSgo1Hqa4BAU",
+   "49qSTJcfG7So7eHIlyiEu2"
+  ],
+  "checked": "2026-12-14"
  },
  "run ray run": {
   "name": "Run Ray Run",
@@ -145171,7 +149330,100 @@
  },
  "samantha togni": {
   "name": "Samantha Togni",
-  "kind": "pending"
+  "kind": "similar",
+  "guess": true,
+  "candidates": 2,
+  "id": "2wVCP4V6swQTH7hy4Bc3eC",
+  "related": [
+   {
+    "id": "0RACgZ6ZZ6krpslxbIa1qd",
+    "name": "LINNH"
+   },
+   {
+    "id": "6X9Tx833uRicif8WFoUwcy",
+    "name": "Beeckie"
+   },
+   {
+    "id": "3xI7gujcrqk4ysjmLPYdPj",
+    "name": "Jaylen Hart"
+   },
+   {
+    "id": "35a4znygcCmKCbMtS7c7ar",
+    "name": "PiloTo"
+   },
+   {
+    "id": "3FvGAyK4C2Va00OrOP8Xwk",
+    "name": "The TuneGirl"
+   },
+   {
+    "id": "0dvCHIFi4pg0DS0wqBy2Nj",
+    "name": "Daniel Tobias Behan"
+   },
+   {
+    "id": "7BF810kNm8Hzi4taT8zqjh",
+    "name": "Zaatar⁩"
+   },
+   {
+    "id": "7r7Y2E2ZP65XhBFEBPwPE8",
+    "name": "Gabbor"
+   },
+   {
+    "id": "4SKtABpjkg3l6pyfsD01Xg",
+    "name": "Draaht"
+   },
+   {
+    "id": "6TSKySomz9jKWt0u6RZ5sd",
+    "name": "Momokat"
+   },
+   {
+    "id": "7cPZbyvSVxTc5GC3kZqXuv",
+    "name": "PETRU KSS"
+   },
+   {
+    "id": "6yzitBQLAWs2v146DzqW7d",
+    "name": "Innocent Looking Neighbors"
+   },
+   {
+    "id": "5FACGb4NGr0m4HDhcaboc1",
+    "name": "DJ SEXSTASY"
+   },
+   {
+    "id": "1NxNKPp130TObflxYShq8k",
+    "name": "Neither Nor"
+   },
+   {
+    "id": "5eIGCMgdZlmIvNmhmqSaX8",
+    "name": "apaull"
+   },
+   {
+    "id": "2WkIXfE6qfBBj3KcNmLKLz",
+    "name": "Ab Ex"
+   },
+   {
+    "id": "2gX0KV82NA1MCl7grTHlof",
+    "name": "Max by the way"
+   },
+   {
+    "id": "1sDRwUUKdkWmqYoWlyKViY",
+    "name": "NEUX"
+   },
+   {
+    "id": "6rIrOid5rD1XubNrqkNmec",
+    "name": "DARKLYNCH"
+   },
+   {
+    "id": "6HT32WQic01qwavD5p99h2",
+    "name": "PETSSS"
+   }
+  ],
+  "top_tracks": [
+   "7GsqCRpYL09jG96OIGOg0O",
+   "1Rg943VYuIhkmMgzj4PM6Z",
+   "3LtL7O7Q0S1RUg5rfzvbe8",
+   "32b4MY73e1HxRoU5GKn0iX",
+   "5dFPiRqyOvSSPdDQdExTnG"
+  ],
+  "checked": "2026-12-14"
  },
  "samara cyn": {
   "name": "Samara Cyn",
@@ -152185,7 +156437,99 @@
  },
  "skald": {
   "name": "SKÁLD",
-  "kind": "pending"
+  "kind": "similar",
+  "id": "3uliAYf4KyTkBpVf3BiWVv",
+  "guess": false,
+  "related": [
+   {
+    "id": "7sTKZr30LqC928DZ5P9mNQ",
+    "name": "Heilung"
+   },
+   {
+    "id": "1J1DiyVfll4d0cos64VSZb",
+    "name": "Danheim"
+   },
+   {
+    "id": "0NJ6wlOAsAJ1PN4VRdTPKA",
+    "name": "Wardruna"
+   },
+   {
+    "id": "4BkdqpIEhl0tKZ5xpAo5pR",
+    "name": "Sowulo"
+   },
+   {
+    "id": "2p2f0IoFel8v0mdBqGsw1C",
+    "name": "Alpine Universe"
+   },
+   {
+    "id": "0Qeg2Ytz5AcfvkIO3RYV3z",
+    "name": "Corvus Corax"
+   },
+   {
+    "id": "4LmjMMv69tN9V7ggJpva6r",
+    "name": "Patty Gurdy"
+   },
+   {
+    "id": "2wPOgnQ6eW3X73uIJZ4YFE",
+    "name": "Faun"
+   },
+   {
+    "id": "0T3UezATgzQo2sJkjzEsmM",
+    "name": "Gealdýr"
+   },
+   {
+    "id": "6Ug5CwD7oxSB5WNQH69NUJ",
+    "name": "Kati Ran"
+   },
+   {
+    "id": "4FmJD0mpgQ70SNt2EKK8tq",
+    "name": "Miracle Of Sound"
+   },
+   {
+    "id": "2dB4ya2W1Gvng8gjWSPu2H",
+    "name": "Eivør"
+   },
+   {
+    "id": "2whm1PlA7DHAGCTk7oQ0G4",
+    "name": "Hindarfjäll"
+   },
+   {
+    "id": "6Y9L2UoclnoOMGgKfijaNH",
+    "name": "Alina Gingertail"
+   },
+   {
+    "id": "0xdoa2u0W7fR3GUqkZIUxD",
+    "name": "Heldom"
+   },
+   {
+    "id": "6frUTw3CamrF5NAGaQchBS",
+    "name": "OMNIA"
+   },
+   {
+    "id": "6POr1zsrQVd4UrEif9yxBC",
+    "name": "Daridel"
+   },
+   {
+    "id": "6eWfldSYQgWFLMlqiwS2qZ",
+    "name": "Rúnfell"
+   },
+   {
+    "id": "2VFxoCJQPfQauZujESPjQK",
+    "name": "Eihwar"
+   },
+   {
+    "id": "6NQ701XGEJodDZ5lqVtrBp",
+    "name": "Nytt Land"
+   }
+  ],
+  "top_tracks": [
+   "34hYH6o60RtUv5u5UUgnd0",
+   "2amILgDbyntP4yiYOaRqhh",
+   "1S5t8hop6LjcNecjLjRZuS",
+   "2WeYMEAdnKrzTRU7AbtDV7",
+   "3tlkmfnEvrEyL35tWnqHYl"
+  ],
+  "checked": "2026-12-14"
  },
  "skazzie": {
   "name": "Skazzie",
@@ -155050,7 +159394,99 @@
  },
  "sola rosa": {
   "name": "Sola Rosa",
-  "kind": "pending"
+  "kind": "similar",
+  "id": "5IppRAquE7RQdE9YmCKJ52",
+  "guess": false,
+  "related": [
+   {
+    "id": "1RRG5GJWQZpoP3rw5ORUpU",
+    "name": "Iva Lamkum"
+   },
+   {
+    "id": "1stlWvYSCm3sSEIzdKBSeY",
+    "name": "Joe Dukie"
+   },
+   {
+    "id": "70s4WJVviwkQ1SnqPFEppX",
+    "name": "Kathrin deBoer"
+   },
+   {
+    "id": "4vwzEW1kPK1BlgSBGrRyqZ",
+    "name": "DJ Vadim"
+   },
+   {
+    "id": "4vMKAb6dOcNt1b5ocMdBCm",
+    "name": "Greyboy"
+   },
+   {
+    "id": "2qxT3F9aZYB4hLhYcB4IKk",
+    "name": "Kinny"
+   },
+   {
+    "id": "2QqAYb4G8cWHlafjzxzWGF",
+    "name": "Paul Nice"
+   },
+   {
+    "id": "5e3Z7HYpiVcP3TlU0a4yap",
+    "name": "Lack Of Afro"
+   },
+   {
+    "id": "1ga4lWS7NtKo4r9jNSWumc",
+    "name": "Alice Russell"
+   },
+   {
+    "id": "3plTPGEc8MHpNRfmDBrCGI",
+    "name": "Kinny & Horne"
+   },
+   {
+    "id": "7hpcUZfbdKYP4JMC1zNaYW",
+    "name": "Espen Horne"
+   },
+   {
+    "id": "0M6tiGu7czeu1McsIeTJl5",
+    "name": "Barnaby Weir"
+   },
+   {
+    "id": "4N9nNkpjGuBlGWnYubQI8t",
+    "name": "Belleruche"
+   },
+   {
+    "id": "4V8wJAPq2ar1y1Zc8d9DhI",
+    "name": "Bajka"
+   },
+   {
+    "id": "4RUjXpY1miotoKFF76r6gm",
+    "name": "Natural Self"
+   },
+   {
+    "id": "4VNKVCluxMcjqwYJm3yuQ3",
+    "name": "Nickodemus"
+   },
+   {
+    "id": "5nz5ZBNSvKegsJg11XwjC5",
+    "name": "Fort Knox Five"
+   },
+   {
+    "id": "3tuX54dqgS8LsGUvNzgrpP",
+    "name": "Mo' Horizons"
+   },
+   {
+    "id": "3U5oimD8ITVHMJQoxypQPN",
+    "name": "Nostalgia 77"
+   },
+   {
+    "id": "1LxC10tZiw6AYtRcemcvKr",
+    "name": "Timewarp Inc"
+   }
+  ],
+  "top_tracks": [
+   "2Bqki9ePb831ZbjtGGtg0d",
+   "1YKFptAI6nX5D9BEiwOjgT",
+   "7bcMEobRnprYX4IYUJc0qe",
+   "7AQUVcNNnmsz60EC2KzlOo",
+   "4e69xMzcAX3nyu5X9doxhp"
+  ],
+  "checked": "2026-12-14"
  },
  "solkyri": {
   "name": "Solkyri",
@@ -155955,7 +160391,99 @@
  },
  "soso": {
   "name": "SoSo",
-  "kind": "pending"
+  "kind": "similar",
+  "id": "4bdIMnDadxc6M1bnaHieL0",
+  "guess": false,
+  "related": [
+   {
+    "id": "39cwLbXiKVLL1EOQmQd0kJ",
+    "name": "iNTeRNeT FReNDz"
+   },
+   {
+    "id": "1oD4XIPQaOEtcWpuWGQJ4f",
+    "name": "Stay Safe"
+   },
+   {
+    "id": "0uTm0qJYe4kohhpRAFbILZ",
+    "name": "Go For Gold"
+   },
+   {
+    "id": "6YqPhD2w2y0GE4fOhZio47",
+    "name": "Pine Creek Academy"
+   },
+   {
+    "id": "5En7VgLDFTKb9kOcZs6cF4",
+    "name": "When the Sun Sets"
+   },
+   {
+    "id": "4N6UmTDmrZtbku2ZfdfIDd",
+    "name": "all in ur head"
+   },
+   {
+    "id": "02tk2pnlF7dDfwMVhth4pp",
+    "name": "SUCKERPUNCH!"
+   },
+   {
+    "id": "0885hgEwstYF6vz2qHbSpC",
+    "name": "Dance! No Thanks"
+   },
+   {
+    "id": "4sWKMQMxKMdfZNWsozaGNZ",
+    "name": "Free Friends"
+   },
+   {
+    "id": "0J5nCTJjXFkd88GfmZX1K2",
+    "name": "Ray Hawthorne"
+   },
+   {
+    "id": "6NOcwcPdofGYv0UfUojN09",
+    "name": "Ben DeHan"
+   },
+   {
+    "id": "1m2wYIvVYvhEnvdaOJbIfT",
+    "name": "408"
+   },
+   {
+    "id": "7EfK0VXLHjPEysgWDnAyYH",
+    "name": "Down And Out"
+   },
+   {
+    "id": "3k7eYa4LVI5wqhLj7PACE2",
+    "name": "Fluorescents"
+   },
+   {
+    "id": "6aN4FC9kUb3tG4sFgIR6pW",
+    "name": "Brooklane"
+   },
+   {
+    "id": "5J7pXEtl2gAxiw97tyEdVX",
+    "name": "inbalanceCA"
+   },
+   {
+    "id": "5MRULL3CSRIqndn0wkl2BX",
+    "name": "Daylight in Between"
+   },
+   {
+    "id": "73X2UotmQQ1n1nD0iFONZm",
+    "name": "Rematch"
+   },
+   {
+    "id": "2op8dZ0Al8T6TU2uVOXX7V",
+    "name": "diognardi"
+   },
+   {
+    "id": "7dDazcQEFOwFmdR9vcPK0F",
+    "name": "Best Case"
+   }
+  ],
+  "top_tracks": [
+   "0DTgs2qrCeLAWYmF4UTWHQ",
+   "3LjAlWloWA1Qg8QakJkWDe",
+   "28pm5YRdAQB3KfpS9PU360",
+   "3UIFvWXtOwHSaBJL2d2PRz",
+   "0zgCJql1sTRhB2iE7ANONT"
+  ],
+  "checked": "2026-12-14"
  },
  "soso jiwa": {
   "name": "Soso Jiwa",
@@ -158059,7 +162587,99 @@
  },
  "stars": {
   "name": "Stars",
-  "kind": "pending"
+  "kind": "similar",
+  "id": "2EO56JK4txid1Pss9GVbOL",
+  "guess": false,
+  "related": [
+   {
+    "id": "2cevwbv7ISD92VMNLYLHZA",
+    "name": "Rilo Kiley"
+   },
+   {
+    "id": "4IELX7NrLBXuw8f51cUZuM",
+    "name": "Mates of State"
+   },
+   {
+    "id": "0YrtvWJMgSdVrk3SfNjTbx",
+    "name": "Death Cab for Cutie"
+   },
+   {
+    "id": "4mO4aGO6u29UyR6XLZR9XW",
+    "name": "The New Pornographers"
+   },
+   {
+    "id": "7lOJ7WXyopaxri0dbOiZkd",
+    "name": "Broken Social Scene"
+   },
+   {
+    "id": "5yV1qdnmxyIYiSFB02wpDj",
+    "name": "The Postal Service"
+   },
+   {
+    "id": "7ucqItQmz1PCNHBFSbr0ki",
+    "name": "Freelance Whales"
+   },
+   {
+    "id": "6ZY0sCBSTi423fZVO6u02H",
+    "name": "Electric President"
+   },
+   {
+    "id": "6FIrstf3kHEg3zBOyLpvxD",
+    "name": "Ra Ra Riot"
+   },
+   {
+    "id": "7ITd48RbLVpUfheE7B86o2",
+    "name": "The Decemberists"
+   },
+   {
+    "id": "2JSc53B5cQ31m0xTB7JFpG",
+    "name": "Rogue Wave"
+   },
+   {
+    "id": "3ZllGjNdP5pS8UFnT5Jj2x",
+    "name": "Sea Wolf"
+   },
+   {
+    "id": "6iKiDPed4LAQEcPZpvf00m",
+    "name": "Maria Taylor"
+   },
+   {
+    "id": "1US3cA3tVZ50O7n4xE1o0K",
+    "name": "The Weakerthans"
+   },
+   {
+    "id": "4LG4Bs1Gadht7TCrMytQUO",
+    "name": "The Shins"
+   },
+   {
+    "id": "6R1T5YklzC9OFugGt8RwOD",
+    "name": "Cloud Cult"
+   },
+   {
+    "id": "34XlPCFfB4vT7P1ekWq9Jc",
+    "name": "Guster"
+   },
+   {
+    "id": "28V657x2IVJnSW3Srw6Ubd",
+    "name": "Someone Still Loves You Boris Yeltsin"
+   },
+   {
+    "id": "6D9Y5lqXKgJv8CV6Ur59oS",
+    "name": "The Submarines"
+   },
+   {
+    "id": "5E7zSu46SqTmgKqsc0tFkY",
+    "name": "Okkervil River"
+   }
+  ],
+  "top_tracks": [
+   "5oSSFX46m6u3UFLoouLlTw",
+   "1XlG975pL1kYwq3GwHyP2g",
+   "5FCZf7Xlox0NaLFySjEHXG",
+   "7oDUXxUIlfEnCh3wfeteYe",
+   "7nTZdEl1bDgxLXlkUZHp5P"
+  ],
+  "checked": "2026-12-14"
  },
  "stars of lyra mike nock x jonathan zwartz x leah berry": {
   "name": "Stars of Lyra: Mike Nock x Jonathan Zwartz x Leah Berry",
@@ -158963,7 +163583,99 @@
  },
  "stereogamous": {
   "name": "Stereogamous",
-  "kind": "pending"
+  "kind": "similar",
+  "id": "2K1nBBwGQh603lZJlHMhl3",
+  "guess": false,
+  "related": [
+   {
+    "id": "06W15A3YWSjGch6hLcLbtx",
+    "name": "Nick Wales"
+   },
+   {
+    "id": "51MQdFvsCVXzWaWSL6rR1G",
+    "name": "Sebastian Reynolds"
+   },
+   {
+    "id": "7AU11YfSBZMscf54OmWLnQ",
+    "name": "Crewdson & Cevanne"
+   },
+   {
+    "id": "0R0sLlLn2DLv3013Hk6lNJ",
+    "name": "Tempelhof"
+   },
+   {
+    "id": "0EvUj6stjfNnUBHGvSAv0w",
+    "name": "Torn Sail"
+   },
+   {
+    "id": "4YWsrJhCoiyhV0KfvOfyA7",
+    "name": "Frankson"
+   },
+   {
+    "id": "3B9HWmtQwPyKI4pyMjqNka",
+    "name": "Dukes Of Chutney"
+   },
+   {
+    "id": "7aSKQASw1OE1x2eJrNP71i",
+    "name": "FRQNCY LDN"
+   },
+   {
+    "id": "2NqL3HfvdfQEDP6OaOIpyL",
+    "name": "Snow Palms"
+   },
+   {
+    "id": "5SeFkW2d5ezqRSrHiWKXB3",
+    "name": "NIN3S"
+   },
+   {
+    "id": "2YG4B2RvuXscF9PaqDGJhQ",
+    "name": "Rodi Kirk"
+   },
+   {
+    "id": "7tBGsBXCD8ozLRKDhRSZa0",
+    "name": "Juan Power"
+   },
+   {
+    "id": "3egMRPfkjbeAt0CyGeNTtv",
+    "name": "Villeneuve & Morando"
+   },
+   {
+    "id": "1HFWIolxRn4Aiupj3EPTmn",
+    "name": "Electroware"
+   },
+   {
+    "id": "4HVyXsp7MoOUfEicABA3Bt",
+    "name": "OSOMO"
+   },
+   {
+    "id": "1cTiIi25RZVapuPkGhzY9L",
+    "name": "Ciclismo"
+   },
+   {
+    "id": "1kdx6zlhGLsrZXgHyy5j4L",
+    "name": "MusicHacks"
+   },
+   {
+    "id": "4aLw2jqSywRPpArQOZD0UV",
+    "name": "Smagghe & Cross"
+   },
+   {
+    "id": "3NEVvSRMnj2uw79Ru01nrX",
+    "name": "Thunder Tillman"
+   },
+   {
+    "id": "46ovDUC6eWtwOO9zeCX8xI",
+    "name": "Muckers"
+   }
+  ],
+  "top_tracks": [
+   "47Aml7qT3RAISxrhqg77SV",
+   "5tLau2nfMNVD2UqUqVxwf9",
+   "1h14UZQ4XndHD1ZSyaY5Um",
+   "4wGA4dC6PntkOPF3LAgYk1",
+   "6sf5BkAIq5t7aiL4UTwaIR"
+  ],
+  "checked": "2026-12-14"
  },
  "stereogamus": {
   "name": "Stereogamus",
@@ -159075,7 +163787,8 @@
  },
  "stev zar": {
   "name": "Stev Zar",
-  "kind": "pending"
+  "kind": "unmatched",
+  "checked": "2026-12-14"
  },
  "steve broughton": {
   "name": "Steve Broughton",
@@ -159990,7 +164703,99 @@
  },
  "strawberry guy": {
   "name": "Strawberry Guy",
-  "kind": "pending"
+  "kind": "similar",
+  "id": "1AbJ2cmwK400LSvdvBL5Jc",
+  "guess": false,
+  "related": [
+   {
+    "id": "3Sz7ZnJQBIHsXLUSo0OQtM",
+    "name": "Mac DeMarco"
+   },
+   {
+    "id": "0U7iI0Dk4Ojvi17nZboNO4",
+    "name": "Vacations"
+   },
+   {
+    "id": "0Y6dVaC9DZtPNH4591M42W",
+    "name": "TV Girl"
+   },
+   {
+    "id": "3XxNRirzbjfLdDli06zMaB",
+    "name": "Eyedress"
+   },
+   {
+    "id": "0qZyvjwZauLmrobrpJmvib",
+    "name": "Dream, Ivory"
+   },
+   {
+    "id": "0m5FakHKCQdA7UN0PIzMcL",
+    "name": "Current Joys"
+   },
+   {
+    "id": "77mJc3M7ZT5oOVM7gNdXim",
+    "name": "Her's"
+   },
+   {
+    "id": "56ZTgzPBDge0OvCGgMO3OY",
+    "name": "Beach House"
+   },
+   {
+    "id": "2sSGPbdZJkaSE2AbcGOACx",
+    "name": "The Marías"
+   },
+   {
+    "id": "34me8hAxavRmcDIwhxa3b7",
+    "name": "Dent May"
+   },
+   {
+    "id": "57vWImR43h4CaDao012Ofp",
+    "name": "Steve Lacy"
+   },
+   {
+    "id": "5jTtGLk1mGFMY5lQOvJYUj",
+    "name": "bôa"
+   },
+   {
+    "id": "5Bw9kFNhy019e4IBCJZlzw",
+    "name": "Jordana"
+   },
+   {
+    "id": "5GGJosGMs08YEmKTZJe1fL",
+    "name": "Suki Waterhouse"
+   },
+   {
+    "id": "3l0CmX0FuQjFxr8SK7Vqag",
+    "name": "Clairo"
+   },
+   {
+    "id": "5szilpXHcwOqnyKLqGco5j",
+    "name": "Faye Webster"
+   },
+   {
+    "id": "1QAJqy2dA3ihHBFIHRphZj",
+    "name": "Cigarettes After Sex"
+   },
+   {
+    "id": "0uQWT7X0I9Y7zM7WWexpAj",
+    "name": "Guy Sigsworth"
+   },
+   {
+    "id": "6FugQjLquBF4JzATRN70bR",
+    "name": "Yot Club"
+   },
+   {
+    "id": "3EXC0gkpntFvtLS1R0yf11",
+    "name": "The American Dawn"
+   }
+  ],
+  "top_tracks": [
+   "0TZejo18HlJ86OrWNsXKnw",
+   "4iVj0UxqLlgrFWNdOnCwFS",
+   "2hIrHUgeI2cKYwM18MkGPK",
+   "5EJA7Rwkeuvm98CZg0XXNO",
+   "4z9KVNX4hmk672SJfhtQNz"
+  ],
+  "checked": "2026-12-14"
  },
  "streetflicker": {
   "name": "Streetflicker",
@@ -165196,7 +170001,8 @@
  },
  "tara kumar": {
   "name": "Tara Kumar",
-  "kind": "pending"
+  "kind": "unmatched",
+  "checked": "2026-12-14"
  },
  "tara lily": {
   "name": "Tara Lily",
@@ -173774,7 +178580,100 @@
  },
  "vanessa amorosi": {
   "name": "Vanessa Amorosi",
-  "kind": "pending"
+  "kind": "similar",
+  "guess": true,
+  "candidates": 2,
+  "id": "5M0fvL9GMc2zTuIIQwresj",
+  "related": [
+   {
+    "id": "07lgEPGfoA4Lqos6YGYPDU",
+    "name": "Ricki-Lee"
+   },
+   {
+    "id": "6JMHws5haIO6V35YNYDnDw",
+    "name": "Atomic Kitten"
+   },
+   {
+    "id": "3KT9AeoTUPHKnntwQxlP9S",
+    "name": "Young Divas"
+   },
+   {
+    "id": "2g6fa86fL6oLcoDqanBbuR",
+    "name": "Delta Goodrem"
+   },
+   {
+    "id": "6rHWAH6F4mr2AViSxMV673",
+    "name": "Jessica Mauboy"
+   },
+   {
+    "id": "0aHcdeP3SwSYZsCtUbvSf7",
+    "name": "Joanne"
+   },
+   {
+    "id": "1QxaPWG1POM8Ul6WwsHq4y",
+    "name": "John Farnham"
+   },
+   {
+    "id": "3fyHEOOcbca0AhyPGLErpG",
+    "name": "BZ"
+   },
+   {
+    "id": "7rZNSLWMjTbwdLNskFbzFf",
+    "name": "Sugababes"
+   },
+   {
+    "id": "4KQNF34GIZZWL10tS3XNTk",
+    "name": "Bachelor Girl"
+   },
+   {
+    "id": "2JQme5IJ3U7SRVQqHGN2fG",
+    "name": "Shannon Noll"
+   },
+   {
+    "id": "3xnfpcM4DC9zeHVuDhYICB",
+    "name": "Sandi Thom"
+   },
+   {
+    "id": "6lFnLt6t0Wyq87KQK19BkA",
+    "name": "Nikki Webster"
+   },
+   {
+    "id": "3YUrEElXpqiPSbffh9XXZd",
+    "name": "Rogue Traders"
+   },
+   {
+    "id": "72eP0W3rIhkxd0NHGg4w4u",
+    "name": "B*Witched"
+   },
+   {
+    "id": "1nCht41FuMcmG1FIoyjWCH",
+    "name": "Taxiride"
+   },
+   {
+    "id": "6jaSo7MeMbXQCUOrNCF8tj",
+    "name": "Bardot"
+   },
+   {
+    "id": "4t52ndk0OkAxtb4vMDLPhe",
+    "name": "Daryl Braithwaite"
+   },
+   {
+    "id": "0VyhYyWWF5yYomHQR4hCMl",
+    "name": "Christine Anu"
+   },
+   {
+    "id": "60vX3zLcdKRXvKLITVh5Df",
+    "name": "Melanie C"
+   }
+  ],
+  "top_tracks": [
+   "0DaOFUhUEc416QdUaW9paE",
+   "7cCOfYMldxmJgT5oSAxqgK",
+   "2rABlfAnp5ec2yZPcFRwL8",
+   "4FEHJmrM8sMVJkKvRbPDPt",
+   "2Br0VeVaar9DgiB4PHdSlt"
+  ],
+  "checked": "2026-12-14"
  },
  "vanessa ellen": {
   "name": "Vanessa Ellen",
@@ -177933,7 +182832,99 @@
  },
  "westside cowboy": {
   "name": "Westside Cowboy",
-  "kind": "pending"
+  "kind": "similar",
+  "id": "5LfO4rbJarBvHjB34mU9m2",
+  "guess": false,
+  "related": [
+   {
+    "id": "0KheksMhWogVV4frHAihPJ",
+    "name": "Man/Woman/Chainsaw"
+   },
+   {
+    "id": "0GmYGGZZIU8vHbI0bAXZun",
+    "name": "This Is Lorelei"
+   },
+   {
+    "id": "7naOvlP3zuvwVn7hiSeGwJ",
+    "name": "Greg Freeman"
+   },
+   {
+    "id": "48Kc3HRodbvm5ropMf9B6M",
+    "name": "mary in the junkyard"
+   },
+   {
+    "id": "4cCA6V2DRIDqeYDyGIcEoj",
+    "name": "Radio Free Alice"
+   },
+   {
+    "id": "2E5hF0ef37SEkbFT7JItSf",
+    "name": "Star Moles"
+   },
+   {
+    "id": "0qmHQLCyJrgGFtqLDSRHJ4",
+    "name": "Cardinals"
+   },
+   {
+    "id": "0bPAi2zCrxUrPBREWdetZ5",
+    "name": "Gurriers"
+   },
+   {
+    "id": "4ndHOxgaVPMt9xqdNzldgp",
+    "name": "Madra Salach"
+   },
+   {
+    "id": "40Hgbyjt4LQmrZYecbXebv",
+    "name": "Twisted Teens"
+   },
+   {
+    "id": "0kGweFvHWUfh6oLnookVeO",
+    "name": "Cameron Winter"
+   },
+   {
+    "id": "1Mgr4JJnFwPk3FHbu09wAl",
+    "name": "Little Grandad"
+   },
+   {
+    "id": "0WCo84qtCKfbyIf1lqQWB4",
+    "name": "Geese"
+   },
+   {
+    "id": "0RhsllRA8vVKWSiBxuF77H",
+    "name": "Dermot Henry"
+   },
+   {
+    "id": "5HMQ8Ndq4fhuLwhealQFO3",
+    "name": "@"
+   },
+   {
+    "id": "02ngaZWfkvv0Fzmh7FhJqj",
+    "name": "Swapmeet"
+   },
+   {
+    "id": "63tTs259cHmrkQ7lGTmDdp",
+    "name": "Victoryland"
+   },
+   {
+    "id": "73N7cGNNww6Uod1d3IiBKP",
+    "name": "Do Nothing"
+   },
+   {
+    "id": "30FAFv3oKzNR9amC0XfmUA",
+    "name": "Keo"
+   },
+   {
+    "id": "2S6eJYUlnmZL5XOaC3nvRL",
+    "name": "Bleech 9:3"
+   }
+  ],
+  "top_tracks": [
+   "6l5shPEg84qzJcojS0zMrV",
+   "0QF3qDMCjP59ycqXSofJA4",
+   "4BsobCMyjvO4dM049cvKJ3",
+   "35RDVhm4ENV44tT6hL2a2B",
+   "6eOFT4fEX0S7MKXvfappRf"
+  ],
+  "checked": "2026-12-14"
  },
  "wet kiss": {
   "name": "Wet Kiss",
@@ -180499,7 +185490,96 @@
  },
  "woody cook": {
   "name": "Woody Cook",
-  "kind": "pending"
+  "kind": "similar",
+  "id": "30LrvATq52axT8PxcsO89J",
+  "guess": false,
+  "related": [
+   {
+    "id": "2ogpwBfTq2V6L8yLGEakzH",
+    "name": "Dazee"
+   },
+   {
+    "id": "0Od8lo3kEI9iiLt9WipLDr",
+    "name": "Tempest"
+   },
+   {
+    "id": "3ECY89laQrxX8JrVKcn1GW",
+    "name": "DJ Slide"
+   },
+   {
+    "id": "6AIynZLsICVo4S7X3Adlc8",
+    "name": "Zack Nailor Productions"
+   },
+   {
+    "id": "4Uj5wHfPdlpBXESOaopUC9",
+    "name": "Mr. GIzla"
+   },
+   {
+    "id": "4zlsVm2a6FctpHvHKJk18O",
+    "name": "SoftSkilla"
+   },
+   {
+    "id": "3MtoGD0bC2K5k2XBnMg0Lz",
+    "name": "AP South"
+   },
+   {
+    "id": "6NUYkAsSqpPmcMSHy79JmE",
+    "name": "TC Izlam"
+   },
+   {
+    "id": "7kelUzZbpuExrgkP2WJxWq",
+    "name": "Queen of Harps"
+   },
+   {
+    "id": "7xNlEBQ7v5Z7qxMT5XLCuS",
+    "name": "Jimbitch"
+   },
+   {
+    "id": "6CYuEp5BSQj1JabI3nfli9",
+    "name": "PER:C"
+   },
+   {
+    "id": "7vp5XUaMvlFdwDJAQAEQEU",
+    "name": "Level Vi"
+   },
+   {
+    "id": "5vmCYSKUUYtKPYCWijhuAT",
+    "name": "Enme"
+   },
+   {
+    "id": "6lwMUtLdFm64n4Y9kR0haE",
+    "name": "Derilicked"
+   },
+   {
+    "id": "1tebloiquHhXPLmZoe49b0",
+    "name": "Evil Quest"
+   },
+   {
+    "id": "1cIdeBcoxRlR9FkyjCd6Ma",
+    "name": "Small Minded Vandal"
+   },
+   {
+    "id": "2lE2t2u2yf5EtqxWno31r1",
+    "name": "Lion.UK"
+   },
+   {
+    "id": "5VrGZ7kOYPDximWEEEgV3n",
+    "name": "Jojo Minneli"
+   },
+   {
+    "id": "1HyUOiSHT4nxlTC9g7ss2m",
+    "name": "Man Up A Tree"
+   },
+   {
+    "id": "2vIRUzbrWXn2zMFM1Rbn3W",
+    "name": "RJD"
+   }
+  ],
+  "top_tracks": [
+   "2NpQEkLaltWEc5ZwC93LGm",
+   "1iywcolPPt4c8c9gxaKHff"
+  ],
+  "checked": "2026-12-14"
  },
  "woolworths flushot": {
   "name": "WÖOLWORTHS\\\\FLUSHOT",
