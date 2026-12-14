@@ -25,19 +25,19 @@
   "artists": [
     {
       "rank": 1,
-      "score": 99.1,
+      "score": 99.8,
       "name": "King Buffalo",
       "yearly": 36.78,
       "yearly_years": 7,
       "alltime": 20,
-      "top": 6.5,
+      "top": 7.5,
       "spread": 4,
       "tracks": 13,
       "followed": true,
       "dedicated": false,
       "favourite": false,
       "activity": 0.5833333333333334,
-      "top_artists": 0.96,
+      "top_artists": 0.99,
       "points": {
         "alltime": 0,
         "yearly": 55.56,
@@ -47,13 +47,13 @@
         "followed": 0,
         "dedicated": 0,
         "activity": 0,
-        "artists": 21.33,
+        "artists": 22,
         "favourite": 0
       }
     },
     {
       "rank": 2,
-      "score": 45,
+      "score": 44.3,
       "name": "Les Big Byrd",
       "yearly": 12.34,
       "yearly_years": 5,
@@ -65,23 +65,23 @@
       "dedicated": false,
       "favourite": false,
       "activity": 1,
-      "top_artists": 0.57,
+      "top_artists": 0.62,
       "points": {
         "alltime": 0,
         "yearly": 18.64,
-        "top": 13.68,
+        "top": 11.85,
         "spread": 0,
         "tracks": 0,
         "followed": 0,
         "dedicated": 0,
         "activity": 0,
-        "artists": 12.67,
+        "artists": 13.78,
         "favourite": 0
       }
     },
     {
       "rank": 3,
-      "score": 41.6,
+      "score": 38.9,
       "name": "Neutral Milk Hotel",
       "yearly": 0,
       "yearly_years": 0,
@@ -97,7 +97,7 @@
       "points": {
         "alltime": 0,
         "yearly": 0,
-        "top": 20.51,
+        "top": 17.78,
         "spread": 0,
         "tracks": 0,
         "followed": 0,
@@ -109,7 +109,7 @@
     },
     {
       "rank": 4,
-      "score": 34.7,
+      "score": 34.5,
       "name": "Chicane",
       "yearly": 8.37,
       "yearly_years": 5,
@@ -121,39 +121,11 @@
       "dedicated": false,
       "favourite": true,
       "activity": 1,
-      "top_artists": 0.84,
-      "points": {
-        "alltime": 0,
-        "yearly": 12.64,
-        "top": 3.42,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 18.67,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 5,
-      "score": 33.3,
-      "name": "Perry Farrell",
-      "yearly": 3.89,
-      "yearly_years": 2,
-      "alltime": 0,
-      "top": 2.5,
-      "spread": 3,
-      "tracks": 16,
-      "followed": true,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 0.25,
       "top_artists": 0.85,
       "points": {
         "alltime": 0,
-        "yearly": 5.88,
-        "top": 8.55,
+        "yearly": 12.64,
+        "top": 2.96,
         "spread": 0,
         "tracks": 0,
         "followed": 0,
@@ -164,7 +136,7 @@
       }
     },
     {
-      "rank": 6,
+      "rank": 5,
       "score": 32.5,
       "name": "Taylor Swift",
       "yearly": 21.5,
@@ -192,8 +164,8 @@
       }
     },
     {
-      "rank": 7,
-      "score": 25.6,
+      "rank": 6,
+      "score": 25.1,
       "name": "Papa M",
       "yearly": 8.6,
       "yearly_years": 2,
@@ -205,79 +177,23 @@
       "dedicated": false,
       "favourite": false,
       "activity": 0.75,
-      "top_artists": 0.49,
+      "top_artists": 0.48,
       "points": {
         "alltime": 0,
         "yearly": 12.99,
-        "top": 1.71,
+        "top": 1.48,
         "spread": 0,
         "tracks": 0,
         "followed": 0,
         "dedicated": 0,
         "activity": 0,
-        "artists": 10.89,
+        "artists": 10.67,
         "favourite": 0
       }
     },
     {
-      "rank": 8,
-      "score": 25.2,
-      "name": "Billy F Gibbons",
-      "yearly": 1,
-      "yearly_years": 1,
-      "alltime": 0,
-      "top": 2.5,
-      "spread": 2,
-      "tracks": 9,
-      "followed": true,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 1,
-      "top_artists": 0.68,
-      "points": {
-        "alltime": 0,
-        "yearly": 1.51,
-        "top": 8.55,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 15.11,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 9,
-      "score": 25.1,
-      "name": "All Them Witches",
-      "yearly": 6.35,
-      "yearly_years": 4,
-      "alltime": 0,
-      "top": 0,
-      "spread": 1.0,
-      "tracks": 6,
-      "followed": true,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 0.75,
-      "top_artists": 0.7,
-      "points": {
-        "alltime": 0,
-        "yearly": 9.59,
-        "top": 0,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 15.56,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 10,
-      "score": 24.6,
+      "rank": 7,
+      "score": 24.1,
       "name": "Cari Cari",
       "yearly": 1,
       "yearly_years": 1,
@@ -289,23 +205,23 @@
       "dedicated": false,
       "favourite": false,
       "activity": 1,
-      "top_artists": 0.73,
+      "top_artists": 0.75,
       "points": {
         "alltime": 0,
         "yearly": 1.51,
-        "top": 6.84,
+        "top": 5.93,
         "spread": 0,
         "tracks": 0,
         "followed": 0,
         "dedicated": 0,
         "activity": 0,
-        "artists": 16.22,
+        "artists": 16.67,
         "favourite": 0
       }
     },
     {
-      "rank": 11,
-      "score": 24.5,
+      "rank": 8,
+      "score": 23.6,
       "name": "SLIFT",
       "yearly": 0,
       "yearly_years": 0,
@@ -316,79 +232,23 @@
       "followed": true,
       "dedicated": false,
       "favourite": false,
-      "activity": 0,
-      "top_artists": 0.64,
+      "activity": 1,
+      "top_artists": 0.66,
       "points": {
         "alltime": 0,
         "yearly": 0,
-        "top": 10.26,
+        "top": 8.89,
         "spread": 0,
         "tracks": 0,
         "followed": 0,
         "dedicated": 0,
         "activity": 0,
-        "artists": 14.22,
+        "artists": 14.67,
         "favourite": 0
       }
     },
     {
-      "rank": 12,
-      "score": 20.9,
-      "name": "The Stone Roses",
-      "yearly": 0.52,
-      "yearly_years": 2,
-      "alltime": 0,
-      "top": 0.5,
-      "spread": 3,
-      "tracks": 20,
-      "followed": true,
-      "dedicated": false,
-      "favourite": true,
-      "activity": 0,
-      "top_artists": 0.62,
-      "points": {
-        "alltime": 0,
-        "yearly": 0.79,
-        "top": 1.71,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 13.78,
-        "favourite": 4.6
-      }
-    },
-    {
-      "rank": 13,
-      "score": 20.7,
-      "name": "Carcass",
-      "yearly": 5,
-      "yearly_years": 1,
-      "alltime": 0,
-      "top": 1,
-      "spread": 0,
-      "tracks": 0,
-      "followed": true,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 0,
-      "top_artists": 0.44,
-      "points": {
-        "alltime": 0,
-        "yearly": 7.55,
-        "top": 3.42,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 9.78,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 14,
+      "rank": 9,
       "score": 20.5,
       "name": "The Beach Boys",
       "yearly": 10.32,
@@ -416,63 +276,63 @@
       }
     },
     {
-      "rank": 15,
-      "score": 20.1,
-      "name": "GB3 AU",
-      "yearly": 2,
+      "rank": 10,
+      "score": 20.3,
+      "name": "Carcass",
+      "yearly": 5,
       "yearly_years": 1,
       "alltime": 0,
-      "top": 2,
-      "spread": 1.0,
-      "tracks": 5,
+      "top": 1,
+      "spread": 0,
+      "tracks": 0,
       "followed": true,
       "dedicated": false,
       "favourite": false,
       "activity": 0,
-      "top_artists": 0.46,
+      "top_artists": 0.44,
       "points": {
         "alltime": 0,
-        "yearly": 3.02,
-        "top": 6.84,
+        "yearly": 7.55,
+        "top": 2.96,
         "spread": 0,
         "tracks": 0,
         "followed": 0,
         "dedicated": 0,
         "activity": 0,
-        "artists": 10.22,
+        "artists": 9.78,
         "favourite": 0
       }
     },
     {
-      "rank": 16,
-      "score": 19.1,
-      "name": "ZZ Top",
-      "yearly": 2.79,
-      "yearly_years": 3,
+      "rank": 11,
+      "score": 19.3,
+      "name": "The Stone Roses",
+      "yearly": 0.52,
+      "yearly_years": 2,
       "alltime": 0,
-      "top": 0.5,
-      "spread": 5,
+      "top": 0,
+      "spread": 3,
       "tracks": 20,
       "followed": true,
-      "dedicated": true,
+      "dedicated": false,
       "favourite": true,
-      "activity": 0.5,
-      "top_artists": 0.33,
+      "activity": 0,
+      "top_artists": 0.58,
       "points": {
         "alltime": 0,
-        "yearly": 4.21,
-        "top": 1.71,
+        "yearly": 0.79,
+        "top": 0,
         "spread": 0,
         "tracks": 0,
         "followed": 0,
         "dedicated": 0,
         "activity": 0,
-        "artists": 7.33,
-        "favourite": 5.81
+        "artists": 12.89,
+        "favourite": 5.64
       }
     },
     {
-      "rank": 17,
+      "rank": 12,
       "score": 18.5,
       "name": "Paul van Dyk",
       "yearly": 8.13,
@@ -500,7 +360,35 @@
       }
     },
     {
-      "rank": 18,
+      "rank": 13,
+      "score": 18.3,
+      "name": "All Them Witches",
+      "yearly": 6.35,
+      "yearly_years": 4,
+      "alltime": 0,
+      "top": 0,
+      "spread": 1.0,
+      "tracks": 6,
+      "followed": true,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0.75,
+      "top_artists": 0.39,
+      "points": {
+        "alltime": 0,
+        "yearly": 9.59,
+        "top": 0,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 8.67,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 14,
       "score": 18.1,
       "name": "The Chemical Brothers",
       "yearly": 5.63,
@@ -528,8 +416,92 @@
       }
     },
     {
-      "rank": 19,
-      "score": 17.9,
+      "rank": 15,
+      "score": 18,
+      "name": "ZZ Top",
+      "yearly": 2.79,
+      "yearly_years": 3,
+      "alltime": 0,
+      "top": 0,
+      "spread": 5,
+      "tracks": 20,
+      "followed": true,
+      "dedicated": true,
+      "favourite": true,
+      "activity": 0.5,
+      "top_artists": 0.33,
+      "points": {
+        "alltime": 0,
+        "yearly": 4.21,
+        "top": 0,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 7.33,
+        "favourite": 6.49
+      }
+    },
+    {
+      "rank": 16,
+      "score": 17.7,
+      "name": "GB3 AU",
+      "yearly": 2,
+      "yearly_years": 1,
+      "alltime": 0,
+      "top": 1.5,
+      "spread": 1.0,
+      "tracks": 5,
+      "followed": true,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0,
+      "top_artists": 0.46,
+      "points": {
+        "alltime": 0,
+        "yearly": 3.02,
+        "top": 4.44,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 10.22,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 17,
+      "score": 17.1,
+      "name": "Khan",
+      "yearly": 8.56,
+      "yearly_years": 2,
+      "alltime": 0,
+      "top": 0.5,
+      "spread": 1.0,
+      "tracks": 7,
+      "followed": true,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0.5,
+      "top_artists": 0.12,
+      "points": {
+        "alltime": 0,
+        "yearly": 12.93,
+        "top": 1.48,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 2.67,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 18,
+      "score": 17,
       "name": "Mr. Airplane Man",
       "yearly": 0,
       "yearly_years": 0,
@@ -545,7 +517,7 @@
       "points": {
         "alltime": 0,
         "yearly": 0,
-        "top": 6.84,
+        "top": 5.93,
         "spread": 0,
         "tracks": 0,
         "followed": 0,
@@ -556,7 +528,7 @@
       }
     },
     {
-      "rank": 20,
+      "rank": 19,
       "score": 16.7,
       "name": "Pink Floyd",
       "yearly": 0,
@@ -584,7 +556,7 @@
       }
     },
     {
-      "rank": 21,
+      "rank": 20,
       "score": 16.7,
       "name": "Arcade Fire",
       "yearly": 3.8,
@@ -612,35 +584,7 @@
       }
     },
     {
-      "rank": 22,
-      "score": 15.9,
-      "name": "New Order",
-      "yearly": 0.63,
-      "yearly_years": 1,
-      "alltime": 0,
-      "top": 0,
-      "spread": 3,
-      "tracks": 17,
-      "followed": true,
-      "dedicated": false,
-      "favourite": true,
-      "activity": 0.16666666666666666,
-      "top_artists": 0.32,
-      "points": {
-        "alltime": 0,
-        "yearly": 0.95,
-        "top": 0,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 7.11,
-        "favourite": 7.89
-      }
-    },
-    {
-      "rank": 23,
+      "rank": 21,
       "score": 15.7,
       "name": "Dinosaur Jr.",
       "yearly": 0.1,
@@ -668,36 +612,36 @@
       }
     },
     {
-      "rank": 24,
+      "rank": 22,
       "score": 15.5,
-      "name": "Khan",
-      "yearly": 8.56,
-      "yearly_years": 2,
+      "name": "New Order",
+      "yearly": 0.63,
+      "yearly_years": 1,
       "alltime": 0,
-      "top": 0.5,
-      "spread": 1.0,
-      "tracks": 7,
+      "top": 0,
+      "spread": 3,
+      "tracks": 17,
       "followed": true,
       "dedicated": false,
-      "favourite": false,
-      "activity": 0.5,
-      "top_artists": 0.04,
+      "favourite": true,
+      "activity": 0.16666666666666666,
+      "top_artists": 0.29,
       "points": {
         "alltime": 0,
-        "yearly": 12.93,
-        "top": 1.71,
+        "yearly": 0.95,
+        "top": 0,
         "spread": 0,
         "tracks": 0,
         "followed": 0,
         "dedicated": 0,
         "activity": 0,
-        "artists": 0.89,
-        "favourite": 0
+        "artists": 6.44,
+        "favourite": 8.15
       }
     },
     {
-      "rank": 25,
-      "score": 14.8,
+      "rank": 23,
+      "score": 15.2,
       "name": "Green Lung",
       "yearly": 5.5,
       "yearly_years": 2,
@@ -709,7 +653,7 @@
       "dedicated": false,
       "favourite": false,
       "activity": 0.75,
-      "top_artists": 0.29,
+      "top_artists": 0.31,
       "points": {
         "alltime": 0,
         "yearly": 8.31,
@@ -719,7 +663,63 @@
         "followed": 0,
         "dedicated": 0,
         "activity": 0,
-        "artists": 6.44,
+        "artists": 6.89,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 24,
+      "score": 15.1,
+      "name": "Perry Farrell",
+      "yearly": 3.89,
+      "yearly_years": 2,
+      "alltime": 0,
+      "top": 0.5,
+      "spread": 3,
+      "tracks": 16,
+      "followed": true,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0.25,
+      "top_artists": 0.35,
+      "points": {
+        "alltime": 0,
+        "yearly": 5.88,
+        "top": 1.48,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 7.78,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 25,
+      "score": 15,
+      "name": "Sasquatch",
+      "yearly": 0,
+      "yearly_years": 0,
+      "alltime": 0,
+      "top": 1,
+      "spread": 0,
+      "tracks": 2,
+      "followed": false,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0,
+      "top_artists": 0.54,
+      "points": {
+        "alltime": 0,
+        "yearly": 0,
+        "top": 2.96,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 12,
         "favourite": 0
       }
     },
@@ -753,6 +753,62 @@
     },
     {
       "rank": 27,
+      "score": 14.5,
+      "name": "Booka Shade",
+      "yearly": 5.05,
+      "yearly_years": 5,
+      "alltime": 0,
+      "top": 0,
+      "spread": 7,
+      "tracks": 29,
+      "followed": true,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 1,
+      "top_artists": 0.31,
+      "points": {
+        "alltime": 0,
+        "yearly": 7.63,
+        "top": 0,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 6.89,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 28,
+      "score": 14.5,
+      "name": "Black Sabbath",
+      "yearly": 0.47,
+      "yearly_years": 2,
+      "alltime": 0,
+      "top": 0,
+      "spread": 4,
+      "tracks": 18,
+      "followed": true,
+      "dedicated": true,
+      "favourite": true,
+      "activity": 0.16666666666666666,
+      "top_artists": 0.22,
+      "points": {
+        "alltime": 0,
+        "yearly": 0.71,
+        "top": 0,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 4.89,
+        "favourite": 8.87
+      }
+    },
+    {
+      "rank": 29,
       "score": 14.4,
       "name": "The National",
       "yearly": 1.59,
@@ -780,8 +836,8 @@
       }
     },
     {
-      "rank": 28,
-      "score": 14.4,
+      "rank": 30,
+      "score": 14.2,
       "name": "Tides From Nebula",
       "yearly": 2.66,
       "yearly_years": 3,
@@ -797,7 +853,7 @@
       "points": {
         "alltime": 0,
         "yearly": 4.02,
-        "top": 1.71,
+        "top": 1.48,
         "spread": 0,
         "tracks": 0,
         "followed": 0,
@@ -808,7 +864,7 @@
       }
     },
     {
-      "rank": 29,
+      "rank": 31,
       "score": 13.9,
       "name": "Dusty Springfield",
       "yearly": 3.1,
@@ -836,64 +892,8 @@
       }
     },
     {
-      "rank": 30,
-      "score": 13.4,
-      "name": "Booka Shade",
-      "yearly": 5.05,
-      "yearly_years": 5,
-      "alltime": 0,
-      "top": 0,
-      "spread": 7,
-      "tracks": 29,
-      "followed": true,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 1,
-      "top_artists": 0.26,
-      "points": {
-        "alltime": 0,
-        "yearly": 7.63,
-        "top": 0,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 5.78,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 31,
-      "score": 12.9,
-      "name": "Eco",
-      "yearly": 6.05,
-      "yearly_years": 3,
-      "alltime": 0,
-      "top": 0,
-      "spread": 2,
-      "tracks": 7,
-      "followed": true,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 0.25,
-      "top_artists": 0.17,
-      "points": {
-        "alltime": 0,
-        "yearly": 9.14,
-        "top": 0,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 3.78,
-        "favourite": 0
-      }
-    },
-    {
       "rank": 32,
-      "score": 12.7,
+      "score": 13.8,
       "name": "Maserati",
       "yearly": 2.72,
       "yearly_years": 4,
@@ -905,22 +905,50 @@
       "dedicated": false,
       "favourite": false,
       "activity": 0,
-      "top_artists": 0.31,
+      "top_artists": 0.37,
       "points": {
         "alltime": 0,
         "yearly": 4.11,
-        "top": 1.71,
+        "top": 1.48,
         "spread": 0,
         "tracks": 0,
         "followed": 0,
         "dedicated": 0,
         "activity": 0,
-        "artists": 6.89,
+        "artists": 8.22,
         "favourite": 0
       }
     },
     {
       "rank": 33,
+      "score": 13.1,
+      "name": "Eco",
+      "yearly": 6.05,
+      "yearly_years": 3,
+      "alltime": 0,
+      "top": 0,
+      "spread": 2,
+      "tracks": 7,
+      "followed": true,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0.25,
+      "top_artists": 0.18,
+      "points": {
+        "alltime": 0,
+        "yearly": 9.14,
+        "top": 0,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 4,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 34,
       "score": 12.7,
       "name": "Slomosa",
       "yearly": 8.4,
@@ -948,36 +976,36 @@
       }
     },
     {
-      "rank": 34,
+      "rank": 35,
       "score": 12.5,
-      "name": "Night Beats",
-      "yearly": 0.4,
-      "yearly_years": 1,
-      "alltime": 1,
+      "name": "Nightstalker",
+      "yearly": 0,
+      "yearly_years": 0,
+      "alltime": 0,
       "top": 1,
-      "spread": 5,
-      "tracks": 21,
+      "spread": 0,
+      "tracks": 3,
       "followed": true,
       "dedicated": false,
       "favourite": false,
-      "activity": 0.08333333333333333,
-      "top_artists": 0.38,
+      "activity": 0,
+      "top_artists": 0.43,
       "points": {
         "alltime": 0,
-        "yearly": 0.6,
-        "top": 3.42,
+        "yearly": 0,
+        "top": 2.96,
         "spread": 0,
         "tracks": 0,
         "followed": 0,
         "dedicated": 0,
         "activity": 0,
-        "artists": 8.44,
+        "artists": 9.56,
         "favourite": 0
       }
     },
     {
-      "rank": 35,
-      "score": 12.3,
+      "rank": 36,
+      "score": 12.1,
       "name": "Beasts Of Bourbon",
       "yearly": 1,
       "yearly_years": 1,
@@ -993,7 +1021,7 @@
       "points": {
         "alltime": 0,
         "yearly": 1.51,
-        "top": 1.71,
+        "top": 1.48,
         "spread": 0,
         "tracks": 0,
         "followed": 0,
@@ -1004,7 +1032,63 @@
       }
     },
     {
-      "rank": 36,
+      "rank": 37,
+      "score": 12.1,
+      "name": "Magic Shoppe",
+      "yearly": 0,
+      "yearly_years": 0,
+      "alltime": 0,
+      "top": 1,
+      "spread": 2,
+      "tracks": 7,
+      "followed": true,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 1,
+      "top_artists": 0.41,
+      "points": {
+        "alltime": 0,
+        "yearly": 0,
+        "top": 2.96,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 9.11,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 38,
+      "score": 12,
+      "name": "Night Beats",
+      "yearly": 0.4,
+      "yearly_years": 1,
+      "alltime": 1,
+      "top": 1,
+      "spread": 5,
+      "tracks": 21,
+      "followed": true,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0.08333333333333333,
+      "top_artists": 0.38,
+      "points": {
+        "alltime": 0,
+        "yearly": 0.6,
+        "top": 2.96,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 8.44,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 39,
       "score": 11.9,
       "name": "Phantogram",
       "yearly": 2,
@@ -1032,7 +1116,7 @@
       }
     },
     {
-      "rank": 37,
+      "rank": 40,
       "score": 11.7,
       "name": "Binary Finary",
       "yearly": 0.6,
@@ -1060,35 +1144,7 @@
       }
     },
     {
-      "rank": 38,
-      "score": 11.5,
-      "name": "Black Sabbath",
-      "yearly": 0.47,
-      "yearly_years": 2,
-      "alltime": 0,
-      "top": 0,
-      "spread": 4,
-      "tracks": 18,
-      "followed": true,
-      "dedicated": true,
-      "favourite": true,
-      "activity": 0.16666666666666666,
-      "top_artists": 0,
-      "points": {
-        "alltime": 0,
-        "yearly": 0.71,
-        "top": 0,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 0,
-        "favourite": 10.83
-      }
-    },
-    {
-      "rank": 39,
+      "rank": 41,
       "score": 11.5,
       "name": "Underground Lovers",
       "yearly": 0.47,
@@ -1116,7 +1172,35 @@
       }
     },
     {
-      "rank": 40,
+      "rank": 42,
+      "score": 11.4,
+      "name": "Mount Hush",
+      "yearly": 0,
+      "yearly_years": 0,
+      "alltime": 0,
+      "top": 1,
+      "spread": 0,
+      "tracks": 0,
+      "followed": false,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0,
+      "top_artists": 0.38,
+      "points": {
+        "alltime": 0,
+        "yearly": 0,
+        "top": 2.96,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 8.44,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 43,
       "score": 11.3,
       "name": "The Clash",
       "yearly": 0.25,
@@ -1144,7 +1228,7 @@
       }
     },
     {
-      "rank": 41,
+      "rank": 44,
       "score": 11.2,
       "name": "Pixies",
       "yearly": 0.13,
@@ -1172,7 +1256,7 @@
       }
     },
     {
-      "rank": 42,
+      "rank": 45,
       "score": 11.2,
       "name": "The Cure",
       "yearly": 0.1,
@@ -1200,7 +1284,7 @@
       }
     },
     {
-      "rank": 43,
+      "rank": 46,
       "score": 11.2,
       "name": "U2",
       "yearly": 0.1,
@@ -1228,7 +1312,7 @@
       }
     },
     {
-      "rank": 44,
+      "rank": 47,
       "score": 11.1,
       "name": "Dire Straits",
       "yearly": 0,
@@ -1256,7 +1340,7 @@
       }
     },
     {
-      "rank": 45,
+      "rank": 48,
       "score": 11.1,
       "name": "Jimi Hendrix",
       "yearly": 0,
@@ -1284,7 +1368,7 @@
       }
     },
     {
-      "rank": 46,
+      "rank": 49,
       "score": 11.1,
       "name": "Joy Division",
       "yearly": 0,
@@ -1312,7 +1396,7 @@
       }
     },
     {
-      "rank": 47,
+      "rank": 50,
       "score": 11.1,
       "name": "Justine Suissa",
       "yearly": 0,
@@ -1324,7 +1408,7 @@
       "followed": false,
       "dedicated": false,
       "favourite": true,
-      "activity": 0,
+      "activity": 0.16666666666666666,
       "top_artists": 0,
       "points": {
         "alltime": 0,
@@ -1340,7 +1424,7 @@
       }
     },
     {
-      "rank": 48,
+      "rank": 51,
       "score": 11.1,
       "name": "Led Zeppelin",
       "yearly": 0,
@@ -1368,7 +1452,7 @@
       }
     },
     {
-      "rank": 49,
+      "rank": 52,
       "score": 11.1,
       "name": "Metallica",
       "yearly": 0,
@@ -1396,7 +1480,7 @@
       }
     },
     {
-      "rank": 50,
+      "rank": 53,
       "score": 11.1,
       "name": "Sonic Youth",
       "yearly": 0,
@@ -1424,7 +1508,7 @@
       }
     },
     {
-      "rank": 51,
+      "rank": 54,
       "score": 11.1,
       "name": "Spacemen 3",
       "yearly": 0,
@@ -1452,35 +1536,7 @@
       }
     },
     {
-      "rank": 52,
-      "score": 11.1,
-      "name": "The Brian Jonestown Massacre",
-      "yearly": 0,
-      "yearly_years": 0,
-      "alltime": 0,
-      "top": 0,
-      "spread": 2,
-      "tracks": 8,
-      "followed": true,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 0.16666666666666666,
-      "top_artists": 0.5,
-      "points": {
-        "alltime": 0,
-        "yearly": 0,
-        "top": 0,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 11.11,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 53,
+      "rank": 55,
       "score": 11.1,
       "name": "The Flaming Lips",
       "yearly": 0,
@@ -1508,7 +1564,7 @@
       }
     },
     {
-      "rank": 54,
+      "rank": 56,
       "score": 11.1,
       "name": "The Jesus and Mary Chain",
       "yearly": 0,
@@ -1536,7 +1592,7 @@
       }
     },
     {
-      "rank": 55,
+      "rank": 57,
       "score": 11.1,
       "name": "The Smiths",
       "yearly": 0,
@@ -1564,35 +1620,35 @@
       }
     },
     {
-      "rank": 56,
-      "score": 10.8,
-      "name": "Magic Shoppe",
+      "rank": 58,
+      "score": 10.9,
+      "name": "The Brian Jonestown Massacre",
       "yearly": 0,
       "yearly_years": 0,
       "alltime": 0,
-      "top": 0.5,
+      "top": 0,
       "spread": 2,
-      "tracks": 7,
+      "tracks": 8,
       "followed": true,
       "dedicated": false,
       "favourite": false,
-      "activity": 1,
-      "top_artists": 0.41,
+      "activity": 0.16666666666666666,
+      "top_artists": 0.49,
       "points": {
         "alltime": 0,
         "yearly": 0,
-        "top": 1.71,
+        "top": 0,
         "spread": 0,
         "tracks": 0,
         "followed": 0,
         "dedicated": 0,
         "activity": 0,
-        "artists": 9.11,
+        "artists": 10.89,
         "favourite": 0
       }
     },
     {
-      "rank": 57,
+      "rank": 59,
       "score": 10.8,
       "name": "Sufjan Stevens",
       "yearly": 0,
@@ -1605,22 +1661,50 @@
       "dedicated": false,
       "favourite": false,
       "activity": 1,
-      "top_artists": 0.41,
+      "top_artists": 0.42,
       "points": {
         "alltime": 0,
         "yearly": 0,
-        "top": 1.71,
+        "top": 1.48,
         "spread": 0,
         "tracks": 0,
         "followed": 0,
         "dedicated": 0,
         "activity": 0,
-        "artists": 9.11,
+        "artists": 9.33,
         "favourite": 0
       }
     },
     {
-      "rank": 58,
+      "rank": 60,
+      "score": 10.1,
+      "name": "Bon Iver",
+      "yearly": 1,
+      "yearly_years": 1,
+      "alltime": 0,
+      "top": 0.5,
+      "spread": 1.0,
+      "tracks": 5,
+      "followed": true,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0.75,
+      "top_artists": 0.32,
+      "points": {
+        "alltime": 0,
+        "yearly": 1.51,
+        "top": 1.48,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 7.11,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 61,
       "score": 10.1,
       "name": "sleepmakeswaves",
       "yearly": 2.16,
@@ -1633,39 +1717,95 @@
       "dedicated": false,
       "favourite": false,
       "activity": 0.75,
-      "top_artists": 0.23,
+      "top_artists": 0.24,
       "points": {
         "alltime": 0,
         "yearly": 3.26,
-        "top": 1.71,
+        "top": 1.48,
         "spread": 0,
         "tracks": 0,
         "followed": 0,
         "dedicated": 0,
         "activity": 0,
-        "artists": 5.11,
+        "artists": 5.33,
         "favourite": 0
       }
     },
     {
-      "rank": 59,
-      "score": 9.9,
-      "name": "Bon Iver",
+      "rank": 62,
+      "score": 10,
+      "name": "Billy F Gibbons",
       "yearly": 1,
       "yearly_years": 1,
       "alltime": 0,
-      "top": 0.5,
-      "spread": 1.0,
-      "tracks": 5,
+      "top": 1,
+      "spread": 2,
+      "tracks": 9,
       "followed": true,
       "dedicated": false,
       "favourite": false,
-      "activity": 0.75,
-      "top_artists": 0.3,
+      "activity": 1,
+      "top_artists": 0.25,
       "points": {
         "alltime": 0,
         "yearly": 1.51,
-        "top": 1.71,
+        "top": 2.96,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 5.56,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 63,
+      "score": 9.3,
+      "name": "DOPE LEMON",
+      "yearly": 0,
+      "yearly_years": 0,
+      "alltime": 0,
+      "top": 0.5,
+      "spread": 0,
+      "tracks": 0,
+      "followed": true,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0.9166666666666667,
+      "top_artists": 0.35,
+      "points": {
+        "alltime": 0,
+        "yearly": 0,
+        "top": 1.48,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 7.78,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 64,
+      "score": 9,
+      "name": "Causa Sui",
+      "yearly": 1.55,
+      "yearly_years": 3,
+      "alltime": 2,
+      "top": 0,
+      "spread": 4,
+      "tracks": 21,
+      "followed": true,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 1,
+      "top_artists": 0.3,
+      "points": {
+        "alltime": 0,
+        "yearly": 2.34,
+        "top": 0,
         "spread": 0,
         "tracks": 0,
         "followed": 0,
@@ -1676,35 +1816,35 @@
       }
     },
     {
-      "rank": 60,
-      "score": 9.9,
-      "name": "Steve Kilbey",
-      "yearly": 2,
-      "yearly_years": 1,
+      "rank": 65,
+      "score": 8.7,
+      "name": "Television",
+      "yearly": 0,
+      "yearly_years": 0,
       "alltime": 0,
-      "top": 2,
+      "top": 0,
       "spread": 1.0,
       "tracks": 5,
-      "followed": true,
+      "followed": false,
       "dedicated": false,
       "favourite": false,
-      "activity": 1,
-      "top_artists": 0,
+      "activity": 0,
+      "top_artists": 0.39,
       "points": {
         "alltime": 0,
-        "yearly": 3.02,
-        "top": 6.84,
+        "yearly": 0,
+        "top": 0,
         "spread": 0,
         "tracks": 0,
         "followed": 0,
         "dedicated": 0,
         "activity": 0,
-        "artists": 0,
+        "artists": 8.67,
         "favourite": 0
       }
     },
     {
-      "rank": 61,
+      "rank": 66,
       "score": 8.6,
       "name": "The Parks",
       "yearly": 5.69,
@@ -1732,120 +1872,8 @@
       }
     },
     {
-      "rank": 62,
-      "score": 8.6,
-      "name": "Causa Sui",
-      "yearly": 1.55,
-      "yearly_years": 3,
-      "alltime": 2,
-      "top": 0,
-      "spread": 4,
-      "tracks": 21,
-      "followed": true,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 1,
-      "top_artists": 0.28,
-      "points": {
-        "alltime": 0,
-        "yearly": 2.34,
-        "top": 0,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 6.22,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 63,
-      "score": 8.4,
-      "name": "Television",
-      "yearly": 0,
-      "yearly_years": 0,
-      "alltime": 0,
-      "top": 0,
-      "spread": 1.0,
-      "tracks": 5,
-      "followed": false,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 0,
-      "top_artists": 0.38,
-      "points": {
-        "alltime": 0,
-        "yearly": 0,
-        "top": 0,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 8.44,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 64,
-      "score": 8.2,
-      "name": "Traveling Wilburys",
-      "yearly": 0,
-      "yearly_years": 0,
-      "alltime": 0,
-      "top": 0,
-      "spread": 0,
-      "tracks": 0,
-      "followed": false,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 0,
-      "top_artists": 0.37,
-      "points": {
-        "alltime": 0,
-        "yearly": 0,
-        "top": 0,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 8.22,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 65,
-      "score": 7.9,
-      "name": "Sasquatch",
-      "yearly": 0,
-      "yearly_years": 0,
-      "alltime": 0,
-      "top": 1,
-      "spread": 0,
-      "tracks": 0,
-      "followed": false,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 0,
-      "top_artists": 0.2,
-      "points": {
-        "alltime": 0,
-        "yearly": 0,
-        "top": 3.42,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 4.44,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 66,
-      "score": 7.8,
+      "rank": 67,
+      "score": 8,
       "name": "Elliott Smith",
       "yearly": 0,
       "yearly_years": 0,
@@ -1857,7 +1885,7 @@
       "dedicated": false,
       "favourite": false,
       "activity": 0,
-      "top_artists": 0.35,
+      "top_artists": 0.36,
       "points": {
         "alltime": 0,
         "yearly": 0,
@@ -1867,13 +1895,13 @@
         "followed": 0,
         "dedicated": 0,
         "activity": 0,
-        "artists": 7.78,
+        "artists": 8,
         "favourite": 0
       }
     },
     {
-      "rank": 67,
-      "score": 7.8,
+      "rank": 68,
+      "score": 8,
       "name": "Nils Frahm",
       "yearly": 0,
       "yearly_years": 0,
@@ -1885,7 +1913,7 @@
       "dedicated": false,
       "favourite": false,
       "activity": 1,
-      "top_artists": 0.35,
+      "top_artists": 0.36,
       "points": {
         "alltime": 0,
         "yearly": 0,
@@ -1895,48 +1923,76 @@
         "followed": 0,
         "dedicated": 0,
         "activity": 0,
-        "artists": 7.78,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 68,
-      "score": 7.6,
-      "name": "The Beatles",
-      "yearly": 0,
-      "yearly_years": 0,
-      "alltime": 0,
-      "top": 0,
-      "spread": 0,
-      "tracks": 1,
-      "followed": false,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 1,
-      "top_artists": 0.34,
-      "points": {
-        "alltime": 0,
-        "yearly": 0,
-        "top": 0,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 7.56,
+        "artists": 8,
         "favourite": 0
       }
     },
     {
       "rank": 69,
+      "score": 7.7,
+      "name": "Jack Tully & The Seers",
+      "yearly": 0,
+      "yearly_years": 0,
+      "alltime": 0,
+      "top": 0.5,
+      "spread": 1.0,
+      "tracks": 2,
+      "followed": true,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0,
+      "top_artists": 0.28,
+      "points": {
+        "alltime": 0,
+        "yearly": 0,
+        "top": 1.48,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 6.22,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 70,
+      "score": 7.5,
+      "name": "Steve Kilbey",
+      "yearly": 2,
+      "yearly_years": 1,
+      "alltime": 0,
+      "top": 1.5,
+      "spread": 1.0,
+      "tracks": 5,
+      "followed": true,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 1,
+      "top_artists": 0,
+      "points": {
+        "alltime": 0,
+        "yearly": 3.02,
+        "top": 4.44,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 0,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 71,
       "score": 7.3,
-      "name": "Them Crooked Vultures",
+      "name": "Red Fang",
       "yearly": 0,
       "yearly_years": 0,
       "alltime": 0,
       "top": 0,
-      "spread": 1.0,
-      "tracks": 5,
+      "spread": 0,
+      "tracks": 0,
       "followed": false,
       "dedicated": false,
       "favourite": false,
@@ -1956,7 +2012,7 @@
       }
     },
     {
-      "rank": 70,
+      "rank": 72,
       "score": 7.2,
       "name": "Barry Can't Swim",
       "yearly": 4.76,
@@ -1984,7 +2040,7 @@
       }
     },
     {
-      "rank": 71,
+      "rank": 73,
       "score": 7.2,
       "name": "Columbia Mills",
       "yearly": 4.76,
@@ -2012,19 +2068,19 @@
       }
     },
     {
-      "rank": 72,
+      "rank": 74,
       "score": 7.1,
-      "name": "DOPE LEMON",
+      "name": "Grinderman",
       "yearly": 0,
       "yearly_years": 0,
       "alltime": 0,
       "top": 0,
       "spread": 0,
-      "tracks": 0,
+      "tracks": 1,
       "followed": true,
       "dedicated": false,
       "favourite": false,
-      "activity": 0.9166666666666667,
+      "activity": 0,
       "top_artists": 0.32,
       "points": {
         "alltime": 0,
@@ -2040,7 +2096,7 @@
       }
     },
     {
-      "rank": 73,
+      "rank": 75,
       "score": 7.1,
       "name": "Fuck Buttons",
       "yearly": 4.68,
@@ -2068,16 +2124,16 @@
       }
     },
     {
-      "rank": 74,
+      "rank": 76,
       "score": 6.9,
-      "name": "Grinderman",
+      "name": "The Postal Service",
       "yearly": 0,
       "yearly_years": 0,
       "alltime": 0,
       "top": 0,
       "spread": 0,
-      "tracks": 1,
-      "followed": true,
+      "tracks": 0,
+      "followed": false,
       "dedicated": false,
       "favourite": false,
       "activity": 0,
@@ -2096,7 +2152,7 @@
       }
     },
     {
-      "rank": 75,
+      "rank": 77,
       "score": 6.9,
       "name": "Jon Hopkins",
       "yearly": 2.63,
@@ -2124,7 +2180,35 @@
       }
     },
     {
-      "rank": 76,
+      "rank": 78,
+      "score": 6.8,
+      "name": "The Confederate Dead",
+      "yearly": 0,
+      "yearly_years": 0,
+      "alltime": 0,
+      "top": 0.5,
+      "spread": 0,
+      "tracks": 1,
+      "followed": false,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0.25,
+      "top_artists": 0.24,
+      "points": {
+        "alltime": 0,
+        "yearly": 0,
+        "top": 1.48,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 5.33,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 79,
       "score": 6.7,
       "name": "Röyksopp",
       "yearly": 4.42,
@@ -2152,19 +2236,19 @@
       }
     },
     {
-      "rank": 77,
+      "rank": 80,
       "score": 6.7,
-      "name": "The Postal Service",
+      "name": "The Warlocks",
       "yearly": 0,
       "yearly_years": 0,
       "alltime": 0,
       "top": 0,
       "spread": 0,
-      "tracks": 0,
+      "tracks": 1,
       "followed": false,
       "dedicated": false,
       "favourite": false,
-      "activity": 0,
+      "activity": 0.6666666666666666,
       "top_artists": 0.3,
       "points": {
         "alltime": 0,
@@ -2180,9 +2264,65 @@
       }
     },
     {
-      "rank": 78,
+      "rank": 81,
+      "score": 6.6,
+      "name": "Room Service",
+      "yearly": 0,
+      "yearly_years": 0,
+      "alltime": 0,
+      "top": 0.5,
+      "spread": 0,
+      "tracks": 2,
+      "followed": false,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0.08333333333333333,
+      "top_artists": 0.23,
+      "points": {
+        "alltime": 0,
+        "yearly": 0,
+        "top": 1.48,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 5.11,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 82,
+      "score": 6.5,
+      "name": "Midlake",
+      "yearly": 0.63,
+      "yearly_years": 1,
+      "alltime": 0,
+      "top": 0,
+      "spread": 1.0,
+      "tracks": 3,
+      "followed": false,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0.9166666666666667,
+      "top_artists": 0.25,
+      "points": {
+        "alltime": 0,
+        "yearly": 0.95,
+        "top": 0,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 5.56,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 83,
       "score": 6.4,
-      "name": "Michael Jackson",
+      "name": "Slumberhaze",
       "yearly": 0,
       "yearly_years": 0,
       "alltime": 0,
@@ -2192,7 +2332,7 @@
       "followed": false,
       "dedicated": false,
       "favourite": false,
-      "activity": 0.5,
+      "activity": 0,
       "top_artists": 0.29,
       "points": {
         "alltime": 0,
@@ -2208,35 +2348,7 @@
       }
     },
     {
-      "rank": 79,
-      "score": 6.2,
-      "name": "The Warlocks",
-      "yearly": 0,
-      "yearly_years": 0,
-      "alltime": 0,
-      "top": 0,
-      "spread": 0,
-      "tracks": 1,
-      "followed": false,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 0.6666666666666666,
-      "top_artists": 0.28,
-      "points": {
-        "alltime": 0,
-        "yearly": 0,
-        "top": 0,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 6.22,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 80,
+      "rank": 84,
       "score": 6,
       "name": "Silversun Pickups",
       "yearly": 4,
@@ -2264,15 +2376,15 @@
       }
     },
     {
-      "rank": 81,
+      "rank": 85,
       "score": 6,
-      "name": "Roger Waters",
+      "name": "Colourbox",
       "yearly": 0,
       "yearly_years": 0,
       "alltime": 0,
       "top": 0,
-      "spread": 1.0,
-      "tracks": 5,
+      "spread": 0,
+      "tracks": 1,
       "followed": false,
       "dedicated": false,
       "favourite": false,
@@ -2292,7 +2404,35 @@
       }
     },
     {
-      "rank": 82,
+      "rank": 86,
+      "score": 6,
+      "name": "The Kings Of Frog Island",
+      "yearly": 0,
+      "yearly_years": 0,
+      "alltime": 0,
+      "top": 0,
+      "spread": 0,
+      "tracks": 2,
+      "followed": true,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0.08333333333333333,
+      "top_artists": 0.27,
+      "points": {
+        "alltime": 0,
+        "yearly": 0,
+        "top": 0,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 6,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 87,
       "score": 5.9,
       "name": "Valley of the Sun",
       "yearly": 3.91,
@@ -2320,35 +2460,7 @@
       }
     },
     {
-      "rank": 83,
-      "score": 5.9,
-      "name": "UNKLE",
-      "yearly": 1.63,
-      "yearly_years": 2,
-      "alltime": 0,
-      "top": 1,
-      "spread": 2,
-      "tracks": 13,
-      "followed": false,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 0.4166666666666667,
-      "top_artists": 0,
-      "points": {
-        "alltime": 0,
-        "yearly": 2.46,
-        "top": 3.42,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 0,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 84,
+      "rank": 88,
       "score": 5.8,
       "name": "Greenleaf",
       "yearly": 3.87,
@@ -2376,9 +2488,37 @@
       }
     },
     {
-      "rank": 85,
+      "rank": 89,
       "score": 5.8,
-      "name": "Slumberhaze",
+      "name": "Above & Beyond",
+      "yearly": 0,
+      "yearly_years": 0,
+      "alltime": 0,
+      "top": 0,
+      "spread": 0,
+      "tracks": 7,
+      "followed": true,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 1,
+      "top_artists": 0.26,
+      "points": {
+        "alltime": 0,
+        "yearly": 0,
+        "top": 0,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 5.78,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 90,
+      "score": 5.8,
+      "name": "ONLY THE SEA SLUGS",
       "yearly": 0,
       "yearly_years": 0,
       "alltime": 0,
@@ -2404,175 +2544,7 @@
       }
     },
     {
-      "rank": 86,
-      "score": 5.8,
-      "name": "The Kings Of Frog Island",
-      "yearly": 0,
-      "yearly_years": 0,
-      "alltime": 0,
-      "top": 0,
-      "spread": 0,
-      "tracks": 2,
-      "followed": true,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 0.08333333333333333,
-      "top_artists": 0.26,
-      "points": {
-        "alltime": 0,
-        "yearly": 0,
-        "top": 0,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 5.78,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 87,
-      "score": 5.7,
-      "name": "Black Lung",
-      "yearly": 0,
-      "yearly_years": 0,
-      "alltime": 0,
-      "top": 0.5,
-      "spread": 0,
-      "tracks": 1,
-      "followed": false,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 0.6666666666666666,
-      "top_artists": 0.18,
-      "points": {
-        "alltime": 0,
-        "yearly": 0,
-        "top": 1.71,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 4,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 88,
-      "score": 5.6,
-      "name": "Midlake",
-      "yearly": 0.63,
-      "yearly_years": 1,
-      "alltime": 0,
-      "top": 0,
-      "spread": 1.0,
-      "tracks": 3,
-      "followed": false,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 0.9166666666666667,
-      "top_artists": 0.21,
-      "points": {
-        "alltime": 0,
-        "yearly": 0.95,
-        "top": 0,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 4.67,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 89,
-      "score": 5.6,
-      "name": "Above & Beyond",
-      "yearly": 0,
-      "yearly_years": 0,
-      "alltime": 0,
-      "top": 0,
-      "spread": 0,
-      "tracks": 7,
-      "followed": true,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 1,
-      "top_artists": 0.25,
-      "points": {
-        "alltime": 0,
-        "yearly": 0,
-        "top": 0,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 5.56,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 90,
-      "score": 5.6,
-      "name": "Colourbox",
-      "yearly": 0,
-      "yearly_years": 0,
-      "alltime": 0,
-      "top": 0,
-      "spread": 0,
-      "tracks": 1,
-      "followed": false,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 0.08333333333333333,
-      "top_artists": 0.25,
-      "points": {
-        "alltime": 0,
-        "yearly": 0,
-        "top": 0,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 5.56,
-        "favourite": 0
-      }
-    },
-    {
       "rank": 91,
-      "score": 5.5,
-      "name": "The Confederate Dead",
-      "yearly": 0,
-      "yearly_years": 0,
-      "alltime": 0,
-      "top": 0.5,
-      "spread": 0,
-      "tracks": 1,
-      "followed": false,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 0.25,
-      "top_artists": 0.17,
-      "points": {
-        "alltime": 0,
-        "yearly": 0,
-        "top": 1.71,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 3.78,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 92,
       "score": 5.5,
       "name": "Still Corners",
       "yearly": 3.63,
@@ -2600,75 +2572,75 @@
       }
     },
     {
-      "rank": 93,
+      "rank": 92,
       "score": 5.3,
-      "name": "Robert Plant",
+      "name": "The Beatles",
       "yearly": 0,
       "yearly_years": 0,
       "alltime": 0,
-      "top": 0,
-      "spread": 1.0,
-      "tracks": 2,
+      "top": 0.5,
+      "spread": 0,
+      "tracks": 1,
       "followed": false,
       "dedicated": false,
       "favourite": false,
       "activity": 1,
-      "top_artists": 0.24,
+      "top_artists": 0.17,
       "points": {
         "alltime": 0,
         "yearly": 0,
+        "top": 1.48,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 3.78,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 93,
+      "score": 5.2,
+      "name": "Goat",
+      "yearly": 0.95,
+      "yearly_years": 2,
+      "alltime": 0,
+      "top": 0,
+      "spread": 2,
+      "tracks": 5,
+      "followed": true,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 1,
+      "top_artists": 0.17,
+      "points": {
+        "alltime": 0,
+        "yearly": 1.43,
         "top": 0,
         "spread": 0,
         "tracks": 0,
         "followed": 0,
         "dedicated": 0,
         "activity": 0,
-        "artists": 5.33,
+        "artists": 3.78,
         "favourite": 0
       }
     },
     {
       "rank": 94,
-      "score": 5.3,
-      "name": "Room Service",
-      "yearly": 0,
-      "yearly_years": 0,
-      "alltime": 0,
-      "top": 0.5,
-      "spread": 0,
-      "tracks": 2,
-      "followed": false,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 0.08333333333333333,
-      "top_artists": 0.16,
-      "points": {
-        "alltime": 0,
-        "yearly": 0,
-        "top": 1.71,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 3.56,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 95,
       "score": 5.1,
-      "name": "Fiona Apple",
+      "name": "The Rolling Stones",
       "yearly": 0,
       "yearly_years": 0,
       "alltime": 0,
       "top": 0,
-      "spread": 1.0,
-      "tracks": 5,
+      "spread": 0,
+      "tracks": 1,
       "followed": false,
       "dedicated": false,
       "favourite": false,
-      "activity": 0.16666666666666666,
+      "activity": 1,
       "top_artists": 0.23,
       "points": {
         "alltime": 0,
@@ -2684,35 +2656,7 @@
       }
     },
     {
-      "rank": 96,
-      "score": 4.9,
-      "name": "ONLY THE SEA SLUGS",
-      "yearly": 0,
-      "yearly_years": 0,
-      "alltime": 0,
-      "top": 0,
-      "spread": 0,
-      "tracks": 0,
-      "followed": false,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 0,
-      "top_artists": 0.22,
-      "points": {
-        "alltime": 0,
-        "yearly": 0,
-        "top": 0,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 4.89,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 97,
+      "rank": 95,
       "score": 4.9,
       "name": "The Cruel Sea",
       "yearly": 0,
@@ -2740,7 +2684,7 @@
       }
     },
     {
-      "rank": 98,
+      "rank": 96,
       "score": 4.8,
       "name": "God Is An Astronaut",
       "yearly": 3.18,
@@ -2768,7 +2712,7 @@
       }
     },
     {
-      "rank": 99,
+      "rank": 97,
       "score": 4.8,
       "name": "October Drift",
       "yearly": 3.17,
@@ -2796,19 +2740,75 @@
       }
     },
     {
+      "rank": 98,
+      "score": 4.7,
+      "name": "Uncle Acid & The Deadbeats",
+      "yearly": 0.25,
+      "yearly_years": 1,
+      "alltime": 0,
+      "top": 0.5,
+      "spread": 0,
+      "tracks": 2,
+      "followed": true,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0.5,
+      "top_artists": 0.13,
+      "points": {
+        "alltime": 0,
+        "yearly": 0.38,
+        "top": 1.48,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 2.89,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 99,
+      "score": 4.7,
+      "name": "GHOSTWOMAN",
+      "yearly": 2.52,
+      "yearly_years": 1,
+      "alltime": 0,
+      "top": 0,
+      "spread": 3,
+      "tracks": 13,
+      "followed": true,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0.75,
+      "top_artists": 0.04,
+      "points": {
+        "alltime": 0,
+        "yearly": 3.81,
+        "top": 0,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 0.89,
+        "favourite": 0
+      }
+    },
+    {
       "rank": 100,
       "score": 4.7,
-      "name": "The Rolling Stones",
+      "name": "Ozric Tentacles",
       "yearly": 0,
       "yearly_years": 0,
       "alltime": 0,
       "top": 0,
       "spread": 0,
-      "tracks": 1,
+      "tracks": 2,
       "followed": false,
       "dedicated": false,
       "favourite": false,
-      "activity": 1,
+      "activity": 0.75,
       "top_artists": 0.21,
       "points": {
         "alltime": 0,
@@ -2910,6 +2910,34 @@
     {
       "rank": 104,
       "score": 4.4,
+      "name": "Red Desert",
+      "yearly": 0,
+      "yearly_years": 0,
+      "alltime": 0,
+      "top": 0,
+      "spread": 0,
+      "tracks": 0,
+      "followed": false,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0,
+      "top_artists": 0.2,
+      "points": {
+        "alltime": 0,
+        "yearly": 0,
+        "top": 0,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 4.44,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 105,
+      "score": 4.4,
       "name": "Swan Valley Heights",
       "yearly": 2.88,
       "yearly_years": 2,
@@ -2936,16 +2964,16 @@
       }
     },
     {
-      "rank": 105,
+      "rank": 106,
       "score": 4.2,
-      "name": "Jack Tully & The Seers",
+      "name": "Baroness",
       "yearly": 0,
       "yearly_years": 0,
       "alltime": 0,
       "top": 0,
-      "spread": 1.0,
-      "tracks": 2,
-      "followed": true,
+      "spread": 0,
+      "tracks": 0,
+      "followed": false,
       "dedicated": false,
       "favourite": false,
       "activity": 0,
@@ -2964,7 +2992,7 @@
       }
     },
     {
-      "rank": 106,
+      "rank": 107,
       "score": 4.2,
       "name": "Elder",
       "yearly": 2.79,
@@ -2992,7 +3020,7 @@
       }
     },
     {
-      "rank": 107,
+      "rank": 108,
       "score": 4.2,
       "name": "Beyond The Wizards Sleeve",
       "yearly": 2.77,
@@ -3016,34 +3044,6 @@
         "dedicated": 0,
         "activity": 0,
         "artists": 0,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 108,
-      "score": 4.1,
-      "name": "Goat",
-      "yearly": 0.95,
-      "yearly_years": 2,
-      "alltime": 0,
-      "top": 0,
-      "spread": 2,
-      "tracks": 5,
-      "followed": true,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 1,
-      "top_artists": 0.12,
-      "points": {
-        "alltime": 0,
-        "yearly": 1.43,
-        "top": 0,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 2.67,
         "favourite": 0
       }
     },
@@ -3105,23 +3105,23 @@
     },
     {
       "rank": 111,
-      "score": 3.8,
-      "name": "GHOSTWOMAN",
-      "yearly": 2.52,
-      "yearly_years": 1,
+      "score": 3.9,
+      "name": "UNKLE",
+      "yearly": 1.63,
+      "yearly_years": 2,
       "alltime": 0,
-      "top": 0,
-      "spread": 3,
+      "top": 0.5,
+      "spread": 2,
       "tracks": 13,
-      "followed": true,
+      "followed": false,
       "dedicated": false,
       "favourite": false,
-      "activity": 0.75,
+      "activity": 0.4166666666666667,
       "top_artists": 0,
       "points": {
         "alltime": 0,
-        "yearly": 3.81,
-        "top": 0,
+        "yearly": 2.46,
+        "top": 1.48,
         "spread": 0,
         "tracks": 0,
         "followed": 0,
@@ -3133,6 +3133,34 @@
     },
     {
       "rank": 112,
+      "score": 3.9,
+      "name": "Essáy",
+      "yearly": 0,
+      "yearly_years": 0,
+      "alltime": 0,
+      "top": 0.5,
+      "spread": 0,
+      "tracks": 0,
+      "followed": false,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0,
+      "top_artists": 0.11,
+      "points": {
+        "alltime": 0,
+        "yearly": 0,
+        "top": 1.48,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 2.44,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 113,
       "score": 3.8,
       "name": "Katoff",
       "yearly": 2.52,
@@ -3160,7 +3188,7 @@
       }
     },
     {
-      "rank": 113,
+      "rank": 114,
       "score": 3.8,
       "name": "Holy Fuck",
       "yearly": 2.51,
@@ -3184,34 +3212,6 @@
         "dedicated": 0,
         "activity": 0,
         "artists": 0,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 114,
-      "score": 3.6,
-      "name": "Uncle Acid & The Deadbeats",
-      "yearly": 0.25,
-      "yearly_years": 1,
-      "alltime": 0,
-      "top": 0.5,
-      "spread": 0,
-      "tracks": 2,
-      "followed": true,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 0.5,
-      "top_artists": 0.07,
-      "points": {
-        "alltime": 0,
-        "yearly": 0.38,
-        "top": 1.71,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 1.56,
         "favourite": 0
       }
     },
@@ -3386,201 +3386,33 @@
     {
       "rank": 121,
       "score": 3.3,
-      "name": "Ozric Tentacles",
+      "name": "The Raconteurs",
       "yearly": 0,
       "yearly_years": 0,
       "alltime": 0,
-      "top": 0,
+      "top": 0.5,
       "spread": 0,
-      "tracks": 2,
+      "tracks": 0,
       "followed": false,
       "dedicated": false,
       "favourite": false,
-      "activity": 0.75,
-      "top_artists": 0.15,
+      "activity": 0,
+      "top_artists": 0.08,
       "points": {
         "alltime": 0,
         "yearly": 0,
-        "top": 0,
+        "top": 1.48,
         "spread": 0,
         "tracks": 0,
         "followed": 0,
         "dedicated": 0,
         "activity": 0,
-        "artists": 3.33,
+        "artists": 1.78,
         "favourite": 0
       }
     },
     {
       "rank": 122,
-      "score": 3.2,
-      "name": "Diljit Dosanjh",
-      "yearly": 1,
-      "yearly_years": 1,
-      "alltime": 0,
-      "top": 0.5,
-      "spread": 0,
-      "tracks": 0,
-      "followed": true,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 1,
-      "top_artists": 0,
-      "points": {
-        "alltime": 0,
-        "yearly": 1.51,
-        "top": 1.71,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 0,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 123,
-      "score": 3.2,
-      "name": "Groove Armada",
-      "yearly": 1,
-      "yearly_years": 1,
-      "alltime": 0,
-      "top": 0.5,
-      "spread": 0,
-      "tracks": 2,
-      "followed": false,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 0.6666666666666666,
-      "top_artists": 0,
-      "points": {
-        "alltime": 0,
-        "yearly": 1.51,
-        "top": 1.71,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 0,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 124,
-      "score": 3.2,
-      "name": "HIZZY HUNDAL",
-      "yearly": 1,
-      "yearly_years": 1,
-      "alltime": 0,
-      "top": 0.5,
-      "spread": 0,
-      "tracks": 0,
-      "followed": false,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 1,
-      "top_artists": 0,
-      "points": {
-        "alltime": 0,
-        "yearly": 1.51,
-        "top": 1.71,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 0,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 125,
-      "score": 3.2,
-      "name": "Intense",
-      "yearly": 1,
-      "yearly_years": 1,
-      "alltime": 0,
-      "top": 0.5,
-      "spread": 0,
-      "tracks": 0,
-      "followed": false,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 1,
-      "top_artists": 0,
-      "points": {
-        "alltime": 0,
-        "yearly": 1.51,
-        "top": 1.71,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 0,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 126,
-      "score": 3.2,
-      "name": "North Mississippi Allstars",
-      "yearly": 1,
-      "yearly_years": 1,
-      "alltime": 0,
-      "top": 0.5,
-      "spread": 1.0,
-      "tracks": 3,
-      "followed": false,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 0.75,
-      "top_artists": 0,
-      "points": {
-        "alltime": 0,
-        "yearly": 1.51,
-        "top": 1.71,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 0,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 127,
-      "score": 3.2,
-      "name": "PROFF",
-      "yearly": 1,
-      "yearly_years": 1,
-      "alltime": 0,
-      "top": 0.5,
-      "spread": 0,
-      "tracks": 0,
-      "followed": false,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 1,
-      "top_artists": 0,
-      "points": {
-        "alltime": 0,
-        "yearly": 1.51,
-        "top": 1.71,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 0,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 128,
       "score": 3.2,
       "name": "Alex M.O.R.P.H.",
       "yearly": 2.11,
@@ -3608,9 +3440,9 @@
       }
     },
     {
-      "rank": 129,
+      "rank": 123,
       "score": 3.1,
-      "name": "Red Desert",
+      "name": "Van She",
       "yearly": 0,
       "yearly_years": 0,
       "alltime": 0,
@@ -3636,7 +3468,7 @@
       }
     },
     {
-      "rank": 130,
+      "rank": 124,
       "score": 3.1,
       "name": "Tycho",
       "yearly": 2.04,
@@ -3664,35 +3496,7 @@
       }
     },
     {
-      "rank": 131,
-      "score": 3,
-      "name": "Explosions In The Sky",
-      "yearly": 0,
-      "yearly_years": 0,
-      "alltime": 0,
-      "top": 0.5,
-      "spread": 2,
-      "tracks": 7,
-      "followed": true,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 1,
-      "top_artists": 0.06,
-      "points": {
-        "alltime": 0,
-        "yearly": 0,
-        "top": 1.71,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 1.33,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 132,
+      "rank": 125,
       "score": 3,
       "name": "Q-Tip",
       "yearly": 2,
@@ -3720,7 +3524,7 @@
       }
     },
     {
-      "rank": 133,
+      "rank": 126,
       "score": 3,
       "name": "The Heavy Eyes",
       "yearly": 2,
@@ -3748,7 +3552,147 @@
       }
     },
     {
-      "rank": 134,
+      "rank": 127,
+      "score": 3,
+      "name": "Diljit Dosanjh",
+      "yearly": 1,
+      "yearly_years": 1,
+      "alltime": 0,
+      "top": 0.5,
+      "spread": 0,
+      "tracks": 0,
+      "followed": true,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 1,
+      "top_artists": 0,
+      "points": {
+        "alltime": 0,
+        "yearly": 1.51,
+        "top": 1.48,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 0,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 128,
+      "score": 3,
+      "name": "HIZZY HUNDAL",
+      "yearly": 1,
+      "yearly_years": 1,
+      "alltime": 0,
+      "top": 0.5,
+      "spread": 0,
+      "tracks": 0,
+      "followed": false,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 1,
+      "top_artists": 0,
+      "points": {
+        "alltime": 0,
+        "yearly": 1.51,
+        "top": 1.48,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 0,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 129,
+      "score": 3,
+      "name": "Intense",
+      "yearly": 1,
+      "yearly_years": 1,
+      "alltime": 0,
+      "top": 0.5,
+      "spread": 0,
+      "tracks": 0,
+      "followed": false,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 1,
+      "top_artists": 0,
+      "points": {
+        "alltime": 0,
+        "yearly": 1.51,
+        "top": 1.48,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 0,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 130,
+      "score": 3,
+      "name": "North Mississippi Allstars",
+      "yearly": 1,
+      "yearly_years": 1,
+      "alltime": 0,
+      "top": 0.5,
+      "spread": 1.0,
+      "tracks": 3,
+      "followed": false,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0.75,
+      "top_artists": 0,
+      "points": {
+        "alltime": 0,
+        "yearly": 1.51,
+        "top": 1.48,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 0,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 131,
+      "score": 3,
+      "name": "PROFF",
+      "yearly": 1,
+      "yearly_years": 1,
+      "alltime": 0,
+      "top": 0.5,
+      "spread": 0,
+      "tracks": 0,
+      "followed": false,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 1,
+      "top_artists": 0,
+      "points": {
+        "alltime": 0,
+        "yearly": 1.51,
+        "top": 1.48,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 0,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 132,
       "score": 3,
       "name": "Maha Sohona",
       "yearly": 1.98,
@@ -3776,7 +3720,7 @@
       }
     },
     {
-      "rank": 135,
+      "rank": 133,
       "score": 3,
       "name": "Andy Bell",
       "yearly": 1.97,
@@ -3804,7 +3748,7 @@
       }
     },
     {
-      "rank": 136,
+      "rank": 134,
       "score": 2.9,
       "name": "The War On Drugs",
       "yearly": 1.95,
@@ -3832,7 +3776,7 @@
       }
     },
     {
-      "rank": 137,
+      "rank": 135,
       "score": 2.9,
       "name": "Maps",
       "yearly": 1.9,
@@ -3860,7 +3804,7 @@
       }
     },
     {
-      "rank": 138,
+      "rank": 136,
       "score": 2.9,
       "name": "Daniel Norgren",
       "yearly": 1.89,
@@ -3888,7 +3832,7 @@
       }
     },
     {
-      "rank": 139,
+      "rank": 137,
       "score": 2.9,
       "name": "Psychlona",
       "yearly": 1.89,
@@ -3900,7 +3844,7 @@
       "followed": true,
       "dedicated": false,
       "favourite": false,
-      "activity": 0.5833333333333334,
+      "activity": 0.5,
       "top_artists": 0,
       "points": {
         "alltime": 0,
@@ -3916,7 +3860,7 @@
       }
     },
     {
-      "rank": 140,
+      "rank": 138,
       "score": 2.8,
       "name": "Caesars",
       "yearly": 1.88,
@@ -3944,35 +3888,7 @@
       }
     },
     {
-      "rank": 141,
-      "score": 2.8,
-      "name": "Powderfinger",
-      "yearly": 0,
-      "yearly_years": 0,
-      "alltime": 0,
-      "top": 0.5,
-      "spread": 0,
-      "tracks": 0,
-      "followed": false,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 0,
-      "top_artists": 0.05,
-      "points": {
-        "alltime": 0,
-        "yearly": 0,
-        "top": 1.71,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 1.11,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 142,
+      "rank": 139,
       "score": 2.7,
       "name": "Hannah Peel",
       "yearly": 1.82,
@@ -4000,7 +3916,7 @@
       }
     },
     {
-      "rank": 143,
+      "rank": 140,
       "score": 2.7,
       "name": "The Holy",
       "yearly": 1.79,
@@ -4028,7 +3944,7 @@
       }
     },
     {
-      "rank": 144,
+      "rank": 141,
       "score": 2.7,
       "name": "White Lies",
       "yearly": 1.79,
@@ -4056,35 +3972,35 @@
       }
     },
     {
-      "rank": 145,
-      "score": 2.7,
-      "name": "Francois K",
-      "yearly": 0.63,
-      "yearly_years": 1,
+      "rank": 142,
+      "score": 2.6,
+      "name": "Explosions In The Sky",
+      "yearly": 0,
+      "yearly_years": 0,
       "alltime": 0,
       "top": 0.5,
-      "spread": 1.0,
-      "tracks": 3,
-      "followed": false,
+      "spread": 2,
+      "tracks": 7,
+      "followed": true,
       "dedicated": false,
       "favourite": false,
-      "activity": 0.16666666666666666,
-      "top_artists": 0,
+      "activity": 1,
+      "top_artists": 0.05,
       "points": {
         "alltime": 0,
-        "yearly": 0.95,
-        "top": 1.71,
+        "yearly": 0,
+        "top": 1.48,
         "spread": 0,
         "tracks": 0,
         "followed": 0,
         "dedicated": 0,
         "activity": 0,
-        "artists": 0,
+        "artists": 1.11,
         "favourite": 0
       }
     },
     {
-      "rank": 146,
+      "rank": 143,
       "score": 2.5,
       "name": "The Pogues",
       "yearly": 1.65,
@@ -4112,7 +4028,7 @@
       }
     },
     {
-      "rank": 147,
+      "rank": 144,
       "score": 2.5,
       "name": "Beck",
       "yearly": 1.63,
@@ -4140,7 +4056,7 @@
       }
     },
     {
-      "rank": 148,
+      "rank": 145,
       "score": 2.5,
       "name": "HAAi",
       "yearly": 1.63,
@@ -4168,7 +4084,7 @@
       }
     },
     {
-      "rank": 149,
+      "rank": 146,
       "score": 2.5,
       "name": "Romy",
       "yearly": 1.63,
@@ -4196,7 +4112,7 @@
       }
     },
     {
-      "rank": 150,
+      "rank": 147,
       "score": 2.4,
       "name": "Old Solar",
       "yearly": 1.62,
@@ -4224,7 +4140,7 @@
       }
     },
     {
-      "rank": 151,
+      "rank": 148,
       "score": 2.4,
       "name": "Swervedriver",
       "yearly": 0,
@@ -4252,7 +4168,7 @@
       }
     },
     {
-      "rank": 152,
+      "rank": 149,
       "score": 2.4,
       "name": "GIFT",
       "yearly": 1.59,
@@ -4280,7 +4196,7 @@
       }
     },
     {
-      "rank": 153,
+      "rank": 150,
       "score": 2.4,
       "name": "José Junior",
       "yearly": 1.59,
@@ -4308,7 +4224,7 @@
       }
     },
     {
-      "rank": 154,
+      "rank": 151,
       "score": 2.4,
       "name": "New Candys",
       "yearly": 1.59,
@@ -4336,7 +4252,7 @@
       }
     },
     {
-      "rank": 155,
+      "rank": 152,
       "score": 2.3,
       "name": "Orchid",
       "yearly": 1.53,
@@ -4364,7 +4280,35 @@
       }
     },
     {
-      "rank": 156,
+      "rank": 153,
+      "score": 2.2,
+      "name": "The Libertines",
+      "yearly": 0,
+      "yearly_years": 0,
+      "alltime": 0,
+      "top": 0,
+      "spread": 0,
+      "tracks": 0,
+      "followed": false,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0,
+      "top_artists": 0.1,
+      "points": {
+        "alltime": 0,
+        "yearly": 0,
+        "top": 0,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 2.22,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 154,
       "score": 2.2,
       "name": "ATB",
       "yearly": 1.46,
@@ -4392,91 +4336,7 @@
       }
     },
     {
-      "rank": 157,
-      "score": 2.2,
-      "name": "Golden Features",
-      "yearly": 0,
-      "yearly_years": 0,
-      "alltime": 0,
-      "top": 0.5,
-      "spread": 0,
-      "tracks": 0,
-      "followed": false,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 0,
-      "top_artists": 0.02,
-      "points": {
-        "alltime": 0,
-        "yearly": 0,
-        "top": 1.71,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 0.44,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 158,
-      "score": 2.2,
-      "name": "The Raconteurs",
-      "yearly": 0,
-      "yearly_years": 0,
-      "alltime": 0,
-      "top": 0.5,
-      "spread": 0,
-      "tracks": 0,
-      "followed": false,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 0,
-      "top_artists": 0.02,
-      "points": {
-        "alltime": 0,
-        "yearly": 0,
-        "top": 1.71,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 0.44,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 159,
-      "score": 2.1,
-      "name": "Monkey3",
-      "yearly": 0.25,
-      "yearly_years": 1,
-      "alltime": 0,
-      "top": 0.5,
-      "spread": 1.0,
-      "tracks": 4,
-      "followed": true,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 0.8333333333333333,
-      "top_artists": 0,
-      "points": {
-        "alltime": 0,
-        "yearly": 0.38,
-        "top": 1.71,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 0,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 160,
+      "rank": 155,
       "score": 2.1,
       "name": "65daysofstatic",
       "yearly": 1.37,
@@ -4504,7 +4364,7 @@
       }
     },
     {
-      "rank": 161,
+      "rank": 156,
       "score": 2,
       "name": "Noel Gallagher's High Flying Birds",
       "yearly": 1.34,
@@ -4532,37 +4392,9 @@
       }
     },
     {
-      "rank": 162,
+      "rank": 157,
       "score": 2,
-      "name": "INXS",
-      "yearly": 0,
-      "yearly_years": 0,
-      "alltime": 0,
-      "top": 0,
-      "spread": 1.0,
-      "tracks": 6,
-      "followed": false,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 0.3333333333333333,
-      "top_artists": 0.09,
-      "points": {
-        "alltime": 0,
-        "yearly": 0,
-        "top": 0,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 2,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 163,
-      "score": 2,
-      "name": "Van She",
+      "name": "Kylesa",
       "yearly": 0,
       "yearly_years": 0,
       "alltime": 0,
@@ -4588,7 +4420,7 @@
       }
     },
     {
-      "rank": 164,
+      "rank": 158,
       "score": 1.9,
       "name": "Boxed In",
       "yearly": 1.26,
@@ -4616,7 +4448,7 @@
       }
     },
     {
-      "rank": 165,
+      "rank": 159,
       "score": 1.9,
       "name": "Tuber",
       "yearly": 1.26,
@@ -4644,7 +4476,7 @@
       }
     },
     {
-      "rank": 166,
+      "rank": 160,
       "score": 1.9,
       "name": "Elephant Tree",
       "yearly": 1.25,
@@ -4672,7 +4504,35 @@
       }
     },
     {
-      "rank": 167,
+      "rank": 161,
+      "score": 1.9,
+      "name": "Monkey3",
+      "yearly": 0.25,
+      "yearly_years": 1,
+      "alltime": 0,
+      "top": 0.5,
+      "spread": 1.0,
+      "tracks": 4,
+      "followed": true,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0.75,
+      "top_artists": 0,
+      "points": {
+        "alltime": 0,
+        "yearly": 0.38,
+        "top": 1.48,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 0,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 162,
       "score": 1.9,
       "name": "Long Distance Calling",
       "yearly": 1.23,
@@ -4700,7 +4560,7 @@
       }
     },
     {
-      "rank": 168,
+      "rank": 163,
       "score": 1.8,
       "name": "Public Service Broadcasting",
       "yearly": 1.2,
@@ -4728,7 +4588,7 @@
       }
     },
     {
-      "rank": 169,
+      "rank": 164,
       "score": 1.8,
       "name": "The Marvelettes",
       "yearly": 1.19,
@@ -4756,19 +4616,19 @@
       }
     },
     {
-      "rank": 170,
+      "rank": 165,
       "score": 1.8,
-      "name": "Daft Punk",
+      "name": "INXS",
       "yearly": 0,
       "yearly_years": 0,
       "alltime": 0,
       "top": 0,
-      "spread": 0,
-      "tracks": 0,
+      "spread": 1.0,
+      "tracks": 6,
       "followed": false,
       "dedicated": false,
       "favourite": false,
-      "activity": 0,
+      "activity": 0.3333333333333333,
       "top_artists": 0.08,
       "points": {
         "alltime": 0,
@@ -4784,315 +4644,7 @@
       }
     },
     {
-      "rank": 171,
-      "score": 1.8,
-      "name": "Essáy",
-      "yearly": 0,
-      "yearly_years": 0,
-      "alltime": 0,
-      "top": 0,
-      "spread": 0,
-      "tracks": 0,
-      "followed": false,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 0,
-      "top_artists": 0.08,
-      "points": {
-        "alltime": 0,
-        "yearly": 0,
-        "top": 0,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 1.78,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 172,
-      "score": 1.7,
-      "name": "Bill Withers",
-      "yearly": 0,
-      "yearly_years": 0,
-      "alltime": 0,
-      "top": 0.5,
-      "spread": 0,
-      "tracks": 0,
-      "followed": false,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 0,
-      "top_artists": 0,
-      "points": {
-        "alltime": 0,
-        "yearly": 0,
-        "top": 1.71,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 0,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 173,
-      "score": 1.7,
-      "name": "Foo Fighters",
-      "yearly": 0,
-      "yearly_years": 0,
-      "alltime": 0,
-      "top": 0.5,
-      "spread": 0,
-      "tracks": 0,
-      "followed": false,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 0,
-      "top_artists": 0,
-      "points": {
-        "alltime": 0,
-        "yearly": 0,
-        "top": 1.71,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 0,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 174,
-      "score": 1.7,
-      "name": "Getdown Services",
-      "yearly": 0,
-      "yearly_years": 0,
-      "alltime": 0,
-      "top": 0.5,
-      "spread": 0,
-      "tracks": 0,
-      "followed": false,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 1,
-      "top_artists": 0,
-      "points": {
-        "alltime": 0,
-        "yearly": 0,
-        "top": 1.71,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 0,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 175,
-      "score": 1.7,
-      "name": "Grant McLennan",
-      "yearly": 0,
-      "yearly_years": 0,
-      "alltime": 0,
-      "top": 0.5,
-      "spread": 0,
-      "tracks": 0,
-      "followed": false,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 0,
-      "top_artists": 0,
-      "points": {
-        "alltime": 0,
-        "yearly": 0,
-        "top": 1.71,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 0,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 176,
-      "score": 1.7,
-      "name": "Grasscut",
-      "yearly": 0,
-      "yearly_years": 0,
-      "alltime": 0,
-      "top": 0.5,
-      "spread": 0,
-      "tracks": 0,
-      "followed": false,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 0,
-      "top_artists": 0,
-      "points": {
-        "alltime": 0,
-        "yearly": 0,
-        "top": 1.71,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 0,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 177,
-      "score": 1.7,
-      "name": "Jack Frost",
-      "yearly": 0,
-      "yearly_years": 0,
-      "alltime": 0,
-      "top": 0.5,
-      "spread": 0,
-      "tracks": 0,
-      "followed": false,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 0,
-      "top_artists": 0,
-      "points": {
-        "alltime": 0,
-        "yearly": 0,
-        "top": 1.71,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 0,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 178,
-      "score": 1.7,
-      "name": "Jimmie Vaughan",
-      "yearly": 0,
-      "yearly_years": 0,
-      "alltime": 0,
-      "top": 0.5,
-      "spread": 1.0,
-      "tracks": 2,
-      "followed": false,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 0.08333333333333333,
-      "top_artists": 0,
-      "points": {
-        "alltime": 0,
-        "yearly": 0,
-        "top": 1.71,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 0,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 179,
-      "score": 1.7,
-      "name": "Lord Fascinator",
-      "yearly": 0,
-      "yearly_years": 0,
-      "alltime": 0,
-      "top": 0.5,
-      "spread": 1.0,
-      "tracks": 3,
-      "followed": true,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 1,
-      "top_artists": 0,
-      "points": {
-        "alltime": 0,
-        "yearly": 0,
-        "top": 1.71,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 0,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 180,
-      "score": 1.7,
-      "name": "Philippa Nihill",
-      "yearly": 0,
-      "yearly_years": 0,
-      "alltime": 0,
-      "top": 0.5,
-      "spread": 1.0,
-      "tracks": 2,
-      "followed": false,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 0,
-      "top_artists": 0,
-      "points": {
-        "alltime": 0,
-        "yearly": 0,
-        "top": 1.71,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 0,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 181,
-      "score": 1.7,
-      "name": "Spiral Drive",
-      "yearly": 0,
-      "yearly_years": 0,
-      "alltime": 0,
-      "top": 0.5,
-      "spread": 1.0,
-      "tracks": 5,
-      "followed": true,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 1,
-      "top_artists": 0,
-      "points": {
-        "alltime": 0,
-        "yearly": 0,
-        "top": 1.71,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 0,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 182,
+      "rank": 166,
       "score": 1.7,
       "name": "PARAFRAME",
       "yearly": 1.13,
@@ -5120,7 +4672,35 @@
       }
     },
     {
-      "rank": 183,
+      "rank": 167,
+      "score": 1.7,
+      "name": "Golden Features",
+      "yearly": 0,
+      "yearly_years": 0,
+      "alltime": 0,
+      "top": 0.5,
+      "spread": 0,
+      "tracks": 0,
+      "followed": false,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0,
+      "top_artists": 0.01,
+      "points": {
+        "alltime": 0,
+        "yearly": 0,
+        "top": 1.48,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 0.22,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 168,
       "score": 1.6,
       "name": "Solarstone",
       "yearly": 1.04,
@@ -5148,7 +4728,7 @@
       }
     },
     {
-      "rank": 184,
+      "rank": 169,
       "score": 1.6,
       "name": "Black Rainbows",
       "yearly": 1.03,
@@ -5176,7 +4756,63 @@
       }
     },
     {
-      "rank": 185,
+      "rank": 170,
+      "score": 1.6,
+      "name": "Daft Punk",
+      "yearly": 0,
+      "yearly_years": 0,
+      "alltime": 0,
+      "top": 0,
+      "spread": 0,
+      "tracks": 0,
+      "followed": false,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0,
+      "top_artists": 0.07,
+      "points": {
+        "alltime": 0,
+        "yearly": 0,
+        "top": 0,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 1.56,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 171,
+      "score": 1.6,
+      "name": "Leftfield",
+      "yearly": 0,
+      "yearly_years": 0,
+      "alltime": 0,
+      "top": 0,
+      "spread": 2,
+      "tracks": 10,
+      "followed": false,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0.08333333333333333,
+      "top_artists": 0.07,
+      "points": {
+        "alltime": 0,
+        "yearly": 0,
+        "top": 0,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 1.56,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 172,
       "score": 1.5,
       "name": "Beki Mari",
       "yearly": 1,
@@ -5204,7 +4840,7 @@
       }
     },
     {
-      "rank": 186,
+      "rank": 173,
       "score": 1.5,
       "name": "Black Sky Giant",
       "yearly": 1,
@@ -5216,7 +4852,7 @@
       "followed": false,
       "dedicated": false,
       "favourite": false,
-      "activity": 0,
+      "activity": 0.5,
       "top_artists": 0,
       "points": {
         "alltime": 0,
@@ -5232,7 +4868,7 @@
       }
     },
     {
-      "rank": 187,
+      "rank": 174,
       "score": 1.5,
       "name": "Ed Sheeran",
       "yearly": 1,
@@ -5244,7 +4880,7 @@
       "followed": false,
       "dedicated": false,
       "favourite": false,
-      "activity": 0,
+      "activity": 1,
       "top_artists": 0,
       "points": {
         "alltime": 0,
@@ -5260,7 +4896,7 @@
       }
     },
     {
-      "rank": 188,
+      "rank": 175,
       "score": 1.5,
       "name": "Empire Of The Sun",
       "yearly": 1,
@@ -5272,7 +4908,7 @@
       "followed": false,
       "dedicated": false,
       "favourite": false,
-      "activity": 0,
+      "activity": 1,
       "top_artists": 0,
       "points": {
         "alltime": 0,
@@ -5288,7 +4924,7 @@
       }
     },
     {
-      "rank": 189,
+      "rank": 176,
       "score": 1.5,
       "name": "Freddie King",
       "yearly": 1,
@@ -5316,7 +4952,7 @@
       }
     },
     {
-      "rank": 190,
+      "rank": 177,
       "score": 1.5,
       "name": "Get Physical Radio",
       "yearly": 1,
@@ -5328,7 +4964,7 @@
       "followed": false,
       "dedicated": false,
       "favourite": false,
-      "activity": 0,
+      "activity": 1,
       "top_artists": 0,
       "points": {
         "alltime": 0,
@@ -5344,7 +4980,35 @@
       }
     },
     {
-      "rank": 191,
+      "rank": 178,
+      "score": 1.5,
+      "name": "Groove Armada",
+      "yearly": 1,
+      "yearly_years": 1,
+      "alltime": 0,
+      "top": 0,
+      "spread": 0,
+      "tracks": 2,
+      "followed": false,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0.6666666666666666,
+      "top_artists": 0,
+      "points": {
+        "alltime": 0,
+        "yearly": 1.51,
+        "top": 0,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 0,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 179,
       "score": 1.5,
       "name": "Helsloot",
       "yearly": 1,
@@ -5356,7 +5020,7 @@
       "followed": false,
       "dedicated": false,
       "favourite": false,
-      "activity": 0,
+      "activity": 1,
       "top_artists": 0,
       "points": {
         "alltime": 0,
@@ -5372,7 +5036,7 @@
       }
     },
     {
-      "rank": 192,
+      "rank": 180,
       "score": 1.5,
       "name": "Imogen Heap",
       "yearly": 1,
@@ -5400,7 +5064,7 @@
       }
     },
     {
-      "rank": 193,
+      "rank": 181,
       "score": 1.5,
       "name": "kaeto",
       "yearly": 1,
@@ -5428,7 +5092,7 @@
       }
     },
     {
-      "rank": 194,
+      "rank": 182,
       "score": 1.5,
       "name": "M.A.N.D.Y.",
       "yearly": 1,
@@ -5440,7 +5104,7 @@
       "followed": false,
       "dedicated": false,
       "favourite": false,
-      "activity": 0,
+      "activity": 0.25,
       "top_artists": 0,
       "points": {
         "alltime": 0,
@@ -5456,7 +5120,7 @@
       }
     },
     {
-      "rank": 195,
+      "rank": 183,
       "score": 1.5,
       "name": "Moderat",
       "yearly": 1,
@@ -5484,7 +5148,7 @@
       }
     },
     {
-      "rank": 196,
+      "rank": 184,
       "score": 1.5,
       "name": "Nation of Language",
       "yearly": 1,
@@ -5496,7 +5160,7 @@
       "followed": false,
       "dedicated": false,
       "favourite": false,
-      "activity": 0,
+      "activity": 1,
       "top_artists": 0,
       "points": {
         "alltime": 0,
@@ -5512,7 +5176,7 @@
       }
     },
     {
-      "rank": 197,
+      "rank": 185,
       "score": 1.5,
       "name": "Noel Gallagher",
       "yearly": 1,
@@ -5540,7 +5204,7 @@
       }
     },
     {
-      "rank": 198,
+      "rank": 186,
       "score": 1.5,
       "name": "Prince",
       "yearly": 1,
@@ -5552,7 +5216,7 @@
       "followed": false,
       "dedicated": false,
       "favourite": false,
-      "activity": 0,
+      "activity": 1,
       "top_artists": 0,
       "points": {
         "alltime": 0,
@@ -5568,7 +5232,7 @@
       }
     },
     {
-      "rank": 199,
+      "rank": 187,
       "score": 1.5,
       "name": "RAYE",
       "yearly": 1,
@@ -5580,7 +5244,7 @@
       "followed": false,
       "dedicated": false,
       "favourite": false,
-      "activity": 0,
+      "activity": 1,
       "top_artists": 0,
       "points": {
         "alltime": 0,
@@ -5596,7 +5260,7 @@
       }
     },
     {
-      "rank": 200,
+      "rank": 188,
       "score": 1.5,
       "name": "Rival Consoles",
       "yearly": 1,
@@ -5624,7 +5288,7 @@
       }
     },
     {
-      "rank": 201,
+      "rank": 189,
       "score": 1.5,
       "name": "Ströme",
       "yearly": 1,
@@ -5652,7 +5316,7 @@
       }
     },
     {
-      "rank": 202,
+      "rank": 190,
       "score": 1.5,
       "name": "The Clockworks",
       "yearly": 1,
@@ -5680,7 +5344,7 @@
       }
     },
     {
-      "rank": 203,
+      "rank": 191,
       "score": 1.5,
       "name": "Tom Sharkett",
       "yearly": 1,
@@ -5708,7 +5372,7 @@
       }
     },
     {
-      "rank": 204,
+      "rank": 192,
       "score": 1.5,
       "name": "Underworld",
       "yearly": 1,
@@ -5736,7 +5400,7 @@
       }
     },
     {
-      "rank": 205,
+      "rank": 193,
       "score": 1.5,
       "name": "The Chiffons",
       "yearly": 0.99,
@@ -5764,7 +5428,7 @@
       }
     },
     {
-      "rank": 206,
+      "rank": 194,
       "score": 1.5,
       "name": "The Crystals",
       "yearly": 0.99,
@@ -5792,7 +5456,315 @@
       }
     },
     {
-      "rank": 207,
+      "rank": 195,
+      "score": 1.5,
+      "name": "Bill Withers",
+      "yearly": 0,
+      "yearly_years": 0,
+      "alltime": 0,
+      "top": 0.5,
+      "spread": 0,
+      "tracks": 0,
+      "followed": false,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0.5,
+      "top_artists": 0,
+      "points": {
+        "alltime": 0,
+        "yearly": 0,
+        "top": 1.48,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 0,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 196,
+      "score": 1.5,
+      "name": "Foo Fighters",
+      "yearly": 0,
+      "yearly_years": 0,
+      "alltime": 0,
+      "top": 0.5,
+      "spread": 0,
+      "tracks": 0,
+      "followed": false,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0.9166666666666667,
+      "top_artists": 0,
+      "points": {
+        "alltime": 0,
+        "yearly": 0,
+        "top": 1.48,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 0,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 197,
+      "score": 1.5,
+      "name": "Getdown Services",
+      "yearly": 0,
+      "yearly_years": 0,
+      "alltime": 0,
+      "top": 0.5,
+      "spread": 0,
+      "tracks": 0,
+      "followed": false,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 1,
+      "top_artists": 0,
+      "points": {
+        "alltime": 0,
+        "yearly": 0,
+        "top": 1.48,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 0,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 198,
+      "score": 1.5,
+      "name": "Grant McLennan",
+      "yearly": 0,
+      "yearly_years": 0,
+      "alltime": 0,
+      "top": 0.5,
+      "spread": 0,
+      "tracks": 0,
+      "followed": false,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0,
+      "top_artists": 0,
+      "points": {
+        "alltime": 0,
+        "yearly": 0,
+        "top": 1.48,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 0,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 199,
+      "score": 1.5,
+      "name": "Grasscut",
+      "yearly": 0,
+      "yearly_years": 0,
+      "alltime": 0,
+      "top": 0.5,
+      "spread": 0,
+      "tracks": 0,
+      "followed": false,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0,
+      "top_artists": 0,
+      "points": {
+        "alltime": 0,
+        "yearly": 0,
+        "top": 1.48,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 0,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 200,
+      "score": 1.5,
+      "name": "Jack Frost",
+      "yearly": 0,
+      "yearly_years": 0,
+      "alltime": 0,
+      "top": 0.5,
+      "spread": 0,
+      "tracks": 0,
+      "followed": false,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0,
+      "top_artists": 0,
+      "points": {
+        "alltime": 0,
+        "yearly": 0,
+        "top": 1.48,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 0,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 201,
+      "score": 1.5,
+      "name": "Jimmie Vaughan",
+      "yearly": 0,
+      "yearly_years": 0,
+      "alltime": 0,
+      "top": 0.5,
+      "spread": 1.0,
+      "tracks": 2,
+      "followed": false,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0.08333333333333333,
+      "top_artists": 0,
+      "points": {
+        "alltime": 0,
+        "yearly": 0,
+        "top": 1.48,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 0,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 202,
+      "score": 1.5,
+      "name": "Lord Fascinator",
+      "yearly": 0,
+      "yearly_years": 0,
+      "alltime": 0,
+      "top": 0.5,
+      "spread": 1.0,
+      "tracks": 3,
+      "followed": true,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 1,
+      "top_artists": 0,
+      "points": {
+        "alltime": 0,
+        "yearly": 0,
+        "top": 1.48,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 0,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 203,
+      "score": 1.5,
+      "name": "Nick Neblo Backing Tracks",
+      "yearly": 0,
+      "yearly_years": 0,
+      "alltime": 0,
+      "top": 0.5,
+      "spread": 0,
+      "tracks": 0,
+      "followed": false,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0,
+      "top_artists": 0,
+      "points": {
+        "alltime": 0,
+        "yearly": 0,
+        "top": 1.48,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 0,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 204,
+      "score": 1.5,
+      "name": "Philippa Nihill",
+      "yearly": 0,
+      "yearly_years": 0,
+      "alltime": 0,
+      "top": 0.5,
+      "spread": 1.0,
+      "tracks": 2,
+      "followed": false,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0,
+      "top_artists": 0,
+      "points": {
+        "alltime": 0,
+        "yearly": 0,
+        "top": 1.48,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 0,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 205,
+      "score": 1.5,
+      "name": "Spiral Drive",
+      "yearly": 0,
+      "yearly_years": 0,
+      "alltime": 0,
+      "top": 0.5,
+      "spread": 1.0,
+      "tracks": 4,
+      "followed": true,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 1,
+      "top_artists": 0,
+      "points": {
+        "alltime": 0,
+        "yearly": 0,
+        "top": 1.48,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 0,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 206,
       "score": 1.4,
       "name": "Fenech-Soler",
       "yearly": 0.94,
@@ -5820,7 +5792,7 @@
       }
     },
     {
-      "rank": 208,
+      "rank": 207,
       "score": 1.4,
       "name": "Earthless",
       "yearly": 0.9,
@@ -5848,9 +5820,9 @@
       }
     },
     {
-      "rank": 209,
+      "rank": 208,
       "score": 1.3,
-      "name": "The Libertines",
+      "name": "Motorcycle",
       "yearly": 0,
       "yearly_years": 0,
       "alltime": 0,
@@ -5876,7 +5848,7 @@
       }
     },
     {
-      "rank": 210,
+      "rank": 209,
       "score": 1.3,
       "name": "Mikko Joensuu",
       "yearly": 0.83,
@@ -5904,7 +5876,7 @@
       }
     },
     {
-      "rank": 211,
+      "rank": 210,
       "score": 1.2,
       "name": "Adam Sobiech",
       "yearly": 0.79,
@@ -5932,7 +5904,7 @@
       }
     },
     {
-      "rank": 212,
+      "rank": 211,
       "score": 1.2,
       "name": "Amin Salmee",
       "yearly": 0.79,
@@ -5960,7 +5932,7 @@
       }
     },
     {
-      "rank": 213,
+      "rank": 212,
       "score": 1.2,
       "name": "Bjorn Akesson",
       "yearly": 0.79,
@@ -5988,7 +5960,7 @@
       }
     },
     {
-      "rank": 214,
+      "rank": 213,
       "score": 1.2,
       "name": "Cari",
       "yearly": 0.79,
@@ -6016,7 +5988,7 @@
       }
     },
     {
-      "rank": 215,
+      "rank": 214,
       "score": 1.2,
       "name": "Casey Rasch",
       "yearly": 0.79,
@@ -6044,7 +6016,7 @@
       }
     },
     {
-      "rank": 216,
+      "rank": 215,
       "score": 1.2,
       "name": "Cautious Clay",
       "yearly": 0.79,
@@ -6072,7 +6044,7 @@
       }
     },
     {
-      "rank": 217,
+      "rank": 216,
       "score": 1.2,
       "name": "Dave Steward",
       "yearly": 0.79,
@@ -6100,7 +6072,7 @@
       }
     },
     {
-      "rank": 218,
+      "rank": 217,
       "score": 1.2,
       "name": "Dj T.H.",
       "yearly": 0.79,
@@ -6128,7 +6100,7 @@
       }
     },
     {
-      "rank": 219,
+      "rank": 218,
       "score": 1.2,
       "name": "DJ Tatana",
       "yearly": 0.79,
@@ -6156,7 +6128,7 @@
       }
     },
     {
-      "rank": 220,
+      "rank": 219,
       "score": 1.2,
       "name": "Doombird",
       "yearly": 0.79,
@@ -6184,7 +6156,7 @@
       }
     },
     {
-      "rank": 221,
+      "rank": 220,
       "score": 1.2,
       "name": "Doves",
       "yearly": 0.79,
@@ -6212,7 +6184,7 @@
       }
     },
     {
-      "rank": 222,
+      "rank": 221,
       "score": 1.2,
       "name": "Duderstadt",
       "yearly": 0.79,
@@ -6240,7 +6212,7 @@
       }
     },
     {
-      "rank": 223,
+      "rank": 222,
       "score": 1.2,
       "name": "Eugenio Tokarev",
       "yearly": 0.79,
@@ -6268,7 +6240,7 @@
       }
     },
     {
-      "rank": 224,
+      "rank": 223,
       "score": 1.2,
       "name": "EverLight",
       "yearly": 0.79,
@@ -6296,7 +6268,7 @@
       }
     },
     {
-      "rank": 225,
+      "rank": 224,
       "score": 1.2,
       "name": "Exouler",
       "yearly": 0.79,
@@ -6324,7 +6296,7 @@
       }
     },
     {
-      "rank": 226,
+      "rank": 225,
       "score": 1.2,
       "name": "Fred Baker",
       "yearly": 0.79,
@@ -6352,7 +6324,7 @@
       }
     },
     {
-      "rank": 227,
+      "rank": 226,
       "score": 1.2,
       "name": "Graveyard",
       "yearly": 0.79,
@@ -6380,7 +6352,7 @@
       }
     },
     {
-      "rank": 228,
+      "rank": 227,
       "score": 1.2,
       "name": "HALIENE",
       "yearly": 0.79,
@@ -6408,7 +6380,7 @@
       }
     },
     {
-      "rank": 229,
+      "rank": 228,
       "score": 1.2,
       "name": "Hollow Ship",
       "yearly": 0.79,
@@ -6436,7 +6408,7 @@
       }
     },
     {
-      "rank": 230,
+      "rank": 229,
       "score": 1.2,
       "name": "JOPLYN",
       "yearly": 0.79,
@@ -6464,7 +6436,7 @@
       }
     },
     {
-      "rank": 231,
+      "rank": 230,
       "score": 1.2,
       "name": "Joren Heelsing",
       "yearly": 0.79,
@@ -6492,7 +6464,7 @@
       }
     },
     {
-      "rank": 232,
+      "rank": 231,
       "score": 1.2,
       "name": "Kyau & Albert",
       "yearly": 0.79,
@@ -6520,7 +6492,7 @@
       }
     },
     {
-      "rank": 233,
+      "rank": 232,
       "score": 1.2,
       "name": "Leonard A",
       "yearly": 0.79,
@@ -6548,7 +6520,7 @@
       }
     },
     {
-      "rank": 234,
+      "rank": 233,
       "score": 1.2,
       "name": "M.I.K.E. Push",
       "yearly": 0.79,
@@ -6576,7 +6548,7 @@
       }
     },
     {
-      "rank": 235,
+      "rank": 234,
       "score": 1.2,
       "name": "Medusa's Wake",
       "yearly": 0.79,
@@ -6604,7 +6576,7 @@
       }
     },
     {
-      "rank": 236,
+      "rank": 235,
       "score": 1.2,
       "name": "Mino Safy",
       "yearly": 0.79,
@@ -6632,7 +6604,7 @@
       }
     },
     {
-      "rank": 237,
+      "rank": 236,
       "score": 1.2,
       "name": "Nick Mulvey",
       "yearly": 0.79,
@@ -6660,7 +6632,7 @@
       }
     },
     {
-      "rank": 238,
+      "rank": 237,
       "score": 1.2,
       "name": "Nishikushi",
       "yearly": 0.79,
@@ -6688,7 +6660,7 @@
       }
     },
     {
-      "rank": 239,
+      "rank": 238,
       "score": 1.2,
       "name": "O'Flynn",
       "yearly": 0.79,
@@ -6716,7 +6688,7 @@
       }
     },
     {
-      "rank": 240,
+      "rank": 239,
       "score": 1.2,
       "name": "Papir",
       "yearly": 0.79,
@@ -6744,7 +6716,7 @@
       }
     },
     {
-      "rank": 241,
+      "rank": 240,
       "score": 1.2,
       "name": "pHader",
       "yearly": 0.79,
@@ -6772,7 +6744,7 @@
       }
     },
     {
-      "rank": 242,
+      "rank": 241,
       "score": 1.2,
       "name": "Porcelain Raft",
       "yearly": 0.79,
@@ -6800,7 +6772,7 @@
       }
     },
     {
-      "rank": 243,
+      "rank": 242,
       "score": 1.2,
       "name": "Robyn",
       "yearly": 0.79,
@@ -6828,7 +6800,7 @@
       }
     },
     {
-      "rank": 244,
+      "rank": 243,
       "score": 1.2,
       "name": "Shay Hazan",
       "yearly": 0.79,
@@ -6856,7 +6828,7 @@
       }
     },
     {
-      "rank": 245,
+      "rank": 244,
       "score": 1.2,
       "name": "SMR LVE",
       "yearly": 0.79,
@@ -6884,7 +6856,7 @@
       }
     },
     {
-      "rank": 246,
+      "rank": 245,
       "score": 1.2,
       "name": "Stephan Maria",
       "yearly": 0.79,
@@ -6912,7 +6884,7 @@
       }
     },
     {
-      "rank": 247,
+      "rank": 246,
       "score": 1.2,
       "name": "Synergy",
       "yearly": 0.79,
@@ -6940,7 +6912,7 @@
       }
     },
     {
-      "rank": 248,
+      "rank": 247,
       "score": 1.2,
       "name": "The Bamboos",
       "yearly": 0.79,
@@ -6968,7 +6940,7 @@
       }
     },
     {
-      "rank": 249,
+      "rank": 248,
       "score": 1.2,
       "name": "The Dharma Chain",
       "yearly": 0.79,
@@ -6996,7 +6968,7 @@
       }
     },
     {
-      "rank": 250,
+      "rank": 249,
       "score": 1.2,
       "name": "The Ronettes",
       "yearly": 0.79,
@@ -7024,7 +6996,7 @@
       }
     },
     {
-      "rank": 251,
+      "rank": 250,
       "score": 1.2,
       "name": "The Smile",
       "yearly": 0.79,
@@ -7052,7 +7024,7 @@
       }
     },
     {
-      "rank": 252,
+      "rank": 251,
       "score": 1.2,
       "name": "Trilucid",
       "yearly": 0.79,
@@ -7080,7 +7052,7 @@
       }
     },
     {
-      "rank": 253,
+      "rank": 252,
       "score": 1.2,
       "name": "Tritonal",
       "yearly": 0.79,
@@ -7108,7 +7080,7 @@
       }
     },
     {
-      "rank": 254,
+      "rank": 253,
       "score": 1.2,
       "name": "Yaruba",
       "yearly": 0.79,
@@ -7136,7 +7108,7 @@
       }
     },
     {
-      "rank": 255,
+      "rank": 254,
       "score": 1.2,
       "name": "Zaa",
       "yearly": 0.79,
@@ -7164,35 +7136,7 @@
       }
     },
     {
-      "rank": 256,
-      "score": 1.1,
-      "name": "Tame Impala",
-      "yearly": 0,
-      "yearly_years": 0,
-      "alltime": 0,
-      "top": 0,
-      "spread": 2,
-      "tracks": 8,
-      "followed": false,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 1,
-      "top_artists": 0.05,
-      "points": {
-        "alltime": 0,
-        "yearly": 0,
-        "top": 0,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 1.11,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 257,
+      "rank": 255,
       "score": 1,
       "name": "Sea Power",
       "yearly": 0.65,
@@ -7220,7 +7164,7 @@
       }
     },
     {
-      "rank": 258,
+      "rank": 256,
       "score": 1,
       "name": "Andain",
       "yearly": 0.63,
@@ -7248,7 +7192,7 @@
       }
     },
     {
-      "rank": 259,
+      "rank": 257,
       "score": 1,
       "name": "Anderson",
       "yearly": 0.63,
@@ -7276,7 +7220,7 @@
       }
     },
     {
-      "rank": 260,
+      "rank": 258,
       "score": 1,
       "name": "Andrew Rayel",
       "yearly": 0.63,
@@ -7304,7 +7248,7 @@
       }
     },
     {
-      "rank": 261,
+      "rank": 259,
       "score": 1,
       "name": "Blackbelt Andersen",
       "yearly": 0.63,
@@ -7332,7 +7276,7 @@
       }
     },
     {
-      "rank": 262,
+      "rank": 260,
       "score": 1,
       "name": "Cara Melín",
       "yearly": 0.63,
@@ -7360,7 +7304,7 @@
       }
     },
     {
-      "rank": 263,
+      "rank": 261,
       "score": 1,
       "name": "Chase & Status",
       "yearly": 0.63,
@@ -7388,7 +7332,7 @@
       }
     },
     {
-      "rank": 264,
+      "rank": 262,
       "score": 1,
       "name": "Chris Bekker",
       "yearly": 0.63,
@@ -7416,7 +7360,7 @@
       }
     },
     {
-      "rank": 265,
+      "rank": 263,
       "score": 1,
       "name": "Christian Burns",
       "yearly": 0.63,
@@ -7444,7 +7388,7 @@
       }
     },
     {
-      "rank": 266,
+      "rank": 264,
       "score": 1,
       "name": "Clementine Douglas",
       "yearly": 0.63,
@@ -7472,7 +7416,7 @@
       }
     },
     {
-      "rank": 267,
+      "rank": 265,
       "score": 1,
       "name": "Cosmic Gate",
       "yearly": 0.63,
@@ -7500,7 +7444,7 @@
       }
     },
     {
-      "rank": 268,
+      "rank": 266,
       "score": 1,
       "name": "Da Fresh",
       "yearly": 0.63,
@@ -7528,7 +7472,7 @@
       }
     },
     {
-      "rank": 269,
+      "rank": 267,
       "score": 1,
       "name": "David Holmes",
       "yearly": 0.63,
@@ -7556,7 +7500,7 @@
       }
     },
     {
-      "rank": 270,
+      "rank": 268,
       "score": 1,
       "name": "Dua Lipa",
       "yearly": 0.63,
@@ -7584,7 +7528,7 @@
       }
     },
     {
-      "rank": 271,
+      "rank": 269,
       "score": 1,
       "name": "Dølle Jølle",
       "yearly": 0.63,
@@ -7612,7 +7556,7 @@
       }
     },
     {
-      "rank": 272,
+      "rank": 270,
       "score": 1,
       "name": "Eddie Murray",
       "yearly": 0.63,
@@ -7640,7 +7584,7 @@
       }
     },
     {
-      "rank": 273,
+      "rank": 271,
       "score": 1,
       "name": "Elephant Stone",
       "yearly": 0.63,
@@ -7668,7 +7612,7 @@
       }
     },
     {
-      "rank": 274,
+      "rank": 272,
       "score": 1,
       "name": "Elevation",
       "yearly": 0.63,
@@ -7696,7 +7640,7 @@
       }
     },
     {
-      "rank": 275,
+      "rank": 273,
       "score": 1,
       "name": "En-Motion",
       "yearly": 0.63,
@@ -7724,7 +7668,7 @@
       }
     },
     {
-      "rank": 276,
+      "rank": 274,
       "score": 1,
       "name": "Ferry Corsten",
       "yearly": 0.63,
@@ -7752,7 +7696,7 @@
       }
     },
     {
-      "rank": 277,
+      "rank": 275,
       "score": 1,
       "name": "Florence + The Machine",
       "yearly": 0.63,
@@ -7780,7 +7724,35 @@
       }
     },
     {
-      "rank": 278,
+      "rank": 276,
+      "score": 1,
+      "name": "Francois K",
+      "yearly": 0.63,
+      "yearly_years": 1,
+      "alltime": 0,
+      "top": 0,
+      "spread": 1.0,
+      "tracks": 3,
+      "followed": false,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0.16666666666666666,
+      "top_artists": 0,
+      "points": {
+        "alltime": 0,
+        "yearly": 0.95,
+        "top": 0,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 0,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 277,
       "score": 1,
       "name": "Gerd Janson",
       "yearly": 0.63,
@@ -7808,7 +7780,7 @@
       }
     },
     {
-      "rank": 279,
+      "rank": 278,
       "score": 1,
       "name": "German Ortiz",
       "yearly": 0.63,
@@ -7836,7 +7808,7 @@
       }
     },
     {
-      "rank": 280,
+      "rank": 279,
       "score": 1,
       "name": "HALEY",
       "yearly": 0.63,
@@ -7864,7 +7836,7 @@
       }
     },
     {
-      "rank": 281,
+      "rank": 280,
       "score": 1,
       "name": "Inviolable",
       "yearly": 0.63,
@@ -7892,7 +7864,7 @@
       }
     },
     {
-      "rank": 282,
+      "rank": 281,
       "score": 1,
       "name": "James De Torres",
       "yearly": 0.63,
@@ -7920,7 +7892,7 @@
       }
     },
     {
-      "rank": 283,
+      "rank": 282,
       "score": 1,
       "name": "Jan Dzialek",
       "yearly": 0.63,
@@ -7948,7 +7920,7 @@
       }
     },
     {
-      "rank": 284,
+      "rank": 283,
       "score": 1,
       "name": "Jane Weaver",
       "yearly": 0.63,
@@ -7976,7 +7948,7 @@
       }
     },
     {
-      "rank": 285,
+      "rank": 284,
       "score": 1,
       "name": "Joseph Aquilina",
       "yearly": 0.63,
@@ -8004,7 +7976,7 @@
       }
     },
     {
-      "rank": 286,
+      "rank": 285,
       "score": 1,
       "name": "Klute",
       "yearly": 0.63,
@@ -8032,7 +8004,7 @@
       }
     },
     {
-      "rank": 287,
+      "rank": 286,
       "score": 1,
       "name": "Larsun Hesh",
       "yearly": 0.63,
@@ -8060,7 +8032,7 @@
       }
     },
     {
-      "rank": 288,
+      "rank": 287,
       "score": 1,
       "name": "Luigi Gori",
       "yearly": 0.63,
@@ -8088,7 +8060,7 @@
       }
     },
     {
-      "rank": 289,
+      "rank": 288,
       "score": 1,
       "name": "MGMT",
       "yearly": 0.63,
@@ -8116,7 +8088,7 @@
       }
     },
     {
-      "rank": 290,
+      "rank": 289,
       "score": 1,
       "name": "Morgan Page",
       "yearly": 0.63,
@@ -8144,7 +8116,7 @@
       }
     },
     {
-      "rank": 291,
+      "rank": 290,
       "score": 1,
       "name": "Munz (AR)",
       "yearly": 0.63,
@@ -8172,7 +8144,7 @@
       }
     },
     {
-      "rank": 292,
+      "rank": 291,
       "score": 1,
       "name": "My Friend",
       "yearly": 0.63,
@@ -8200,7 +8172,7 @@
       }
     },
     {
-      "rank": 293,
+      "rank": 292,
       "score": 1,
       "name": "Myon",
       "yearly": 0.63,
@@ -8228,7 +8200,7 @@
       }
     },
     {
-      "rank": 294,
+      "rank": 293,
       "score": 1,
       "name": "Olivia Sebastianelli",
       "yearly": 0.63,
@@ -8256,7 +8228,7 @@
       }
     },
     {
-      "rank": 295,
+      "rank": 294,
       "score": 1,
       "name": "Oscar Guez",
       "yearly": 0.63,
@@ -8284,7 +8256,7 @@
       }
     },
     {
-      "rank": 296,
+      "rank": 295,
       "score": 1,
       "name": "Post Malone",
       "yearly": 0.63,
@@ -8312,7 +8284,7 @@
       }
     },
     {
-      "rank": 297,
+      "rank": 296,
       "score": 1,
       "name": "R.L. Burnside",
       "yearly": 0.63,
@@ -8340,7 +8312,7 @@
       }
     },
     {
-      "rank": 298,
+      "rank": 297,
       "score": 1,
       "name": "Rafael Osmo",
       "yearly": 0.63,
@@ -8368,7 +8340,7 @@
       }
     },
     {
-      "rank": 299,
+      "rank": 298,
       "score": 1,
       "name": "Saad Ayub",
       "yearly": 0.63,
@@ -8396,7 +8368,7 @@
       }
     },
     {
-      "rank": 300,
+      "rank": 299,
       "score": 1,
       "name": "Santiago Luna",
       "yearly": 0.63,
@@ -8424,7 +8396,7 @@
       }
     },
     {
-      "rank": 301,
+      "rank": 300,
       "score": 1,
       "name": "Sasha",
       "yearly": 0.63,
@@ -8452,7 +8424,7 @@
       }
     },
     {
-      "rank": 302,
+      "rank": 301,
       "score": 1,
       "name": "Satellite Party",
       "yearly": 0.63,
@@ -8480,7 +8452,7 @@
       }
     },
     {
-      "rank": 303,
+      "rank": 302,
       "score": 1,
       "name": "Sealine",
       "yearly": 0.63,
@@ -8508,7 +8480,7 @@
       }
     },
     {
-      "rank": 304,
+      "rank": 303,
       "score": 1,
       "name": "Selim Ozkaya",
       "yearly": 0.63,
@@ -8536,7 +8508,7 @@
       }
     },
     {
-      "rank": 305,
+      "rank": 304,
       "score": 1,
       "name": "Sons of Arrakis",
       "yearly": 0.63,
@@ -8564,7 +8536,7 @@
       }
     },
     {
-      "rank": 306,
+      "rank": 305,
       "score": 1,
       "name": "Sound Of Aaron",
       "yearly": 0.63,
@@ -8592,7 +8564,7 @@
       }
     },
     {
-      "rank": 307,
+      "rank": 306,
       "score": 1,
       "name": "Spada",
       "yearly": 0.63,
@@ -8620,7 +8592,7 @@
       }
     },
     {
-      "rank": 308,
+      "rank": 307,
       "score": 1,
       "name": "Stereo Underground",
       "yearly": 0.63,
@@ -8648,7 +8620,7 @@
       }
     },
     {
-      "rank": 309,
+      "rank": 308,
       "score": 1,
       "name": "The Coral",
       "yearly": 0.63,
@@ -8676,7 +8648,7 @@
       }
     },
     {
-      "rank": 310,
+      "rank": 309,
       "score": 1,
       "name": "The Limiñanas",
       "yearly": 0.63,
@@ -8704,7 +8676,7 @@
       }
     },
     {
-      "rank": 311,
+      "rank": 310,
       "score": 1,
       "name": "The Raveonettes",
       "yearly": 0.63,
@@ -8732,7 +8704,7 @@
       }
     },
     {
-      "rank": 312,
+      "rank": 311,
       "score": 1,
       "name": "The Strokes",
       "yearly": 0.63,
@@ -8760,7 +8732,7 @@
       }
     },
     {
-      "rank": 313,
+      "rank": 312,
       "score": 1,
       "name": "TV On The Radio",
       "yearly": 0.63,
@@ -8788,7 +8760,7 @@
       }
     },
     {
-      "rank": 314,
+      "rank": 313,
       "score": 1,
       "name": "VOTEKICK",
       "yearly": 0.63,
@@ -8816,7 +8788,7 @@
       }
     },
     {
-      "rank": 315,
+      "rank": 314,
       "score": 1,
       "name": "Weekend Heroes",
       "yearly": 0.63,
@@ -8844,7 +8816,7 @@
       }
     },
     {
-      "rank": 316,
+      "rank": 315,
       "score": 1,
       "name": "Yeadon",
       "yearly": 0.63,
@@ -8872,7 +8844,7 @@
       }
     },
     {
-      "rank": 317,
+      "rank": 316,
       "score": 1,
       "name": "YORK",
       "yearly": 0.63,
@@ -8900,7 +8872,7 @@
       }
     },
     {
-      "rank": 318,
+      "rank": 317,
       "score": 1,
       "name": "Yumi Zouma",
       "yearly": 0.63,
@@ -8928,17 +8900,17 @@
       }
     },
     {
-      "rank": 319,
+      "rank": 318,
       "score": 0.9,
-      "name": "The Church",
+      "name": "Tame Impala",
       "yearly": 0,
       "yearly_years": 0,
       "alltime": 0,
       "top": 0,
-      "spread": 3,
-      "tracks": 14,
+      "spread": 2,
+      "tracks": 8,
       "followed": false,
-      "dedicated": true,
+      "dedicated": false,
       "favourite": false,
       "activity": 1,
       "top_artists": 0.04,
@@ -8956,7 +8928,7 @@
       }
     },
     {
-      "rank": 320,
+      "rank": 319,
       "score": 0.9,
       "name": "Sensible Soccers",
       "yearly": 0.57,
@@ -8984,7 +8956,7 @@
       }
     },
     {
-      "rank": 321,
+      "rank": 320,
       "score": 0.8,
       "name": "Ladytron",
       "yearly": 0.56,
@@ -9012,7 +8984,7 @@
       }
     },
     {
-      "rank": 322,
+      "rank": 321,
       "score": 0.8,
       "name": "Pato Watson",
       "yearly": 0.56,
@@ -9040,7 +9012,7 @@
       }
     },
     {
-      "rank": 323,
+      "rank": 322,
       "score": 0.8,
       "name": "Holy Holy",
       "yearly": 0.55,
@@ -9068,7 +9040,7 @@
       }
     },
     {
-      "rank": 324,
+      "rank": 323,
       "score": 0.8,
       "name": "The xx",
       "yearly": 0.53,
@@ -9096,7 +9068,7 @@
       }
     },
     {
-      "rank": 325,
+      "rank": 324,
       "score": 0.8,
       "name": "pg.lost",
       "yearly": 0.51,
@@ -9124,7 +9096,7 @@
       }
     },
     {
-      "rank": 326,
+      "rank": 325,
       "score": 0.8,
       "name": "A.L.F",
       "yearly": 0.5,
@@ -9152,7 +9124,7 @@
       }
     },
     {
-      "rank": 327,
+      "rank": 326,
       "score": 0.8,
       "name": "Alex Sonata",
       "yearly": 0.5,
@@ -9180,7 +9152,7 @@
       }
     },
     {
-      "rank": 328,
+      "rank": 327,
       "score": 0.8,
       "name": "Aly & Fila",
       "yearly": 0.5,
@@ -9208,7 +9180,7 @@
       }
     },
     {
-      "rank": 329,
+      "rank": 328,
       "score": 0.8,
       "name": "Amelia Fox",
       "yearly": 0.5,
@@ -9236,7 +9208,7 @@
       }
     },
     {
-      "rank": 330,
+      "rank": 329,
       "score": 0.8,
       "name": "bailey",
       "yearly": 0.5,
@@ -9264,7 +9236,7 @@
       }
     },
     {
-      "rank": 331,
+      "rank": 330,
       "score": 0.8,
       "name": "Blufeld",
       "yearly": 0.5,
@@ -9292,7 +9264,7 @@
       }
     },
     {
-      "rank": 332,
+      "rank": 331,
       "score": 0.8,
       "name": "Bound to Divide",
       "yearly": 0.5,
@@ -9320,7 +9292,7 @@
       }
     },
     {
-      "rank": 333,
+      "rank": 332,
       "score": 0.8,
       "name": "Casino Versus Japan",
       "yearly": 0.5,
@@ -9348,7 +9320,7 @@
       }
     },
     {
-      "rank": 334,
+      "rank": 333,
       "score": 0.8,
       "name": "Dan Kashtan",
       "yearly": 0.5,
@@ -9376,7 +9348,7 @@
       }
     },
     {
-      "rank": 335,
+      "rank": 334,
       "score": 0.8,
       "name": "DANCCER",
       "yearly": 0.5,
@@ -9404,7 +9376,7 @@
       }
     },
     {
-      "rank": 336,
+      "rank": 335,
       "score": 0.8,
       "name": "Daniel Avery",
       "yearly": 0.5,
@@ -9432,7 +9404,7 @@
       }
     },
     {
-      "rank": 337,
+      "rank": 336,
       "score": 0.8,
       "name": "Dezza",
       "yearly": 0.5,
@@ -9460,7 +9432,7 @@
       }
     },
     {
-      "rank": 338,
+      "rank": 337,
       "score": 0.8,
       "name": "Dozer",
       "yearly": 0.5,
@@ -9488,7 +9460,7 @@
       }
     },
     {
-      "rank": 339,
+      "rank": 338,
       "score": 0.8,
       "name": "Durante",
       "yearly": 0.5,
@@ -9516,7 +9488,7 @@
       }
     },
     {
-      "rank": 340,
+      "rank": 339,
       "score": 0.8,
       "name": "Eli Spiral",
       "yearly": 0.5,
@@ -9544,7 +9516,7 @@
       }
     },
     {
-      "rank": 341,
+      "rank": 340,
       "score": 0.8,
       "name": "Enfant Sauvage",
       "yearly": 0.5,
@@ -9572,7 +9544,7 @@
       }
     },
     {
-      "rank": 342,
+      "rank": 341,
       "score": 0.8,
       "name": "Estiva",
       "yearly": 0.5,
@@ -9600,7 +9572,7 @@
       }
     },
     {
-      "rank": 343,
+      "rank": 342,
       "score": 0.8,
       "name": "F4T4L3RR0R",
       "yearly": 0.5,
@@ -9628,7 +9600,7 @@
       }
     },
     {
-      "rank": 344,
+      "rank": 343,
       "score": 0.8,
       "name": "Faces on TV",
       "yearly": 0.5,
@@ -9656,7 +9628,7 @@
       }
     },
     {
-      "rank": 345,
+      "rank": 344,
       "score": 0.8,
       "name": "Faithless",
       "yearly": 0.5,
@@ -9684,7 +9656,7 @@
       }
     },
     {
-      "rank": 346,
+      "rank": 345,
       "score": 0.8,
       "name": "Fatum",
       "yearly": 0.5,
@@ -9712,7 +9684,7 @@
       }
     },
     {
-      "rank": 347,
+      "rank": 346,
       "score": 0.8,
       "name": "Fred again..",
       "yearly": 0.5,
@@ -9740,7 +9712,7 @@
       }
     },
     {
-      "rank": 348,
+      "rank": 347,
       "score": 0.8,
       "name": "Grandbrothers",
       "yearly": 0.5,
@@ -9768,7 +9740,7 @@
       }
     },
     {
-      "rank": 349,
+      "rank": 348,
       "score": 0.8,
       "name": "GRAZZE",
       "yearly": 0.5,
@@ -9796,7 +9768,7 @@
       }
     },
     {
-      "rank": 350,
+      "rank": 349,
       "score": 0.8,
       "name": "Jordan Gill",
       "yearly": 0.5,
@@ -9824,7 +9796,7 @@
       }
     },
     {
-      "rank": 351,
+      "rank": 350,
       "score": 0.8,
       "name": "Junip",
       "yearly": 0.5,
@@ -9852,7 +9824,7 @@
       }
     },
     {
-      "rank": 352,
+      "rank": 351,
       "score": 0.8,
       "name": "Kidnap",
       "yearly": 0.5,
@@ -9880,7 +9852,7 @@
       }
     },
     {
-      "rank": 353,
+      "rank": 352,
       "score": 0.8,
       "name": "Kri Samadhi",
       "yearly": 0.5,
@@ -9908,7 +9880,7 @@
       }
     },
     {
-      "rank": 354,
+      "rank": 353,
       "score": 0.8,
       "name": "Lana Del Rey",
       "yearly": 0.5,
@@ -9936,7 +9908,7 @@
       }
     },
     {
-      "rank": 355,
+      "rank": 354,
       "score": 0.8,
       "name": "Mars Red Sky",
       "yearly": 0.5,
@@ -9964,7 +9936,7 @@
       }
     },
     {
-      "rank": 356,
+      "rank": 355,
       "score": 0.8,
       "name": "Martin Roth",
       "yearly": 0.5,
@@ -9992,7 +9964,7 @@
       }
     },
     {
-      "rank": 357,
+      "rank": 356,
       "score": 0.8,
       "name": "Natalie Gioia",
       "yearly": 0.5,
@@ -10020,7 +9992,7 @@
       }
     },
     {
-      "rank": 358,
+      "rank": 357,
       "score": 0.8,
       "name": "Neuman",
       "yearly": 0.5,
@@ -10048,7 +10020,7 @@
       }
     },
     {
-      "rank": 359,
+      "rank": 358,
       "score": 0.8,
       "name": "Nick McCarthy",
       "yearly": 0.5,
@@ -10076,7 +10048,7 @@
       }
     },
     {
-      "rank": 360,
+      "rank": 359,
       "score": 0.8,
       "name": "Noise Zoo",
       "yearly": 0.5,
@@ -10104,7 +10076,7 @@
       }
     },
     {
-      "rank": 361,
+      "rank": 360,
       "score": 0.8,
       "name": "Pico Boulevard",
       "yearly": 0.5,
@@ -10132,7 +10104,7 @@
       }
     },
     {
-      "rank": 362,
+      "rank": 361,
       "score": 0.8,
       "name": "Protoculture",
       "yearly": 0.5,
@@ -10160,7 +10132,7 @@
       }
     },
     {
-      "rank": 363,
+      "rank": 362,
       "score": 0.8,
       "name": "R Plus",
       "yearly": 0.5,
@@ -10188,7 +10160,7 @@
       }
     },
     {
-      "rank": 364,
+      "rank": 363,
       "score": 0.8,
       "name": "Rauschhaus",
       "yearly": 0.5,
@@ -10216,7 +10188,7 @@
       }
     },
     {
-      "rank": 365,
+      "rank": 364,
       "score": 0.8,
       "name": "Rinaly",
       "yearly": 0.5,
@@ -10244,7 +10216,7 @@
       }
     },
     {
-      "rank": 366,
+      "rank": 365,
       "score": 0.8,
       "name": "Satin Jackets",
       "yearly": 0.5,
@@ -10272,7 +10244,7 @@
       }
     },
     {
-      "rank": 367,
+      "rank": 366,
       "score": 0.8,
       "name": "Scuba",
       "yearly": 0.5,
@@ -10300,7 +10272,7 @@
       }
     },
     {
-      "rank": 368,
+      "rank": 367,
       "score": 0.8,
       "name": "Siskin",
       "yearly": 0.5,
@@ -10328,7 +10300,7 @@
       }
     },
     {
-      "rank": 369,
+      "rank": 368,
       "score": 0.8,
       "name": "Talla 2XLC",
       "yearly": 0.5,
@@ -10356,7 +10328,7 @@
       }
     },
     {
-      "rank": 370,
+      "rank": 369,
       "score": 0.8,
       "name": "Tatana",
       "yearly": 0.5,
@@ -10384,7 +10356,7 @@
       }
     },
     {
-      "rank": 371,
+      "rank": 370,
       "score": 0.8,
       "name": "The Ivory Elephant",
       "yearly": 0.5,
@@ -10412,7 +10384,7 @@
       }
     },
     {
-      "rank": 372,
+      "rank": 371,
       "score": 0.8,
       "name": "The Tallest Man On Earth",
       "yearly": 0.5,
@@ -10440,7 +10412,7 @@
       }
     },
     {
-      "rank": 373,
+      "rank": 372,
       "score": 0.8,
       "name": "TheRio",
       "yearly": 0.5,
@@ -10468,7 +10440,7 @@
       }
     },
     {
-      "rank": 374,
+      "rank": 373,
       "score": 0.8,
       "name": "Tom Klay",
       "yearly": 0.5,
@@ -10496,7 +10468,7 @@
       }
     },
     {
-      "rank": 375,
+      "rank": 374,
       "score": 0.8,
       "name": "VAITOR",
       "yearly": 0.5,
@@ -10524,7 +10496,7 @@
       }
     },
     {
-      "rank": 376,
+      "rank": 375,
       "score": 0.8,
       "name": "Whoriskey",
       "yearly": 0.5,
@@ -10552,7 +10524,7 @@
       }
     },
     {
-      "rank": 377,
+      "rank": 376,
       "score": 0.7,
       "name": "If These Trees Could Talk",
       "yearly": 0.47,
@@ -10580,7 +10552,7 @@
       }
     },
     {
-      "rank": 378,
+      "rank": 377,
       "score": 0.7,
       "name": "NOFX",
       "yearly": 0.47,
@@ -10608,7 +10580,7 @@
       }
     },
     {
-      "rank": 379,
+      "rank": 378,
       "score": 0.7,
       "name": "Stiff Little Fingers",
       "yearly": 0.47,
@@ -10636,7 +10608,7 @@
       }
     },
     {
-      "rank": 380,
+      "rank": 379,
       "score": 0.7,
       "name": "Self Esteem",
       "yearly": 0.45,
@@ -10664,19 +10636,47 @@
       }
     },
     {
-      "rank": 381,
+      "rank": 380,
       "score": 0.7,
-      "name": "The Fall",
+      "name": "Masters Of Reality",
       "yearly": 0,
       "yearly_years": 0,
       "alltime": 0,
       "top": 0,
-      "spread": 1.0,
-      "tracks": 6,
-      "followed": false,
+      "spread": 0,
+      "tracks": 1,
+      "followed": true,
       "dedicated": false,
       "favourite": false,
-      "activity": 0.5,
+      "activity": 0.6666666666666666,
+      "top_artists": 0.03,
+      "points": {
+        "alltime": 0,
+        "yearly": 0,
+        "top": 0,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 0.67,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 381,
+      "score": 0.7,
+      "name": "The Church",
+      "yearly": 0,
+      "yearly_years": 0,
+      "alltime": 0,
+      "top": 0,
+      "spread": 3,
+      "tracks": 14,
+      "followed": false,
+      "dedicated": true,
+      "favourite": false,
+      "activity": 1,
       "top_artists": 0.03,
       "points": {
         "alltime": 0,
@@ -12150,6 +12150,62 @@
     {
       "rank": 434,
       "score": 0.4,
+      "name": "Aunt Cynthia's Cabin",
+      "yearly": 0,
+      "yearly_years": 0,
+      "alltime": 0,
+      "top": 0,
+      "spread": 0,
+      "tracks": 1,
+      "followed": false,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0,
+      "top_artists": 0.02,
+      "points": {
+        "alltime": 0,
+        "yearly": 0,
+        "top": 0,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 0.44,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 435,
+      "score": 0.4,
+      "name": "The Fall",
+      "yearly": 0,
+      "yearly_years": 0,
+      "alltime": 0,
+      "top": 0,
+      "spread": 1.0,
+      "tracks": 6,
+      "followed": false,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0.5,
+      "top_artists": 0.02,
+      "points": {
+        "alltime": 0,
+        "yearly": 0,
+        "top": 0,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 0.44,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 436,
+      "score": 0.4,
       "name": "LITE",
       "yearly": 0.28,
       "yearly_years": 2,
@@ -12176,7 +12232,7 @@
       }
     },
     {
-      "rank": 435,
+      "rank": 437,
       "score": 0.4,
       "name": "Sacri Monti",
       "yearly": 0.28,
@@ -12204,7 +12260,7 @@
       }
     },
     {
-      "rank": 436,
+      "rank": 438,
       "score": 0.4,
       "name": "Ah! Kosmos",
       "yearly": 0.25,
@@ -12232,7 +12288,7 @@
       }
     },
     {
-      "rank": 437,
+      "rank": 439,
       "score": 0.4,
       "name": "Amon Tobin",
       "yearly": 0.25,
@@ -12260,7 +12316,7 @@
       }
     },
     {
-      "rank": 438,
+      "rank": 440,
       "score": 0.4,
       "name": "Boy Azooga",
       "yearly": 0.25,
@@ -12288,7 +12344,7 @@
       }
     },
     {
-      "rank": 439,
+      "rank": 441,
       "score": 0.4,
       "name": "Delerium",
       "yearly": 0.25,
@@ -12316,7 +12372,7 @@
       }
     },
     {
-      "rank": 440,
+      "rank": 442,
       "score": 0.4,
       "name": "Erki Pärnoja",
       "yearly": 0.25,
@@ -12344,7 +12400,7 @@
       }
     },
     {
-      "rank": 441,
+      "rank": 443,
       "score": 0.4,
       "name": "Figueroa",
       "yearly": 0.25,
@@ -12372,7 +12428,7 @@
       }
     },
     {
-      "rank": 442,
+      "rank": 444,
       "score": 0.4,
       "name": "Foals",
       "yearly": 0.25,
@@ -12400,7 +12456,7 @@
       }
     },
     {
-      "rank": 443,
+      "rank": 445,
       "score": 0.4,
       "name": "Gareth Emery",
       "yearly": 0.25,
@@ -12428,7 +12484,7 @@
       }
     },
     {
-      "rank": 444,
+      "rank": 446,
       "score": 0.4,
       "name": "Guilty Ghosts",
       "yearly": 0.25,
@@ -12456,7 +12512,7 @@
       }
     },
     {
-      "rank": 445,
+      "rank": 447,
       "score": 0.4,
       "name": "Holographic Field",
       "yearly": 0.25,
@@ -12484,7 +12540,7 @@
       }
     },
     {
-      "rank": 446,
+      "rank": 448,
       "score": 0.4,
       "name": "James Blunt",
       "yearly": 0.25,
@@ -12512,7 +12568,7 @@
       }
     },
     {
-      "rank": 447,
+      "rank": 449,
       "score": 0.4,
       "name": "Kairon; IRSE!",
       "yearly": 0.25,
@@ -12540,7 +12596,7 @@
       }
     },
     {
-      "rank": 448,
+      "rank": 450,
       "score": 0.4,
       "name": "Klangkarussell",
       "yearly": 0.25,
@@ -12568,7 +12624,7 @@
       }
     },
     {
-      "rank": 449,
+      "rank": 451,
       "score": 0.4,
       "name": "KUU",
       "yearly": 0.25,
@@ -12596,7 +12652,7 @@
       }
     },
     {
-      "rank": 450,
+      "rank": 452,
       "score": 0.4,
       "name": "L'Epee",
       "yearly": 0.25,
@@ -12624,7 +12680,7 @@
       }
     },
     {
-      "rank": 451,
+      "rank": 453,
       "score": 0.4,
       "name": "Lost Frequencies",
       "yearly": 0.25,
@@ -12652,7 +12708,7 @@
       }
     },
     {
-      "rank": 452,
+      "rank": 454,
       "score": 0.4,
       "name": "Lostly",
       "yearly": 0.25,
@@ -12680,7 +12736,7 @@
       }
     },
     {
-      "rank": 453,
+      "rank": 455,
       "score": 0.4,
       "name": "Matt Lange",
       "yearly": 0.25,
@@ -12708,7 +12764,7 @@
       }
     },
     {
-      "rank": 454,
+      "rank": 456,
       "score": 0.4,
       "name": "PHILDEL",
       "yearly": 0.25,
@@ -12736,7 +12792,7 @@
       }
     },
     {
-      "rank": 455,
+      "rank": 457,
       "score": 0.4,
       "name": "POLIÇA",
       "yearly": 0.25,
@@ -12764,7 +12820,7 @@
       }
     },
     {
-      "rank": 456,
+      "rank": 458,
       "score": 0.4,
       "name": "Polynation",
       "yearly": 0.25,
@@ -12792,7 +12848,7 @@
       }
     },
     {
-      "rank": 457,
+      "rank": 459,
       "score": 0.4,
       "name": "Sea Oleena",
       "yearly": 0.25,
@@ -12820,7 +12876,7 @@
       }
     },
     {
-      "rank": 458,
+      "rank": 460,
       "score": 0.4,
       "name": "The Breeders",
       "yearly": 0.25,
@@ -12848,7 +12904,7 @@
       }
     },
     {
-      "rank": 459,
+      "rank": 461,
       "score": 0.4,
       "name": "The Budos Band",
       "yearly": 0.25,
@@ -12876,7 +12932,7 @@
       }
     },
     {
-      "rank": 460,
+      "rank": 462,
       "score": 0.4,
       "name": "The Thrillseekers",
       "yearly": 0.25,
@@ -12904,7 +12960,7 @@
       }
     },
     {
-      "rank": 461,
+      "rank": 463,
       "score": 0.4,
       "name": "Torche",
       "yearly": 0.25,
@@ -12932,7 +12988,7 @@
       }
     },
     {
-      "rank": 462,
+      "rank": 464,
       "score": 0.4,
       "name": "Özgür Yılmaz",
       "yearly": 0.25,
@@ -12960,7 +13016,7 @@
       }
     },
     {
-      "rank": 463,
+      "rank": 465,
       "score": 0.3,
       "name": "The Boo Radleys",
       "yearly": 0.22,
@@ -12988,7 +13044,7 @@
       }
     },
     {
-      "rank": 464,
+      "rank": 466,
       "score": 0.3,
       "name": "Brendon Urie",
       "yearly": 0.2,
@@ -13016,7 +13072,7 @@
       }
     },
     {
-      "rank": 465,
+      "rank": 467,
       "score": 0.3,
       "name": "Chuck Wood",
       "yearly": 0.2,
@@ -13044,7 +13100,7 @@
       }
     },
     {
-      "rank": 466,
+      "rank": 468,
       "score": 0.3,
       "name": "Decapitated",
       "yearly": 0.2,
@@ -13072,7 +13128,7 @@
       }
     },
     {
-      "rank": 467,
+      "rank": 469,
       "score": 0.3,
       "name": "Dion",
       "yearly": 0.2,
@@ -13100,7 +13156,7 @@
       }
     },
     {
-      "rank": 468,
+      "rank": 470,
       "score": 0.3,
       "name": "Dropkick Murphys",
       "yearly": 0.2,
@@ -13128,7 +13184,7 @@
       }
     },
     {
-      "rank": 469,
+      "rank": 471,
       "score": 0.3,
       "name": "Firebeatz",
       "yearly": 0.2,
@@ -13156,7 +13212,7 @@
       }
     },
     {
-      "rank": 470,
+      "rank": 472,
       "score": 0.3,
       "name": "Flogging Molly",
       "yearly": 0.2,
@@ -13184,7 +13240,7 @@
       }
     },
     {
-      "rank": 471,
+      "rank": 473,
       "score": 0.3,
       "name": "Four Tops",
       "yearly": 0.2,
@@ -13212,7 +13268,7 @@
       }
     },
     {
-      "rank": 472,
+      "rank": 474,
       "score": 0.3,
       "name": "Herbie Goins & The Night-Timers",
       "yearly": 0.2,
@@ -13240,7 +13296,7 @@
       }
     },
     {
-      "rank": 473,
+      "rank": 475,
       "score": 0.3,
       "name": "Here Lies Man",
       "yearly": 0.2,
@@ -13268,7 +13324,7 @@
       }
     },
     {
-      "rank": 474,
+      "rank": 476,
       "score": 0.3,
       "name": "International Teachers Of Pop",
       "yearly": 0.2,
@@ -13296,7 +13352,7 @@
       }
     },
     {
-      "rank": 475,
+      "rank": 477,
       "score": 0.3,
       "name": "Kings of Leon",
       "yearly": 0.2,
@@ -13324,7 +13380,7 @@
       }
     },
     {
-      "rank": 476,
+      "rank": 478,
       "score": 0.3,
       "name": "Marvin Gaye",
       "yearly": 0.2,
@@ -13352,7 +13408,7 @@
       }
     },
     {
-      "rank": 477,
+      "rank": 479,
       "score": 0.3,
       "name": "Panic! At The Disco",
       "yearly": 0.2,
@@ -13380,7 +13436,7 @@
       }
     },
     {
-      "rank": 478,
+      "rank": 480,
       "score": 0.3,
       "name": "Pia Fraus",
       "yearly": 0.2,
@@ -13408,7 +13464,7 @@
       }
     },
     {
-      "rank": 479,
+      "rank": 481,
       "score": 0.3,
       "name": "Rose Batiste",
       "yearly": 0.2,
@@ -13436,7 +13492,7 @@
       }
     },
     {
-      "rank": 480,
+      "rank": 482,
       "score": 0.3,
       "name": "Shirley Ellis",
       "yearly": 0.2,
@@ -13464,7 +13520,7 @@
       }
     },
     {
-      "rank": 481,
+      "rank": 483,
       "score": 0.3,
       "name": "Sleep",
       "yearly": 0.2,
@@ -13492,7 +13548,7 @@
       }
     },
     {
-      "rank": 482,
+      "rank": 484,
       "score": 0.3,
       "name": "Soulwax",
       "yearly": 0.2,
@@ -13520,7 +13576,7 @@
       }
     },
     {
-      "rank": 483,
+      "rank": 485,
       "score": 0.3,
       "name": "Tammi Terrell",
       "yearly": 0.2,
@@ -13548,7 +13604,7 @@
       }
     },
     {
-      "rank": 484,
+      "rank": 486,
       "score": 0.3,
       "name": "The Capitols",
       "yearly": 0.2,
@@ -13576,7 +13632,7 @@
       }
     },
     {
-      "rank": 485,
+      "rank": 487,
       "score": 0.3,
       "name": "The Everly Brothers",
       "yearly": 0.2,
@@ -13604,7 +13660,7 @@
       }
     },
     {
-      "rank": 486,
+      "rank": 488,
       "score": 0.3,
       "name": "The Flirtations",
       "yearly": 0.2,
@@ -13632,7 +13688,7 @@
       }
     },
     {
-      "rank": 487,
+      "rank": 489,
       "score": 0.3,
       "name": "The Jam",
       "yearly": 0.2,
@@ -13660,7 +13716,7 @@
       }
     },
     {
-      "rank": 488,
+      "rank": 490,
       "score": 0.3,
       "name": "The Observers",
       "yearly": 0.2,
@@ -13688,7 +13744,7 @@
       }
     },
     {
-      "rank": 489,
+      "rank": 491,
       "score": 0.3,
       "name": "The Supremes",
       "yearly": 0.2,
@@ -13716,7 +13772,7 @@
       }
     },
     {
-      "rank": 490,
+      "rank": 492,
       "score": 0.3,
       "name": "Tiësto",
       "yearly": 0.2,
@@ -13744,7 +13800,7 @@
       }
     },
     {
-      "rank": 491,
+      "rank": 493,
       "score": 0.3,
       "name": "Ty Segall",
       "yearly": 0.2,
@@ -13772,7 +13828,7 @@
       }
     },
     {
-      "rank": 492,
+      "rank": 494,
       "score": 0.2,
       "name": "1000mods",
       "yearly": 0.16,
@@ -13800,7 +13856,7 @@
       }
     },
     {
-      "rank": 493,
+      "rank": 495,
       "score": 0.2,
       "name": "Aiming for Enrike",
       "yearly": 0.16,
@@ -13828,7 +13884,7 @@
       }
     },
     {
-      "rank": 494,
+      "rank": 496,
       "score": 0.2,
       "name": "Bent",
       "yearly": 0.16,
@@ -13856,7 +13912,7 @@
       }
     },
     {
-      "rank": 495,
+      "rank": 497,
       "score": 0.2,
       "name": "Brontide",
       "yearly": 0.16,
@@ -13884,7 +13940,7 @@
       }
     },
     {
-      "rank": 496,
+      "rank": 498,
       "score": 0.2,
       "name": "Endorphin",
       "yearly": 0.16,
@@ -13912,7 +13968,7 @@
       }
     },
     {
-      "rank": 497,
+      "rank": 499,
       "score": 0.2,
       "name": "Jakub Zytecki",
       "yearly": 0.16,
@@ -13940,7 +13996,7 @@
       }
     },
     {
-      "rank": 498,
+      "rank": 500,
       "score": 0.2,
       "name": "Jordi Ruiz",
       "yearly": 0.16,
@@ -13968,7 +14024,7 @@
       }
     },
     {
-      "rank": 499,
+      "rank": 501,
       "score": 0.2,
       "name": "Leech",
       "yearly": 0.16,
@@ -13996,7 +14052,7 @@
       }
     },
     {
-      "rank": 500,
+      "rank": 502,
       "score": 0.2,
       "name": "LIGHTS OUT ASIA",
       "yearly": 0.16,
@@ -14024,7 +14080,7 @@
       }
     },
     {
-      "rank": 501,
+      "rank": 503,
       "score": 0.2,
       "name": "My Sleeping Karma",
       "yearly": 0.16,
@@ -14052,7 +14108,7 @@
       }
     },
     {
-      "rank": 502,
+      "rank": 504,
       "score": 0.2,
       "name": "Pierre Pienaar",
       "yearly": 0.16,
@@ -14080,7 +14136,7 @@
       }
     },
     {
-      "rank": 503,
+      "rank": 505,
       "score": 0.2,
       "name": "Red Snapper",
       "yearly": 0.16,
@@ -14108,7 +14164,7 @@
       }
     },
     {
-      "rank": 504,
+      "rank": 506,
       "score": 0.2,
       "name": "The Exorcist GBG",
       "yearly": 0.16,
@@ -14136,7 +14192,7 @@
       }
     },
     {
-      "rank": 505,
+      "rank": 507,
       "score": 0.2,
       "name": "The Kilimanjaro Darkjazz Ensemble",
       "yearly": 0.16,
@@ -14164,7 +14220,7 @@
       }
     },
     {
-      "rank": 506,
+      "rank": 508,
       "score": 0.2,
       "name": "Yuri Gagarin (SWE)",
       "yearly": 0.16,
@@ -14192,9 +14248,9 @@
       }
     },
     {
-      "rank": 507,
+      "rank": 509,
       "score": 0.2,
-      "name": "Motorcycle",
+      "name": "Black Label Society",
       "yearly": 0,
       "yearly_years": 0,
       "alltime": 0,
@@ -14220,7 +14276,7 @@
       }
     },
     {
-      "rank": 508,
+      "rank": 510,
       "score": 0.2,
       "name": "A Place To Bury Strangers",
       "yearly": 0.13,
@@ -14248,7 +14304,7 @@
       }
     },
     {
-      "rank": 509,
+      "rank": 511,
       "score": 0.2,
       "name": "Black Lace",
       "yearly": 0.13,
@@ -14276,7 +14332,7 @@
       }
     },
     {
-      "rank": 510,
+      "rank": 512,
       "score": 0.2,
       "name": "Callie Hernandez",
       "yearly": 0.13,
@@ -14304,7 +14360,7 @@
       }
     },
     {
-      "rank": 511,
+      "rank": 513,
       "score": 0.2,
       "name": "Emma Stone",
       "yearly": 0.13,
@@ -14332,7 +14388,7 @@
       }
     },
     {
-      "rank": 512,
+      "rank": 514,
       "score": 0.2,
       "name": "Handsome Young Strangers",
       "yearly": 0.13,
@@ -14360,7 +14416,7 @@
       }
     },
     {
-      "rank": 513,
+      "rank": 515,
       "score": 0.2,
       "name": "Jessica Rothe",
       "yearly": 0.13,
@@ -14388,7 +14444,7 @@
       }
     },
     {
-      "rank": 514,
+      "rank": 516,
       "score": 0.2,
       "name": "Kid Canaveral",
       "yearly": 0.13,
@@ -14416,7 +14472,7 @@
       }
     },
     {
-      "rank": 515,
+      "rank": 517,
       "score": 0.2,
       "name": "La La Land Cast",
       "yearly": 0.13,
@@ -14444,7 +14500,7 @@
       }
     },
     {
-      "rank": 516,
+      "rank": 518,
       "score": 0.2,
       "name": "Ryan Gosling",
       "yearly": 0.13,
@@ -14472,7 +14528,7 @@
       }
     },
     {
-      "rank": 517,
+      "rank": 519,
       "score": 0.2,
       "name": "Sonoya Mizuno",
       "yearly": 0.13,
@@ -14500,7 +14556,7 @@
       }
     },
     {
-      "rank": 518,
+      "rank": 520,
       "score": 0.2,
       "name": "The Cryin Shames",
       "yearly": 0.13,
@@ -14528,7 +14584,7 @@
       }
     },
     {
-      "rank": 519,
+      "rank": 521,
       "score": 0.2,
       "name": "The Go-Betweens",
       "yearly": 0.13,
@@ -14556,7 +14612,7 @@
       }
     },
     {
-      "rank": 520,
+      "rank": 522,
       "score": 0.2,
       "name": "Tulla Céilí Band",
       "yearly": 0.13,
@@ -14584,7 +14640,7 @@
       }
     },
     {
-      "rank": 521,
+      "rank": 523,
       "score": 0.2,
       "name": "Adele",
       "yearly": 0.1,
@@ -14612,7 +14668,7 @@
       }
     },
     {
-      "rank": 522,
+      "rank": 524,
       "score": 0.2,
       "name": "Christy Moore",
       "yearly": 0.1,
@@ -14640,7 +14696,7 @@
       }
     },
     {
-      "rank": 523,
+      "rank": 525,
       "score": 0.2,
       "name": "Collapse Under The Empire",
       "yearly": 0.1,
@@ -14668,7 +14724,7 @@
       }
     },
     {
-      "rank": 524,
+      "rank": 526,
       "score": 0.2,
       "name": "Damn the Weather",
       "yearly": 0.1,
@@ -14696,7 +14752,7 @@
       }
     },
     {
-      "rank": 525,
+      "rank": 527,
       "score": 0.2,
       "name": "Danny Doyle",
       "yearly": 0.1,
@@ -14724,7 +14780,7 @@
       }
     },
     {
-      "rank": 526,
+      "rank": 528,
       "score": 0.2,
       "name": "Duane Eddy",
       "yearly": 0.1,
@@ -14752,7 +14808,7 @@
       }
     },
     {
-      "rank": 527,
+      "rank": 529,
       "score": 0.2,
       "name": "Jake Bugg",
       "yearly": 0.1,
@@ -14780,7 +14836,7 @@
       }
     },
     {
-      "rank": 528,
+      "rank": 530,
       "score": 0.2,
       "name": "James Bay",
       "yearly": 0.1,
@@ -14808,7 +14864,7 @@
       }
     },
     {
-      "rank": 529,
+      "rank": 531,
       "score": 0.2,
       "name": "Johnny Cash",
       "yearly": 0.1,
@@ -14836,7 +14892,7 @@
       }
     },
     {
-      "rank": 530,
+      "rank": 532,
       "score": 0.2,
       "name": "Keaton Henson",
       "yearly": 0.1,
@@ -14864,7 +14920,7 @@
       }
     },
     {
-      "rank": 531,
+      "rank": 533,
       "score": 0.2,
       "name": "Moya Brennan",
       "yearly": 0.1,
@@ -14892,7 +14948,7 @@
       }
     },
     {
-      "rank": 532,
+      "rank": 534,
       "score": 0.2,
       "name": "Mr. Irish Bastard",
       "yearly": 0.1,
@@ -14920,7 +14976,7 @@
       }
     },
     {
-      "rank": 533,
+      "rank": 535,
       "score": 0.2,
       "name": "Mumford & Sons",
       "yearly": 0.1,
@@ -14948,7 +15004,7 @@
       }
     },
     {
-      "rank": 534,
+      "rank": 536,
       "score": 0.2,
       "name": "Of Monsters and Men",
       "yearly": 0.1,
@@ -14976,7 +15032,7 @@
       }
     },
     {
-      "rank": 535,
+      "rank": 537,
       "score": 0.2,
       "name": "Planxty",
       "yearly": 0.1,
@@ -15004,7 +15060,7 @@
       }
     },
     {
-      "rank": 536,
+      "rank": 538,
       "score": 0.2,
       "name": "Shamróg",
       "yearly": 0.1,
@@ -15032,7 +15088,7 @@
       }
     },
     {
-      "rank": 537,
+      "rank": 539,
       "score": 0.2,
       "name": "Sleep D",
       "yearly": 0.1,
@@ -15060,7 +15116,7 @@
       }
     },
     {
-      "rank": 538,
+      "rank": 540,
       "score": 0.2,
       "name": "Steve Earle",
       "yearly": 0.1,
@@ -15088,7 +15144,7 @@
       }
     },
     {
-      "rank": 539,
+      "rank": 541,
       "score": 0.2,
       "name": "The Fenians",
       "yearly": 0.1,
@@ -15116,7 +15172,7 @@
       }
     },
     {
-      "rank": 540,
+      "rank": 542,
       "score": 0.2,
       "name": "The Field Mice",
       "yearly": 0.1,
@@ -15144,7 +15200,7 @@
       }
     },
     {
-      "rank": 541,
+      "rank": 543,
       "score": 0.2,
       "name": "The Mahones",
       "yearly": 0.1,
@@ -15172,7 +15228,7 @@
       }
     },
     {
-      "rank": 542,
+      "rank": 544,
       "score": 0.2,
       "name": "The Smashing Pumpkins",
       "yearly": 0.1,
@@ -15200,7 +15256,7 @@
       }
     },
     {
-      "rank": 543,
+      "rank": 545,
       "score": 0.2,
       "name": "The Spirited Lads",
       "yearly": 0.1,
@@ -15228,7 +15284,7 @@
       }
     },
     {
-      "rank": 544,
+      "rank": 546,
       "score": 0.2,
       "name": "Twenty One Pilots",
       "yearly": 0.1,
@@ -15256,7 +15312,7 @@
       }
     },
     {
-      "rank": 545,
+      "rank": 547,
       "score": 0.2,
       "name": "Vincey",
       "yearly": 0.1,
@@ -15284,7 +15340,7 @@
       }
     },
     {
-      "rank": 546,
+      "rank": 548,
       "score": 0.2,
       "name": "Wolfstone",
       "yearly": 0.1,
@@ -15312,7 +15368,7 @@
       }
     },
     {
-      "rank": 547,
+      "rank": 549,
       "score": 0,
       "name": "Adam Hurt",
       "yearly": 0,
@@ -15340,7 +15396,7 @@
       }
     },
     {
-      "rank": 548,
+      "rank": 550,
       "score": 0,
       "name": "Adebisi Shank",
       "yearly": 0,
@@ -15368,7 +15424,7 @@
       }
     },
     {
-      "rank": 549,
+      "rank": 551,
       "score": 0,
       "name": "Ahkmed",
       "yearly": 0,
@@ -15396,7 +15452,7 @@
       }
     },
     {
-      "rank": 550,
+      "rank": 552,
       "score": 0,
       "name": "Airbag",
       "yearly": 0,
@@ -15424,7 +15480,7 @@
       }
     },
     {
-      "rank": 551,
+      "rank": 553,
       "score": 0,
       "name": "All India Radio",
       "yearly": 0,
@@ -15452,7 +15508,7 @@
       }
     },
     {
-      "rank": 552,
+      "rank": 554,
       "score": 0,
       "name": "Andreya Casablanca",
       "yearly": 0,
@@ -15480,7 +15536,7 @@
       }
     },
     {
-      "rank": 553,
+      "rank": 555,
       "score": 0,
       "name": "André Sobota",
       "yearly": 0,
@@ -15508,7 +15564,7 @@
       }
     },
     {
-      "rank": 554,
+      "rank": 556,
       "score": 0,
       "name": "Antenna",
       "yearly": 0,
@@ -15536,7 +15592,7 @@
       }
     },
     {
-      "rank": 555,
+      "rank": 557,
       "score": 0,
       "name": "Aphex Twin",
       "yearly": 0,
@@ -15564,7 +15620,7 @@
       }
     },
     {
-      "rank": 556,
+      "rank": 558,
       "score": 0,
       "name": "Arrowhead",
       "yearly": 0,
@@ -15592,7 +15648,7 @@
       }
     },
     {
-      "rank": 557,
+      "rank": 559,
       "score": 0,
       "name": "Asa 808",
       "yearly": 0,
@@ -15620,7 +15676,7 @@
       }
     },
     {
-      "rank": 558,
+      "rank": 560,
       "score": 0,
       "name": "Bear In Heaven",
       "yearly": 0,
@@ -15648,7 +15704,7 @@
       }
     },
     {
-      "rank": 559,
+      "rank": 561,
       "score": 0,
       "name": "Bill Evans",
       "yearly": 0,
@@ -15676,7 +15732,7 @@
       }
     },
     {
-      "rank": 560,
+      "rank": 562,
       "score": 0,
       "name": "Björk",
       "yearly": 0,
@@ -15704,7 +15760,7 @@
       }
     },
     {
-      "rank": 561,
+      "rank": 563,
       "score": 0,
       "name": "Black Market Karma",
       "yearly": 0,
@@ -15732,7 +15788,7 @@
       }
     },
     {
-      "rank": 562,
+      "rank": 564,
       "score": 0,
       "name": "Black Mountain",
       "yearly": 0,
@@ -15760,7 +15816,7 @@
       }
     },
     {
-      "rank": 563,
+      "rank": 565,
       "score": 0,
       "name": "Black Rebel Motorcycle Club",
       "yearly": 0,
@@ -15788,7 +15844,7 @@
       }
     },
     {
-      "rank": 564,
+      "rank": 566,
       "score": 0,
       "name": "Brown Sabbath",
       "yearly": 0,
@@ -15816,7 +15872,7 @@
       }
     },
     {
-      "rank": 565,
+      "rank": 567,
       "score": 0,
       "name": "Brown Spirits",
       "yearly": 0,
@@ -15844,7 +15900,7 @@
       }
     },
     {
-      "rank": 566,
+      "rank": 568,
       "score": 0,
       "name": "BT",
       "yearly": 0,
@@ -15872,7 +15928,7 @@
       }
     },
     {
-      "rank": 567,
+      "rank": 569,
       "score": 0,
       "name": "Cannonball Adderley",
       "yearly": 0,
@@ -15900,7 +15956,7 @@
       }
     },
     {
-      "rank": 568,
+      "rank": 570,
       "score": 0,
       "name": "Carbon Based Lifeforms",
       "yearly": 0,
@@ -15928,7 +15984,7 @@
       }
     },
     {
-      "rank": 569,
+      "rank": 571,
       "score": 0,
       "name": "Caribou",
       "yearly": 0,
@@ -15956,7 +16012,7 @@
       }
     },
     {
-      "rank": 570,
+      "rank": 572,
       "score": 0,
       "name": "Caspian",
       "yearly": 0,
@@ -15984,7 +16040,7 @@
       }
     },
     {
-      "rank": 571,
+      "rank": 573,
       "score": 0,
       "name": "Chain",
       "yearly": 0,
@@ -16012,7 +16068,7 @@
       }
     },
     {
-      "rank": 572,
+      "rank": 574,
       "score": 0,
       "name": "Chartreuse",
       "yearly": 0,
@@ -16040,7 +16096,7 @@
       }
     },
     {
-      "rank": 573,
+      "rank": 575,
       "score": 0,
       "name": "Chris Lake",
       "yearly": 0,
@@ -16068,7 +16124,7 @@
       }
     },
     {
-      "rank": 574,
+      "rank": 576,
       "score": 0,
       "name": "Christian Gabel",
       "yearly": 0,
@@ -16096,7 +16152,7 @@
       }
     },
     {
-      "rank": 575,
+      "rank": 577,
       "score": 0,
       "name": "Chromatics",
       "yearly": 0,
@@ -16124,7 +16180,7 @@
       }
     },
     {
-      "rank": 576,
+      "rank": 578,
       "score": 0,
       "name": "Cinnamon Chasers",
       "yearly": 0,
@@ -16152,7 +16208,7 @@
       }
     },
     {
-      "rank": 577,
+      "rank": 579,
       "score": 0,
       "name": "Cloudkicker",
       "yearly": 0,
@@ -16180,7 +16236,7 @@
       }
     },
     {
-      "rank": 578,
+      "rank": 580,
       "score": 0,
       "name": "Coroner",
       "yearly": 0,
@@ -16208,7 +16264,7 @@
       }
     },
     {
-      "rank": 579,
+      "rank": 581,
       "score": 0,
       "name": "Cubicolor",
       "yearly": 0,
@@ -16236,7 +16292,7 @@
       }
     },
     {
-      "rank": 580,
+      "rank": 582,
       "score": 0,
       "name": "Cut Copy",
       "yearly": 0,
@@ -16264,7 +16320,7 @@
       }
     },
     {
-      "rank": 581,
+      "rank": 583,
       "score": 0,
       "name": "DAEDE",
       "yearly": 0,
@@ -16292,7 +16348,7 @@
       }
     },
     {
-      "rank": 582,
+      "rank": 584,
       "score": 0,
       "name": "Dans Dans",
       "yearly": 0,
@@ -16320,7 +16376,7 @@
       }
     },
     {
-      "rank": 583,
+      "rank": 585,
       "score": 0,
       "name": "Dappled Cities",
       "yearly": 0,
@@ -16348,7 +16404,7 @@
       }
     },
     {
-      "rank": 584,
+      "rank": 586,
       "score": 0,
       "name": "Darksoft",
       "yearly": 0,
@@ -16376,7 +16432,7 @@
       }
     },
     {
-      "rank": 585,
+      "rank": 587,
       "score": 0,
       "name": "Daturah",
       "yearly": 0,
@@ -16404,7 +16460,7 @@
       }
     },
     {
-      "rank": 586,
+      "rank": 588,
       "score": 0,
       "name": "Dead Kennedys",
       "yearly": 0,
@@ -16432,7 +16488,7 @@
       }
     },
     {
-      "rank": 587,
+      "rank": 589,
       "score": 0,
       "name": "Death From Above 1979",
       "yearly": 0,
@@ -16460,7 +16516,7 @@
       }
     },
     {
-      "rank": 588,
+      "rank": 590,
       "score": 0,
       "name": "Death In Vegas",
       "yearly": 0,
@@ -16488,7 +16544,7 @@
       }
     },
     {
-      "rank": 589,
+      "rank": 591,
       "score": 0,
       "name": "Deerhunter",
       "yearly": 0,
@@ -16516,7 +16572,7 @@
       }
     },
     {
-      "rank": 590,
+      "rank": 592,
       "score": 0,
       "name": "Digitalism",
       "yearly": 0,
@@ -16544,7 +16600,7 @@
       }
     },
     {
-      "rank": 591,
+      "rank": 593,
       "score": 0,
       "name": "Doctor Smoke",
       "yearly": 0,
@@ -16572,7 +16628,7 @@
       }
     },
     {
-      "rank": 592,
+      "rank": 594,
       "score": 0,
       "name": "Dom Dolla",
       "yearly": 0,
@@ -16600,7 +16656,7 @@
       }
     },
     {
-      "rank": 593,
+      "rank": 595,
       "score": 0,
       "name": "Editors",
       "yearly": 0,
@@ -16628,7 +16684,7 @@
       }
     },
     {
-      "rank": 594,
+      "rank": 596,
       "score": 0,
       "name": "Einmusik",
       "yearly": 0,
@@ -16656,7 +16712,7 @@
       }
     },
     {
-      "rank": 595,
+      "rank": 597,
       "score": 0,
       "name": "El Ten Eleven",
       "yearly": 0,
@@ -16684,7 +16740,7 @@
       }
     },
     {
-      "rank": 596,
+      "rank": 598,
       "score": 0,
       "name": "Elbow",
       "yearly": 0,
@@ -16712,7 +16768,7 @@
       }
     },
     {
-      "rank": 597,
+      "rank": 599,
       "score": 0,
       "name": "Electronic",
       "yearly": 0,
@@ -16740,7 +16796,7 @@
       }
     },
     {
-      "rank": 598,
+      "rank": 600,
       "score": 0,
       "name": "Eli & Fur",
       "yearly": 0,
@@ -16768,7 +16824,7 @@
       }
     },
     {
-      "rank": 599,
+      "rank": 601,
       "score": 0,
       "name": "Elmore James",
       "yearly": 0,
@@ -16796,7 +16852,7 @@
       }
     },
     {
-      "rank": 600,
+      "rank": 602,
       "score": 0,
       "name": "Endless Boogie",
       "yearly": 0,
@@ -16824,7 +16880,7 @@
       }
     },
     {
-      "rank": 601,
+      "rank": 603,
       "score": 0,
       "name": "English Teacher",
       "yearly": 0,
@@ -16852,7 +16908,7 @@
       }
     },
     {
-      "rank": 602,
+      "rank": 604,
       "score": 0,
       "name": "Enoch Rawk",
       "yearly": 0,
@@ -16880,7 +16936,7 @@
       }
     },
     {
-      "rank": 603,
+      "rank": 605,
       "score": 0,
       "name": "Erol Alkan",
       "yearly": 0,
@@ -16908,7 +16964,7 @@
       }
     },
     {
-      "rank": 604,
+      "rank": 606,
       "score": 0,
       "name": "Fat Sushi",
       "yearly": 0,
@@ -16936,7 +16992,7 @@
       }
     },
     {
-      "rank": 605,
+      "rank": 607,
       "score": 0,
       "name": "FEWS",
       "yearly": 0,
@@ -16964,7 +17020,35 @@
       }
     },
     {
-      "rank": 606,
+      "rank": 608,
+      "score": 0,
+      "name": "Fiona Apple",
+      "yearly": 0,
+      "yearly_years": 0,
+      "alltime": 0,
+      "top": 0,
+      "spread": 1.0,
+      "tracks": 5,
+      "followed": false,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0.16666666666666666,
+      "top_artists": 0,
+      "points": {
+        "alltime": 0,
+        "yearly": 0,
+        "top": 0,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 0,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 609,
       "score": 0,
       "name": "Firefriend",
       "yearly": 0,
@@ -16992,7 +17076,7 @@
       }
     },
     {
-      "rank": 607,
+      "rank": 610,
       "score": 0,
       "name": "Floating Points",
       "yearly": 0,
@@ -17020,7 +17104,7 @@
       }
     },
     {
-      "rank": 608,
+      "rank": 611,
       "score": 0,
       "name": "Fomies",
       "yearly": 0,
@@ -17048,7 +17132,7 @@
       }
     },
     {
-      "rank": 609,
+      "rank": 612,
       "score": 0,
       "name": "Freedom Hawk",
       "yearly": 0,
@@ -17076,7 +17160,7 @@
       }
     },
     {
-      "rank": 610,
+      "rank": 613,
       "score": 0,
       "name": "Full Fathom 5",
       "yearly": 0,
@@ -17104,7 +17188,7 @@
       }
     },
     {
-      "rank": 611,
+      "rank": 614,
       "score": 0,
       "name": "Future Islands",
       "yearly": 0,
@@ -17132,7 +17216,7 @@
       }
     },
     {
-      "rank": 612,
+      "rank": 615,
       "score": 0,
       "name": "Gang of Youths",
       "yearly": 0,
@@ -17160,7 +17244,7 @@
       }
     },
     {
-      "rank": 613,
+      "rank": 616,
       "score": 0,
       "name": "Gary Numan",
       "yearly": 0,
@@ -17188,7 +17272,7 @@
       }
     },
     {
-      "rank": 614,
+      "rank": 617,
       "score": 0,
       "name": "Gaz Coombes",
       "yearly": 0,
@@ -17216,7 +17300,7 @@
       }
     },
     {
-      "rank": 615,
+      "rank": 618,
       "score": 0,
       "name": "Gilligan Moss",
       "yearly": 0,
@@ -17244,7 +17328,7 @@
       }
     },
     {
-      "rank": 616,
+      "rank": 619,
       "score": 0,
       "name": "Giorgia Angiuli",
       "yearly": 0,
@@ -17272,7 +17356,7 @@
       }
     },
     {
-      "rank": 617,
+      "rank": 620,
       "score": 0,
       "name": "Glasgow Coma Scale",
       "yearly": 0,
@@ -17300,7 +17384,7 @@
       }
     },
     {
-      "rank": 618,
+      "rank": 621,
       "score": 0,
       "name": "GoGo Penguin",
       "yearly": 0,
@@ -17328,7 +17412,7 @@
       }
     },
     {
-      "rank": 619,
+      "rank": 622,
       "score": 0,
       "name": "Golden Bug",
       "yearly": 0,
@@ -17356,7 +17440,7 @@
       }
     },
     {
-      "rank": 620,
+      "rank": 623,
       "score": 0,
       "name": "Gorgon City",
       "yearly": 0,
@@ -17384,7 +17468,7 @@
       }
     },
     {
-      "rank": 621,
+      "rank": 624,
       "score": 0,
       "name": "Gotye",
       "yearly": 0,
@@ -17412,7 +17496,7 @@
       }
     },
     {
-      "rank": 622,
+      "rank": 625,
       "score": 0,
       "name": "Grails",
       "yearly": 0,
@@ -17440,7 +17524,7 @@
       }
     },
     {
-      "rank": 623,
+      "rank": 626,
       "score": 0,
       "name": "Gretel",
       "yearly": 0,
@@ -17468,7 +17552,7 @@
       }
     },
     {
-      "rank": 624,
+      "rank": 627,
       "score": 0,
       "name": "Haley Bonar",
       "yearly": 0,
@@ -17496,7 +17580,7 @@
       }
     },
     {
-      "rank": 625,
+      "rank": 628,
       "score": 0,
       "name": "Henry Saiz",
       "yearly": 0,
@@ -17524,7 +17608,7 @@
       }
     },
     {
-      "rank": 626,
+      "rank": 629,
       "score": 0,
       "name": "Hidden Orchestra",
       "yearly": 0,
@@ -17552,7 +17636,7 @@
       }
     },
     {
-      "rank": 627,
+      "rank": 630,
       "score": 0,
       "name": "High On Fire",
       "yearly": 0,
@@ -17580,7 +17664,7 @@
       }
     },
     {
-      "rank": 628,
+      "rank": 631,
       "score": 0,
       "name": "Human Bell",
       "yearly": 0,
@@ -17608,7 +17692,7 @@
       }
     },
     {
-      "rank": 629,
+      "rank": 632,
       "score": 0,
       "name": "Hybrid",
       "yearly": 0,
@@ -17636,7 +17720,7 @@
       }
     },
     {
-      "rank": 630,
+      "rank": 633,
       "score": 0,
       "name": "I Am Waiting for You Last Summer",
       "yearly": 0,
@@ -17664,7 +17748,7 @@
       }
     },
     {
-      "rank": 631,
+      "rank": 634,
       "score": 0,
       "name": "Ian Brown",
       "yearly": 0,
@@ -17692,7 +17776,7 @@
       }
     },
     {
-      "rank": 632,
+      "rank": 635,
       "score": 0,
       "name": "Ida Engberg",
       "yearly": 0,
@@ -17720,7 +17804,7 @@
       }
     },
     {
-      "rank": 633,
+      "rank": 636,
       "score": 0,
       "name": "Incredible Bongo Band",
       "yearly": 0,
@@ -17748,7 +17832,7 @@
       }
     },
     {
-      "rank": 634,
+      "rank": 637,
       "score": 0,
       "name": "Interpol",
       "yearly": 0,
@@ -17776,7 +17860,7 @@
       }
     },
     {
-      "rank": 635,
+      "rank": 638,
       "score": 0,
       "name": "Iron Maiden",
       "yearly": 0,
@@ -17804,7 +17888,7 @@
       }
     },
     {
-      "rank": 636,
+      "rank": 639,
       "score": 0,
       "name": "Ishmael Ensemble",
       "yearly": 0,
@@ -17832,7 +17916,7 @@
       }
     },
     {
-      "rank": 637,
+      "rank": 640,
       "score": 0,
       "name": "James Norbert Ivanyi",
       "yearly": 0,
@@ -17860,7 +17944,7 @@
       }
     },
     {
-      "rank": 638,
+      "rank": 641,
       "score": 0,
       "name": "Japanese Television",
       "yearly": 0,
@@ -17888,7 +17972,7 @@
       }
     },
     {
-      "rank": 639,
+      "rank": 642,
       "score": 0,
       "name": "John Coltrane",
       "yearly": 0,
@@ -17916,7 +18000,7 @@
       }
     },
     {
-      "rank": 640,
+      "rank": 643,
       "score": 0,
       "name": "John Lee Hooker",
       "yearly": 0,
@@ -17944,7 +18028,7 @@
       }
     },
     {
-      "rank": 641,
+      "rank": 644,
       "score": 0,
       "name": "Johnny Marr",
       "yearly": 0,
@@ -17972,7 +18056,7 @@
       }
     },
     {
-      "rank": 642,
+      "rank": 645,
       "score": 0,
       "name": "Jon Gurd",
       "yearly": 0,
@@ -18000,7 +18084,7 @@
       }
     },
     {
-      "rank": 643,
+      "rank": 646,
       "score": 0,
       "name": "Jon Kennedy",
       "yearly": 0,
@@ -18028,7 +18112,7 @@
       }
     },
     {
-      "rank": 644,
+      "rank": 647,
       "score": 0,
       "name": "Josef Peters",
       "yearly": 0,
@@ -18056,7 +18140,7 @@
       }
     },
     {
-      "rank": 645,
+      "rank": 648,
       "score": 0,
       "name": "Josefin Öhrn + The Liberation",
       "yearly": 0,
@@ -18084,7 +18168,7 @@
       }
     },
     {
-      "rank": 646,
+      "rank": 649,
       "score": 0,
       "name": "Jules Buckley",
       "yearly": 0,
@@ -18112,7 +18196,7 @@
       }
     },
     {
-      "rank": 647,
+      "rank": 650,
       "score": 0,
       "name": "Julien Bracht",
       "yearly": 0,
@@ -18140,7 +18224,7 @@
       }
     },
     {
-      "rank": 648,
+      "rank": 651,
       "score": 0,
       "name": "Kal-El",
       "yearly": 0,
@@ -18168,7 +18252,7 @@
       }
     },
     {
-      "rank": 649,
+      "rank": 652,
       "score": 0,
       "name": "Khruangbin",
       "yearly": 0,
@@ -18196,7 +18280,7 @@
       }
     },
     {
-      "rank": 650,
+      "rank": 653,
       "score": 0,
       "name": "King Gizzard & The Lizard Wizard",
       "yearly": 0,
@@ -18224,7 +18308,7 @@
       }
     },
     {
-      "rank": 651,
+      "rank": 654,
       "score": 0,
       "name": "King Tubby",
       "yearly": 0,
@@ -18252,7 +18336,7 @@
       }
     },
     {
-      "rank": 652,
+      "rank": 655,
       "score": 0,
       "name": "Kite",
       "yearly": 0,
@@ -18280,7 +18364,7 @@
       }
     },
     {
-      "rank": 653,
+      "rank": 656,
       "score": 0,
       "name": "Kudus",
       "yearly": 0,
@@ -18308,7 +18392,7 @@
       }
     },
     {
-      "rank": 654,
+      "rank": 657,
       "score": 0,
       "name": "Le Matos",
       "yearly": 0,
@@ -18336,35 +18420,7 @@
       }
     },
     {
-      "rank": 655,
-      "score": 0,
-      "name": "Leftfield",
-      "yearly": 0,
-      "yearly_years": 0,
-      "alltime": 0,
-      "top": 0,
-      "spread": 2,
-      "tracks": 10,
-      "followed": false,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 0.08333333333333333,
-      "top_artists": 0,
-      "points": {
-        "alltime": 0,
-        "yearly": 0,
-        "top": 0,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 0,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 656,
+      "rank": 658,
       "score": 0,
       "name": "Lindstrøm",
       "yearly": 0,
@@ -18392,7 +18448,7 @@
       }
     },
     {
-      "rank": 657,
+      "rank": 659,
       "score": 0,
       "name": "Little Barrie",
       "yearly": 0,
@@ -18420,7 +18476,7 @@
       }
     },
     {
-      "rank": 658,
+      "rank": 660,
       "score": 0,
       "name": "Lou Reed",
       "yearly": 0,
@@ -18448,7 +18504,7 @@
       }
     },
     {
-      "rank": 659,
+      "rank": 661,
       "score": 0,
       "name": "Louis Tillett",
       "yearly": 0,
@@ -18476,7 +18532,7 @@
       }
     },
     {
-      "rank": 660,
+      "rank": 662,
       "score": 0,
       "name": "Love and Rockets",
       "yearly": 0,
@@ -18504,7 +18560,7 @@
       }
     },
     {
-      "rank": 661,
+      "rank": 663,
       "score": 0,
       "name": "Lowrider",
       "yearly": 0,
@@ -18532,7 +18588,7 @@
       }
     },
     {
-      "rank": 662,
+      "rank": 664,
       "score": 0,
       "name": "Lunatic Soul",
       "yearly": 0,
@@ -18560,7 +18616,7 @@
       }
     },
     {
-      "rank": 663,
+      "rank": 665,
       "score": 0,
       "name": "Lycii",
       "yearly": 0,
@@ -18588,7 +18644,7 @@
       }
     },
     {
-      "rank": 664,
+      "rank": 666,
       "score": 0,
       "name": "Maa ilmasta",
       "yearly": 0,
@@ -18616,7 +18672,7 @@
       }
     },
     {
-      "rank": 665,
+      "rank": 667,
       "score": 0,
       "name": "Macadam Crocodile",
       "yearly": 0,
@@ -18644,7 +18700,7 @@
       }
     },
     {
-      "rank": 666,
+      "rank": 668,
       "score": 0,
       "name": "Maceo Plex",
       "yearly": 0,
@@ -18656,7 +18712,7 @@
       "followed": false,
       "dedicated": false,
       "favourite": false,
-      "activity": 0.9166666666666667,
+      "activity": 0.4166666666666667,
       "top_artists": 0,
       "points": {
         "alltime": 0,
@@ -18672,7 +18728,7 @@
       }
     },
     {
-      "rank": 667,
+      "rank": 669,
       "score": 0,
       "name": "Mara Balls",
       "yearly": 0,
@@ -18700,7 +18756,7 @@
       }
     },
     {
-      "rank": 668,
+      "rank": 670,
       "score": 0,
       "name": "Mark Lanegan",
       "yearly": 0,
@@ -18728,7 +18784,7 @@
       }
     },
     {
-      "rank": 669,
+      "rank": 671,
       "score": 0,
       "name": "Mars in Ruin",
       "yearly": 0,
@@ -18756,7 +18812,7 @@
       }
     },
     {
-      "rank": 670,
+      "rank": 672,
       "score": 0,
       "name": "Marsheaux",
       "yearly": 0,
@@ -18784,7 +18840,7 @@
       }
     },
     {
-      "rank": 671,
+      "rank": 673,
       "score": 0,
       "name": "Mary Ann Hawkins",
       "yearly": 0,
@@ -18812,7 +18868,7 @@
       }
     },
     {
-      "rank": 672,
+      "rank": 674,
       "score": 0,
       "name": "Mary Z. Cox",
       "yearly": 0,
@@ -18840,35 +18896,7 @@
       }
     },
     {
-      "rank": 673,
-      "score": 0,
-      "name": "Masters Of Reality",
-      "yearly": 0,
-      "yearly_years": 0,
-      "alltime": 0,
-      "top": 0,
-      "spread": 0,
-      "tracks": 1,
-      "followed": true,
-      "dedicated": false,
-      "favourite": false,
-      "activity": 0.6666666666666666,
-      "top_artists": 0,
-      "points": {
-        "alltime": 0,
-        "yearly": 0,
-        "top": 0,
-        "spread": 0,
-        "tracks": 0,
-        "followed": 0,
-        "dedicated": 0,
-        "activity": 0,
-        "artists": 0,
-        "favourite": 0
-      }
-    },
-    {
-      "rank": 674,
+      "rank": 675,
       "score": 0,
       "name": "Max Cooper",
       "yearly": 0,
@@ -18896,7 +18924,7 @@
       }
     },
     {
-      "rank": 675,
+      "rank": 676,
       "score": 0,
       "name": "MEMORIALS",
       "yearly": 0,
@@ -18924,7 +18952,7 @@
       }
     },
     {
-      "rank": 676,
+      "rank": 677,
       "score": 0,
       "name": "Meniscus",
       "yearly": 0,
@@ -18952,7 +18980,7 @@
       }
     },
     {
-      "rank": 677,
+      "rank": 678,
       "score": 0,
       "name": "Metropole Orkest",
       "yearly": 0,
@@ -18980,7 +19008,7 @@
       }
     },
     {
-      "rank": 678,
+      "rank": 679,
       "score": 0,
       "name": "MEZERG",
       "yearly": 0,
@@ -19008,7 +19036,7 @@
       }
     },
     {
-      "rank": 679,
+      "rank": 680,
       "score": 0,
       "name": "Miles Davis",
       "yearly": 0,
@@ -19036,7 +19064,7 @@
       }
     },
     {
-      "rank": 680,
+      "rank": 681,
       "score": 0,
       "name": "Minami Deutsch",
       "yearly": 0,
@@ -19064,7 +19092,7 @@
       }
     },
     {
-      "rank": 681,
+      "rank": 682,
       "score": 0,
       "name": "Miracle Of Sound",
       "yearly": 0,
@@ -19092,7 +19120,7 @@
       }
     },
     {
-      "rank": 682,
+      "rank": 683,
       "score": 0,
       "name": "Mogwai",
       "yearly": 0,
@@ -19120,7 +19148,7 @@
       }
     },
     {
-      "rank": 683,
+      "rank": 684,
       "score": 0,
       "name": "Monster Magnet",
       "yearly": 0,
@@ -19148,7 +19176,7 @@
       }
     },
     {
-      "rank": 684,
+      "rank": 685,
       "score": 0,
       "name": "Moon Duo",
       "yearly": 0,
@@ -19176,7 +19204,7 @@
       }
     },
     {
-      "rank": 685,
+      "rank": 686,
       "score": 0,
       "name": "Mother Mars",
       "yearly": 0,
@@ -19204,7 +19232,7 @@
       }
     },
     {
-      "rank": 686,
+      "rank": 687,
       "score": 0,
       "name": "Mothership",
       "yearly": 0,
@@ -19232,7 +19260,7 @@
       }
     },
     {
-      "rank": 687,
+      "rank": 688,
       "score": 0,
       "name": "Motrik",
       "yearly": 0,
@@ -19260,7 +19288,7 @@
       }
     },
     {
-      "rank": 688,
+      "rank": 689,
       "score": 0,
       "name": "Mowree",
       "yearly": 0,
@@ -19288,7 +19316,7 @@
       }
     },
     {
-      "rank": 689,
+      "rank": 690,
       "score": 0,
       "name": "Muddy Waters",
       "yearly": 0,
@@ -19316,7 +19344,7 @@
       }
     },
     {
-      "rank": 690,
+      "rank": 691,
       "score": 0,
       "name": "Mutiny On The Bounty",
       "yearly": 0,
@@ -19344,7 +19372,7 @@
       }
     },
     {
-      "rank": 691,
+      "rank": 692,
       "score": 0,
       "name": "MY BABY",
       "yearly": 0,
@@ -19372,7 +19400,7 @@
       }
     },
     {
-      "rank": 692,
+      "rank": 693,
       "score": 0,
       "name": "my bloody valentine",
       "yearly": 0,
@@ -19400,7 +19428,7 @@
       }
     },
     {
-      "rank": 693,
+      "rank": 694,
       "score": 0,
       "name": "My Morning Jacket",
       "yearly": 0,
@@ -19428,7 +19456,7 @@
       }
     },
     {
-      "rank": 694,
+      "rank": 695,
       "score": 0,
       "name": "Nathan Micay",
       "yearly": 0,
@@ -19456,7 +19484,7 @@
       }
     },
     {
-      "rank": 695,
+      "rank": 696,
       "score": 0,
       "name": "Nell Smith",
       "yearly": 0,
@@ -19484,7 +19512,7 @@
       }
     },
     {
-      "rank": 696,
+      "rank": 697,
       "score": 0,
       "name": "Night Verses",
       "yearly": 0,
@@ -19512,7 +19540,7 @@
       }
     },
     {
-      "rank": 697,
+      "rank": 698,
       "score": 0,
       "name": "Nilüfer Yanya",
       "yearly": 0,
@@ -19540,7 +19568,7 @@
       }
     },
     {
-      "rank": 698,
+      "rank": 699,
       "score": 0,
       "name": "of Montreal",
       "yearly": 0,
@@ -19568,7 +19596,7 @@
       }
     },
     {
-      "rank": 699,
+      "rank": 700,
       "score": 0,
       "name": "Orange Goblin",
       "yearly": 0,
@@ -19596,7 +19624,7 @@
       }
     },
     {
-      "rank": 700,
+      "rank": 701,
       "score": 0,
       "name": "Ozzy Osbourne",
       "yearly": 0,
@@ -19624,7 +19652,7 @@
       }
     },
     {
-      "rank": 701,
+      "rank": 702,
       "score": 0,
       "name": "Pale Honey",
       "yearly": 0,
@@ -19652,7 +19680,7 @@
       }
     },
     {
-      "rank": 702,
+      "rank": 703,
       "score": 0,
       "name": "Parquet Courts",
       "yearly": 0,
@@ -19680,7 +19708,7 @@
       }
     },
     {
-      "rank": 703,
+      "rank": 704,
       "score": 0,
       "name": "Paul van Dyk’s VONYC Sessions",
       "yearly": 0,
@@ -19708,7 +19736,7 @@
       }
     },
     {
-      "rank": 704,
+      "rank": 705,
       "score": 0,
       "name": "Phosphorescent",
       "yearly": 0,
@@ -19736,7 +19764,7 @@
       }
     },
     {
-      "rank": 705,
+      "rank": 706,
       "score": 0,
       "name": "Pinkshinyultrablast",
       "yearly": 0,
@@ -19764,7 +19792,7 @@
       }
     },
     {
-      "rank": 706,
+      "rank": 707,
       "score": 0,
       "name": "Placebo",
       "yearly": 0,
@@ -19792,7 +19820,7 @@
       }
     },
     {
-      "rank": 707,
+      "rank": 708,
       "score": 0,
       "name": "Portishead",
       "yearly": 0,
@@ -19820,7 +19848,7 @@
       }
     },
     {
-      "rank": 708,
+      "rank": 709,
       "score": 0,
       "name": "Primal Scream",
       "yearly": 0,
@@ -19848,7 +19876,7 @@
       }
     },
     {
-      "rank": 709,
+      "rank": 710,
       "score": 0,
       "name": "Prince Jammy",
       "yearly": 0,
@@ -19876,7 +19904,7 @@
       }
     },
     {
-      "rank": 710,
+      "rank": 711,
       "score": 0,
       "name": "Psychedelic Porn Crumpets",
       "yearly": 0,
@@ -19904,7 +19932,7 @@
       }
     },
     {
-      "rank": 711,
+      "rank": 712,
       "score": 0,
       "name": "Pumarosa",
       "yearly": 0,
@@ -19932,7 +19960,7 @@
       }
     },
     {
-      "rank": 712,
+      "rank": 713,
       "score": 0,
       "name": "Quantum Fantay",
       "yearly": 0,
@@ -19960,7 +19988,7 @@
       }
     },
     {
-      "rank": 713,
+      "rank": 714,
       "score": 0,
       "name": "Queens of the Stone Age",
       "yearly": 0,
@@ -19988,7 +20016,7 @@
       }
     },
     {
-      "rank": 714,
+      "rank": 715,
       "score": 0,
       "name": "Radio Supernova",
       "yearly": 0,
@@ -20016,7 +20044,7 @@
       }
     },
     {
-      "rank": 715,
+      "rank": 716,
       "score": 0,
       "name": "Regurgitator",
       "yearly": 0,
@@ -20044,7 +20072,7 @@
       }
     },
     {
-      "rank": 716,
+      "rank": 717,
       "score": 0,
       "name": "Ringo Deathstarr",
       "yearly": 0,
@@ -20072,7 +20100,7 @@
       }
     },
     {
-      "rank": 717,
+      "rank": 718,
       "score": 0,
       "name": "Rising Appalachia",
       "yearly": 0,
@@ -20100,7 +20128,7 @@
       }
     },
     {
-      "rank": 718,
+      "rank": 719,
       "score": 0,
       "name": "Rodrigo y Gabriela",
       "yearly": 0,
@@ -20128,7 +20156,35 @@
       }
     },
     {
-      "rank": 719,
+      "rank": 720,
+      "score": 0,
+      "name": "Roger Waters",
+      "yearly": 0,
+      "yearly_years": 0,
+      "alltime": 0,
+      "top": 0,
+      "spread": 1.0,
+      "tracks": 5,
+      "followed": false,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0.08333333333333333,
+      "top_artists": 0,
+      "points": {
+        "alltime": 0,
+        "yearly": 0,
+        "top": 0,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 0,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 721,
       "score": 0,
       "name": "Royal Headache",
       "yearly": 0,
@@ -20156,7 +20212,7 @@
       }
     },
     {
-      "rank": 720,
+      "rank": 722,
       "score": 0,
       "name": "RÜFÜS DU SOL",
       "yearly": 0,
@@ -20184,7 +20240,7 @@
       }
     },
     {
-      "rank": 721,
+      "rank": 723,
       "score": 0,
       "name": "Sean & Dee",
       "yearly": 0,
@@ -20212,7 +20268,7 @@
       }
     },
     {
-      "rank": 722,
+      "rank": 724,
       "score": 0,
       "name": "Shane MacGowan",
       "yearly": 0,
@@ -20240,7 +20296,7 @@
       }
     },
     {
-      "rank": 723,
+      "rank": 725,
       "score": 0,
       "name": "She Drew The Gun",
       "yearly": 0,
@@ -20268,7 +20324,7 @@
       }
     },
     {
-      "rank": 724,
+      "rank": 726,
       "score": 0,
       "name": "Shpongle",
       "yearly": 0,
@@ -20296,7 +20352,7 @@
       }
     },
     {
-      "rank": 725,
+      "rank": 727,
       "score": 0,
       "name": "Snarky Puppy",
       "yearly": 0,
@@ -20324,7 +20380,7 @@
       }
     },
     {
-      "rank": 726,
+      "rank": 728,
       "score": 0,
       "name": "Solar Fields",
       "yearly": 0,
@@ -20352,7 +20408,7 @@
       }
     },
     {
-      "rank": 727,
+      "rank": 729,
       "score": 0,
       "name": "Spencer Brown",
       "yearly": 0,
@@ -20380,7 +20436,7 @@
       }
     },
     {
-      "rank": 728,
+      "rank": 730,
       "score": 0,
       "name": "Stella Rose",
       "yearly": 0,
@@ -20408,7 +20464,7 @@
       }
     },
     {
-      "rank": 729,
+      "rank": 731,
       "score": 0,
       "name": "Steve Martin",
       "yearly": 0,
@@ -20436,7 +20492,7 @@
       }
     },
     {
-      "rank": 730,
+      "rank": 732,
       "score": 0,
       "name": "Stevie Wonder",
       "yearly": 0,
@@ -20464,7 +20520,7 @@
       }
     },
     {
-      "rank": 731,
+      "rank": 733,
       "score": 0,
       "name": "Supergrass",
       "yearly": 0,
@@ -20492,7 +20548,7 @@
       }
     },
     {
-      "rank": 732,
+      "rank": 734,
       "score": 0,
       "name": "Syd Barrett",
       "yearly": 0,
@@ -20520,7 +20576,7 @@
       }
     },
     {
-      "rank": 733,
+      "rank": 735,
       "score": 0,
       "name": "Talking Heads",
       "yearly": 0,
@@ -20548,7 +20604,7 @@
       }
     },
     {
-      "rank": 734,
+      "rank": 736,
       "score": 0,
       "name": "Technicolor Skies",
       "yearly": 0,
@@ -20576,7 +20632,7 @@
       }
     },
     {
-      "rank": 735,
+      "rank": 737,
       "score": 0,
       "name": "The Album Leaf",
       "yearly": 0,
@@ -20604,7 +20660,7 @@
       }
     },
     {
-      "rank": 736,
+      "rank": 738,
       "score": 0,
       "name": "The Appleseed Cast",
       "yearly": 0,
@@ -20632,7 +20688,35 @@
       }
     },
     {
-      "rank": 737,
+      "rank": 739,
+      "score": 0,
+      "name": "The Black Angels",
+      "yearly": 0,
+      "yearly_years": 0,
+      "alltime": 0,
+      "top": 0,
+      "spread": 1.0,
+      "tracks": 4,
+      "followed": true,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0,
+      "top_artists": 0,
+      "points": {
+        "alltime": 0,
+        "yearly": 0,
+        "top": 0,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 0,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 740,
       "score": 0,
       "name": "The Black Keys",
       "yearly": 0,
@@ -20660,7 +20744,7 @@
       }
     },
     {
-      "rank": 738,
+      "rank": 741,
       "score": 0,
       "name": "The Blackwater Fever",
       "yearly": 0,
@@ -20688,7 +20772,7 @@
       }
     },
     {
-      "rank": 739,
+      "rank": 742,
       "score": 0,
       "name": "The Bravery",
       "yearly": 0,
@@ -20716,7 +20800,7 @@
       }
     },
     {
-      "rank": 740,
+      "rank": 743,
       "score": 0,
       "name": "The Comet Is Coming",
       "yearly": 0,
@@ -20744,7 +20828,7 @@
       }
     },
     {
-      "rank": 741,
+      "rank": 744,
       "score": 0,
       "name": "The Dandy Warhols",
       "yearly": 0,
@@ -20772,7 +20856,7 @@
       }
     },
     {
-      "rank": 742,
+      "rank": 745,
       "score": 0,
       "name": "The Dead Weather",
       "yearly": 0,
@@ -20800,7 +20884,7 @@
       }
     },
     {
-      "rank": 743,
+      "rank": 746,
       "score": 0,
       "name": "The Echelon Effect",
       "yearly": 0,
@@ -20828,7 +20912,7 @@
       }
     },
     {
-      "rank": 744,
+      "rank": 747,
       "score": 0,
       "name": "The Go! Team",
       "yearly": 0,
@@ -20856,7 +20940,7 @@
       }
     },
     {
-      "rank": 745,
+      "rank": 748,
       "score": 0,
       "name": "The Haunted Youth",
       "yearly": 0,
@@ -20884,7 +20968,7 @@
       }
     },
     {
-      "rank": 746,
+      "rank": 749,
       "score": 0,
       "name": "The Hives",
       "yearly": 0,
@@ -20912,7 +20996,7 @@
       }
     },
     {
-      "rank": 747,
+      "rank": 750,
       "score": 0,
       "name": "The Horrors",
       "yearly": 0,
@@ -20940,7 +21024,7 @@
       }
     },
     {
-      "rank": 748,
+      "rank": 751,
       "score": 0,
       "name": "The House of Love",
       "yearly": 0,
@@ -20968,7 +21052,7 @@
       }
     },
     {
-      "rank": 749,
+      "rank": 752,
       "score": 0,
       "name": "The Kills",
       "yearly": 0,
@@ -20996,7 +21080,7 @@
       }
     },
     {
-      "rank": 750,
+      "rank": 753,
       "score": 0,
       "name": "The Lucid Dream",
       "yearly": 0,
@@ -21024,7 +21108,7 @@
       }
     },
     {
-      "rank": 751,
+      "rank": 754,
       "score": 0,
       "name": "The Mysterines",
       "yearly": 0,
@@ -21052,7 +21136,7 @@
       }
     },
     {
-      "rank": 752,
+      "rank": 755,
       "score": 0,
       "name": "The Orb",
       "yearly": 0,
@@ -21080,7 +21164,7 @@
       }
     },
     {
-      "rank": 753,
+      "rank": 756,
       "score": 0,
       "name": "The Prodigy",
       "yearly": 0,
@@ -21108,7 +21192,7 @@
       }
     },
     {
-      "rank": 754,
+      "rank": 757,
       "score": 0,
       "name": "The Shadows",
       "yearly": 0,
@@ -21136,7 +21220,7 @@
       }
     },
     {
-      "rank": 755,
+      "rank": 758,
       "score": 0,
       "name": "The Soft Moon",
       "yearly": 0,
@@ -21164,7 +21248,7 @@
       }
     },
     {
-      "rank": 756,
+      "rank": 759,
       "score": 0,
       "name": "The Stranglers",
       "yearly": 0,
@@ -21192,7 +21276,7 @@
       }
     },
     {
-      "rank": 757,
+      "rank": 760,
       "score": 0,
       "name": "The Temper Trap",
       "yearly": 0,
@@ -21220,7 +21304,7 @@
       }
     },
     {
-      "rank": 758,
+      "rank": 761,
       "score": 0,
       "name": "Thee Oh Sees",
       "yearly": 0,
@@ -21248,7 +21332,35 @@
       }
     },
     {
-      "rank": 759,
+      "rank": 762,
+      "score": 0,
+      "name": "Them Crooked Vultures",
+      "yearly": 0,
+      "yearly_years": 0,
+      "alltime": 0,
+      "top": 0,
+      "spread": 1.0,
+      "tracks": 5,
+      "followed": false,
+      "dedicated": false,
+      "favourite": false,
+      "activity": 0,
+      "top_artists": 0,
+      "points": {
+        "alltime": 0,
+        "yearly": 0,
+        "top": 0,
+        "spread": 0,
+        "tracks": 0,
+        "followed": 0,
+        "dedicated": 0,
+        "activity": 0,
+        "artists": 0,
+        "favourite": 0
+      }
+    },
+    {
+      "rank": 763,
       "score": 0,
       "name": "Tom Harrington",
       "yearly": 0,
@@ -21276,7 +21388,7 @@
       }
     },
     {
-      "rank": 760,
+      "rank": 764,
       "score": 0,
       "name": "Toundra",
       "yearly": 0,
@@ -21304,7 +21416,7 @@
       }
     },
     {
-      "rank": 761,
+      "rank": 765,
       "score": 0,
       "name": "trentemøller",
       "yearly": 0,
@@ -21332,7 +21444,7 @@
       }
     },
     {
-      "rank": 762,
+      "rank": 766,
       "score": 0,
       "name": "Triangle Singular",
       "yearly": 0,
@@ -21360,7 +21472,7 @@
       }
     },
     {
-      "rank": 763,
+      "rank": 767,
       "score": 0,
       "name": "Truckfighters",
       "yearly": 0,
@@ -21388,7 +21500,7 @@
       }
     },
     {
-      "rank": 764,
+      "rank": 768,
       "score": 0,
       "name": "TVAM",
       "yearly": 0,
@@ -21416,7 +21528,7 @@
       }
     },
     {
-      "rank": 765,
+      "rank": 769,
       "score": 0,
       "name": "Vega Voga",
       "yearly": 0,
@@ -21444,7 +21556,7 @@
       }
     },
     {
-      "rank": 766,
+      "rank": 770,
       "score": 0,
       "name": "W. H. Lung",
       "yearly": 0,
@@ -21472,7 +21584,7 @@
       }
     },
     {
-      "rank": 767,
+      "rank": 771,
       "score": 0,
       "name": "Way Out West",
       "yearly": 0,
@@ -21500,7 +21612,7 @@
       }
     },
     {
-      "rank": 768,
+      "rank": 772,
       "score": 0,
       "name": "WhoMadeWho",
       "yearly": 0,
@@ -21528,7 +21640,7 @@
       }
     },
     {
-      "rank": 769,
+      "rank": 773,
       "score": 0,
       "name": "Wolf Alice",
       "yearly": 0,
@@ -21556,7 +21668,7 @@
       }
     },
     {
-      "rank": 770,
+      "rank": 774,
       "score": 0,
       "name": "Wooden Shjips",
       "yearly": 0,
@@ -21584,7 +21696,7 @@
       }
     },
     {
-      "rank": 771,
+      "rank": 775,
       "score": 0,
       "name": "World News",
       "yearly": 0,
@@ -21612,7 +21724,7 @@
       }
     },
     {
-      "rank": 772,
+      "rank": 776,
       "score": 0,
       "name": "Yawning Man",
       "yearly": 0,
@@ -21640,7 +21752,7 @@
       }
     },
     {
-      "rank": 773,
+      "rank": 777,
       "score": 0,
       "name": "Yin Yin",
       "yearly": 0,
@@ -21668,7 +21780,7 @@
       }
     },
     {
-      "rank": 774,
+      "rank": 778,
       "score": 0,
       "name": "Yo La Tengo",
       "yearly": 0,
@@ -21696,7 +21808,7 @@
       }
     },
     {
-      "rank": 775,
+      "rank": 779,
       "score": 0,
       "name": "You Am I",
       "yearly": 0,
@@ -21724,7 +21836,7 @@
       }
     },
     {
-      "rank": 776,
+      "rank": 780,
       "score": 0,
       "name": "Younger Brother",
       "yearly": 0,
@@ -21752,7 +21864,7 @@
       }
     },
     {
-      "rank": 777,
+      "rank": 781,
       "score": 0,
       "name": "Yppah",
       "yearly": 0,

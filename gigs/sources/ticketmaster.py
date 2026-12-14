@@ -70,7 +70,18 @@ def to_gig(e):
     return gigshape.gig(SOURCE, e["id"], iso, v.get("name") or "", acts,
                         venue_id=v.get("id"), address=address or None,
                         suburb=v.get("city", {}).get("name"), url=e.get("url"),
-                        title=e.get("name"))
+                        title=e.get("name"), price=price_range(e))
+
+
+def price_range(e):
+    """Ticketmaster's own "standard" price range, as "$lo-$hi"; AUD assumed
+    since every query is countryCode=AU. None when the event carries no price."""
+    ranges = [r for r in e.get("priceRanges") or [] if r.get("type", "standard") == "standard"]
+    r = ranges[0] if ranges else (e.get("priceRanges") or [None])[0]
+    if not r or r.get("min") is None or r.get("max") is None:
+        return None
+    lo, hi = round(r["min"]), round(r["max"])
+    return f"${lo}" if lo == hi else f"${lo}-${hi}"
 
 
 def sydney_offset(naive):

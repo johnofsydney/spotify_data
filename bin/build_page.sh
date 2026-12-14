@@ -45,7 +45,7 @@ ai_flags=$( [ -f "$root/ai_artists_flagged.json" ] && jq -c '.' "$root/ai_artist
 # Gigs: the scored sections in full, the no-data list trimmed to what the
 # collapsed list shows. Absent until the first gig run.
 gigs=$( [ -f "$root/gig_recs.json" ] && jq -c '
-  def slim: {key, date, time, venue, suburb, free, score, new,
+  def slim: {key, date, time, venue, suburb, free, score, new, price,
              link: ([.links[]?.url | select(.)] | first),
              acts: [.acts[] | {name, id, kind, score, rank, via, guess, billing}]};
   {generated, pending_acts, listed,
@@ -70,6 +70,7 @@ club=$( [ -n "$club_id" ] && [ -f "$root/cache/playlists/$club_id.json" ] &&
 # Every distinct album on the club playlist, for the full list at the foot of
 # the page. One row per album, not per track.
 contributors=$([ -f "$root/club_contributors.json" ] && jq -c '.' "$root/club_contributors.json" || echo '{}')
+club_countries=$([ -f "$root/club_artist_countries.json" ] && jq -c '.' "$root/club_artist_countries.json" || echo '{}')
 club_albums=$( [ -n "$club_id" ] && [ -f "$root/cache/playlists/$club_id.json" ] &&
   jq -c --argjson added "$contributors" '[.tracks[].album] | unique_by(.id) |
     map({id, album: .name, artist: (.artists | map(.name) | join(", ")), date: .release_date,
@@ -149,6 +150,16 @@ h2 { font-size: 20px; margin: 48px 0 6px; letter-spacing: -0.01em; }
 h2:first-of-type { margin-top: 36px; }
 .note { color: var(--muted); font-size: 14px; margin: 0 0 18px; max-width: 62ch; }
 .list { border-top: 1px solid var(--line); }
+.rowhead {
+  display: grid; grid-template-columns: 34px 1fr auto; gap: 12px;
+  padding: 0 4px 6px; font-size: 11px; color: var(--muted);
+  text-transform: uppercase; letter-spacing: .04em;
+}
+.rowhead button { all: unset; cursor: pointer; font: inherit; color: inherit; }
+.rowhead button:hover, .rowhead button:focus-visible { color: var(--fg); }
+.rowhead button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.rowhead .arrow { display: inline-block; width: 0.9em; color: var(--accent); }
+.venuerow { grid-template-columns: 54px 1fr auto; }
 .row {
   display: grid; grid-template-columns: 34px 1fr auto; gap: 12px;
   align-items: baseline; padding: 11px 4px; border-bottom: 1px solid var(--line);
@@ -286,29 +297,33 @@ detector &mdash; only catches a name already reported.</p>
 <div class="list" id="aiflags"></div>
 </section>
 
-<h2>Favourite artists</h2>
+<h2>1. Favourite artists</h2>
 <p class="note">Scored across ten years of Spotify's yearly top songs, current top
 tracks, playlist breadth and depth, a hand-kept favourites playlist, dedicated
 playlists, follows and recent releases. Updated weekly.</p>
 <div class="list" id="favs"></div>
 <div id="bumpwrap" hidden>
-<h3 class="subhead">The top 20 over time</h3>
+<h3 class="subhead">2. The top 20 over time</h3>
 <p class="note">Weekly position of today's top 20, over the last 4 weeks. Tap a
 name or a line to follow one artist; a dashed line marks a change of weights,
 where positions jump for reasons that are not listening. Below the floor means
 outside the top 50.</p>
 <div id="bump" class="bump"></div>
 </div>
-<p class="note todo" id="unfollowed" hidden></p>
+<div id="unfollowedsection" hidden>
+<h3 class="subhead">3. Not followed yet</h3>
+<p class="note todo" id="unfollowed"></p>
+</div>
 
-<h2>Worth investigating</h2>
+<h2>4. Worth investigating</h2>
 <p class="note">Artists absent from my library, ranked by which of my favourites
 Spotify says they resemble &mdash; a nod from a higher-ranked artist counts for
 more. Household names I simply have not saved can still slip through.</p>
+<div class="rowhead" id="dischead"></div>
 <div class="list" id="disc"></div>
 
 <section id="gigsection" hidden>
-<h2>Gigs</h2>
+<h2>5. Gigs</h2>
 <p class="note">Inner west, eastern suburbs and the city, from SydneyMusic.net and
 Ticketmaster. Each act scores on the favourites' scale: a favourite at their own
 score, anyone else by which favourites Spotify says they resemble (up to 40).
@@ -318,7 +333,7 @@ calendar.</p>
 </section>
 
 <section id="venuesection">
-<h2>Next 7 days at watched venues</h2>
+<h2>6. Next 7 days at watched venues</h2>
 <p class="note">Everything at Lansdowne, Factory, Crowbar and Enmore venues in
 the coming week, unscored - every gig there, not just the ones that clear the
 taste bar. Venues are listed in <code>venue_watch.txt</code>.</p>
@@ -326,27 +341,34 @@ taste bar. Venues are listed in <code>venue_watch.txt</code>.</p>
 </section>
 
 <section id="newbandsection">
-<h2>Recent deep dives</h2>
+<h2>7. Recent deep dives</h2>
 <p class="note">Artists with real recent-listening weight but next to nothing
 in any yearly wrap - not a manual list, so one drops off on its own once its
-wrap score catches up or the recent listening fades. Ordered by that recent
-weight, not by score - the number on the left is their rank in the main
-list, on the right their score there. Won't catch a deep dive Spotify's own
-data hasn't registered yet.</p>
+wrap score catches up or the recent listening fades. Won't catch a deep dive
+Spotify's own data hasn't registered yet. "Score" here is the same 0-100
+figure as the main favourites list (section 1) - nearly always low, since a
+deep dive worth showing here is one the wrap and the rest of the ranking have
+not caught up to yet.</p>
+<div class="rowhead" id="newbandshead"></div>
 <div class="list" id="newbands"></div>
 </section>
 
-<h2>Albums to hear in full</h2>
+<h2>8. Albums to hear in full</h2>
 <p class="note">From favourites and from the discovery list, ranked by how much I
 like the artist, how many of their top tracks the album holds, and whether it is
 new. One per artist. Left out: the album club playlist, best ofs and live records,
-and anything that has had four weeks on the list.</p>
+and anything that has had four weeks on the list. "Score" is the artist's own
+score (favourites as-is; a discovery artist's score rescaled so the top one
+sits around 40) times a fraction for how much of their top tracks the album
+holds (a floor of 0.25 even with none), times 1.25 if the album is under a
+year old - so it rewards liking the artist first, the album's hits second.</p>
 <div class="albumbar"><button id="albumsNext" type="button">Show me twenty others</button>
 <button id="albumsReset" type="button" class="link" hidden>Back to this week's list</button>
 <span id="albumsState" class="sub"></span></div>
+<div class="rowhead" id="albumshead"></div>
 <div class="list" id="albums"></div>
 
-<h2>Score breakdown</h2>
+<h2>9. Score breakdown</h2>
 <p class="note">How each of the top fifty earns its score. In each cell the bold
 figure is the points that signal contributes, out of the most it can give (under
 the heading), and the small figure is the raw measurement. The points add up to
@@ -357,11 +379,16 @@ and see what it measures; tap again to reverse.</p>
 <div class="tablewrap"><table class="brk" id="brk"></table></div>
 
 <section id="clubalbums">
-<h2>$club_name: every album</h2>
+<h2>10. $club_name: every album</h2>
 <p class="note">By decade of release. Hover or tab through a block for its count
 and share.</p>
 <div class="segbar" id="clubDecades" role="img"></div>
 <ul class="seglegend" id="clubDecadesLegend"></ul>
+<p class="note">By the artist's country of origin, from MusicBrainz. Hover or
+tab through a block for its count and share; an artist MusicBrainz has no
+area for, or we could not match, falls under Unknown.</p>
+<div class="segbar" id="clubCountries" role="img"></div>
+<ul class="seglegend" id="clubCountriesLegend"></ul>
 <p class="note">Every distinct album on the club playlist, numbered in release
 order. Tap a heading to sort by it; tap again to reverse.</p>
 <div class="tablewrap"><table class="brk" id="clubtable"></table></div>
@@ -380,6 +407,7 @@ const aiFlags = $ai_flags;
 const albumPer = $per_artist, albumCount = $album_count, albumStamp = '$generated';
 const brk = $brk;
 const clubAlbums = $club_albums;
+const clubCountries = $club_countries;
 const weights = $weights;
 const tuning = $tuning;
 const stories = $stories;
@@ -427,6 +455,41 @@ const artistLink = (name, id) => {
 };
 const linkList = names => [].concat(names).map(n => artistLink(n)).join(', ');
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+// A labelled-column header for a .row list: unsorted (data's own order) until
+// a heading is tapped, then sorts by it; tapping again reverses.
+const sortableSection = (headId, listId, columns, data, renderRow, emptyMsg) => {
+  let sort = null;
+  const headEl = document.getElementById(headId), listEl = document.getElementById(listId);
+  const header = () => columns.map(c => {
+    const on = sort && sort.key === c.key;
+    const arrow = on ? (sort.asc === !!c.asc ? '▾' : '▴') : '';
+    return '<button type="button" data-key="' + c.key + '">' + esc(c.label) +
+      (arrow ? ' <span class="arrow">' + arrow + '</span>' : '') + '</button>';
+  }).join('');
+  const sorted = () => {
+    if (!sort) return data;
+    const col = columns.find(c => c.key === sort.key);
+    const dir = sort.asc ? 1 : -1;
+    return data.slice().sort((x, y) => {
+      const a = col.value(x), b = col.value(y);
+      return a < b ? -dir : a > b ? dir : 0;
+    });
+  };
+  const render = () => {
+    headEl.innerHTML = header();
+    const list = sorted();
+    listEl.innerHTML = list.length ? list.map(renderRow).join('') :
+      '<div class="row"><div></div><div class="meta">' + emptyMsg + '</div><div></div></div>';
+  };
+  headEl.addEventListener('click', e => {
+    const btn = e.target.closest('button[data-key]');
+    if (!btn) return;
+    const col = columns.find(c => c.key === btn.dataset.key);
+    sort = (sort && sort.key === col.key) ? {key: col.key, asc: !sort.asc} : {key: col.key, asc: !!col.asc};
+    render();
+  });
+  render();
+};
 document.getElementById('favs').innerHTML = favs.map(a => {
   const chips = [
     a.fav === 'Y' ? '<span class="chip">favourite</span>' : '',
@@ -510,11 +573,13 @@ document.getElementById('favs').innerHTML = favs.map(a => {
   let series = '';
   top.forEach((n, k) => {
     const r = H2.ranks[n];
-    let d = '', pts = '';
+    let d = '', pts = '', pen = false;
     r.forEach((v, i) => {
+      if (v === null) { pen = false; return; }
       const yy = Y(v);
-      d += (i ? 'L' : 'M') + X(t[i]).toFixed(1) + ' ' + yy.toFixed(1);
+      d += (pen ? 'L' : 'M') + X(t[i]).toFixed(1) + ' ' + yy.toFixed(1);
       pts += '<circle class="pt" r="4" cx="' + X(t[i]) + '" cy="' + yy + '" data-i="' + i + '"/>';
+      pen = true;
     });
     const ly = labelY[n], ry = Y(r[r.length - 1]);
     const style = k < 8 ? ' style="--c: var(--series-' + (k + 1) + ')"' : '';
@@ -561,9 +626,8 @@ document.getElementById('favs').innerHTML = favs.map(a => {
 // the gap becomes a to-do instead: favourites on the page I do not follow.
 const unfollowed = favs.filter(a => a.fol !== 'y');
 if (unfollowed.length) {
-  const el = document.getElementById('unfollowed');
-  el.hidden = false;
-  el.innerHTML = '<b>Not followed yet (' + unfollowed.length + '):</b> ' +
+  document.getElementById('unfollowedsection').hidden = false;
+  document.getElementById('unfollowed').innerHTML = '<b>(' + unfollowed.length + '):</b> ' +
     unfollowed.map(a => artistLink(a.name) + ' <span class="rank">#' + a.rank + '</span>').join(', ') +
     '. Follow them in Spotify and they drop off this list.';
 }
@@ -575,25 +639,34 @@ if (aiFlags.length) {
     (a.source ? ' &middot; <a href="' + esc(a.source) + '">source</a>' : '') + '</div></div><div></div></div>'
   ).join('');
 }
-document.getElementById('disc').innerHTML = disc.map(a =>
+sortableSection('dischead', 'disc', [
+  {key: 'rank', label: '#', value: a => a.rank, asc: true},
+  {key: 'name', label: 'Artist', value: a => a.name.toLowerCase(), asc: true},
+  {key: 'votes', label: 'Votes', value: a => a.votes}
+], disc, a =>
   '<div class="row' + clubCls(a.name) + '"><div class="rank">' + a.rank + '</div>' +
   '<div><div class="name">' + artistLink(a.name, a.id) + '</div>' +
   '<div class="meta">via ' + linkList(a.from.split(', ')) + '</div></div>' +
-  '<div class="score">' + a.votes + '</div></div>'
-).join('');
-document.getElementById('newbands').innerHTML = newBands.length ? newBands.map(a =>
+  '<div class="score">' + a.votes + '</div></div>',
+  'Nothing worth investigating right now.');
+
+sortableSection('newbandshead', 'newbands', [
+  {key: 'rank', label: '#', value: a => a.rank || 9999, asc: true},
+  {key: 'name', label: 'Artist', value: a => a.name.toLowerCase(), asc: true},
+  {key: 'score', label: 'Score', value: a => a.score || 0}
+], newBands, a =>
   '<div class="row"><div class="rank">' + (a.rank || '-') + '</div>' +
   '<div><div class="name">' + artistLink(a.name) + '</div>' +
   '<div class="meta">recent weight ' + a.recent.toFixed(2) + ' of 1</div></div>' +
-  '<div class="score">' + (a.score != null ? a.score.toFixed(1) : '-') + '</div></div>'
-).join('') : '<div class="row"><div></div><div class="meta">Nothing fits right now.</div><div></div></div>';
+  '<div class="score">' + (a.score != null ? a.score.toFixed(1) : '-') + '</div></div>',
+  'Nothing fits right now.');
 
 document.getElementById('venuegigs').innerHTML = venueGigs.length ? venueGigs.map(g =>
-  '<div class="row"><div class="rank">' + esc(g.date.slice(5)) + '</div>' +
+  '<div class="row venuerow"><div class="rank">' + esc(g.date.slice(5)) + '</div>' +
   '<div><div class="name">' + esc(g.title) + '</div>' +
   '<div class="meta">' + esc(g.venue) + ' &middot; ' + esc(g.time) +
   (g.acts.length > 1 ? ' &middot; with ' + g.acts.slice(1).map(esc).join(', ') : '') + '</div></div>' +
-  '<div>' + (g.url ? '<a href="' + esc(g.url) + '">link</a>' : '') + '</div></div>'
+  '<div>' + (g.url ? '<a class="artist" href="' + esc(g.url) + '">link</a>' : '') + '</div></div>'
 ).join('') : '<div class="row"><div></div><div class="meta">Nothing listed at these venues in the next 7 days.</div><div></div></div>';
 
 // The pool is every eligible album, ranked. "Show me twenty others" puts the
@@ -622,17 +695,48 @@ const pickAlbums = () => {
   }
   return out;
 };
+const albumColumns = [
+  {key: 'rank', label: '#', value: (a, i) => i, asc: true},
+  {key: 'album', label: 'Album', value: a => a.album.toLowerCase(), asc: true},
+  {key: 'score', label: 'Score', value: a => a.score}
+];
+let albumSort = null;
+const albumRow = (a, i) => {
+  const why = [a.source === 'known' ? 'favourite' : 'new to me, via ' + esc(a.from)];
+  if (a.hits > 0) why.push(a.hits + ' of their top tracks');
+  const chip = a.new ? '<span class="chip">new</span>' : '';
+  return '<div class="row' + clubCls(a.artist) + '"><div class="rank">' + (i + 1) + '</div>' +
+    '<div><div class="name"><a href="spotify:album:' + a.id + '">' + esc(a.album) + '</a>' + chip + '</div>' +
+    '<div class="meta">' + artistLink(a.artist, a.a) + ' &middot; ' + a.year + ' &middot; ' + why.join(' &middot; ') + '</div></div>' +
+    '<div class="score">' + a.score + '</div></div>';
+};
+const albumsHeader = () => albumColumns.map(c => {
+  const on = albumSort && albumSort.key === c.key;
+  const arrow = on ? (albumSort.asc === !!c.asc ? '▾' : '▴') : '';
+  return '<button type="button" data-key="' + c.key + '">' + esc(c.label) +
+    (arrow ? ' <span class="arrow">' + arrow + '</span>' : '') + '</button>';
+}).join('');
+document.getElementById('albumshead').addEventListener('click', e => {
+  const btn = e.target.closest('button[data-key]');
+  if (!btn) return;
+  const col = albumColumns.find(c => c.key === btn.dataset.key);
+  albumSort = (albumSort && albumSort.key === col.key) ? {key: col.key, asc: !albumSort.asc} : {key: col.key, asc: !!col.asc};
+  renderAlbums();
+});
 const renderAlbums = () => {
   shown = pickAlbums();
-  document.getElementById('albums').innerHTML = shown.map((a, i) => {
-    const why = [a.source === 'known' ? 'favourite' : 'new to me, via ' + esc(a.from)];
-    if (a.hits > 0) why.push(a.hits + ' of their top tracks');
-    const chip = a.new ? '<span class="chip">new</span>' : '';
-    return '<div class="row' + clubCls(a.artist) + '"><div class="rank">' + (i + 1) + '</div>' +
-      '<div><div class="name"><a href="spotify:album:' + a.id + '">' + esc(a.album) + '</a>' + chip + '</div>' +
-      '<div class="meta">' + artistLink(a.artist, a.a) + ' &middot; ' + a.year + ' &middot; ' + why.join(' &middot; ') + '</div></div>' +
-      '<div class="score">' + a.score + '</div></div>';
-  }).join('') || '<div class="row"><div></div><div class="meta">Nothing left in the pool. Go back to this week\'s list.</div><div></div></div>';
+  document.getElementById('albumshead').innerHTML = albumsHeader();
+  let ordered = shown;
+  if (albumSort) {
+    const col = albumColumns.find(c => c.key === albumSort.key);
+    const dir = albumSort.asc ? 1 : -1;
+    ordered = shown.map((a, i) => [a, i]).sort((x, y) => {
+      const a = col.value(x[0], x[1]), b = col.value(y[0], y[1]);
+      return a < b ? -dir : a > b ? dir : 0;
+    }).map(x => x[0]);
+  }
+  document.getElementById('albums').innerHTML = ordered.map(albumRow).join('') ||
+    '<div class="row"><div></div><div class="meta">Nothing left in the pool. Go back to this week\'s list.</div><div></div></div>';
   const sets = Math.round(skipped.length / albumCount);
   document.getElementById('albumsReset').hidden = skipped.length === 0;
   document.getElementById('albumsNext').disabled = shown.length === 0;
@@ -671,7 +775,8 @@ if (gigData) {
   const row = g => '<div class="row gigrow' + clubCls(g.acts.map(a => a.name)) + '">' +
     '<a class="gigdate" href="gigs/' + g.key + '.ics">' + when(g) + '</a>' +
     '<div><div class="name">' + g.acts.map(actHtml).join(' &middot; ') +
-      (g.new ? '<span class="chip">new</span>' : '') + (g.free ? '<span class="chip">free</span>' : '') + '</div>' +
+      (g.new ? '<span class="chip">new</span>' : '') + (g.free ? '<span class="chip">free</span>' : '') +
+      (g.price ? '<span class="chip">' + esc(g.price) + '</span>' : '') + '</div>' +
     '<div class="meta">' + (g.link ? '<a href="' + esc(g.link) + '">' + esc(g.venue) + '</a>' : esc(g.venue)) +
       (g.suburb ? ', ' + esc(g.suburb) : '') + (whyHtml(g) ? ' &middot; ' + whyHtml(g) : '') + '</div></div>' +
     '<div class="score">' + g.score + '</div></div>';
@@ -870,6 +975,47 @@ render();
     }).join('');
     legend.innerHTML = decades.map(d =>
       '<li><span class="sw" style="background:' + colorOf(d) + '"></span>' + d + 's — ' + byDecade[d] + '</li>').join('');
+  }
+}
+
+// Country of the album's first-listed artist, via clubCountries
+// (club_artist_countries.json, from bin/club_countries.py). Fixed hue per
+// country code, alphabetically, so a country's colour does not shuffle as
+// others appear or drop out of the playlist.
+{
+  const countryName = {
+    AU: 'Australia', US: 'United States', GB: 'United Kingdom', IE: 'Ireland',
+    CA: 'Canada', NZ: 'New Zealand', DE: 'Germany', FR: 'France', SE: 'Sweden',
+    NO: 'Norway', DK: 'Denmark', NL: 'Netherlands', BE: 'Belgium', ES: 'Spain',
+    IT: 'Italy', JP: 'Japan', FI: 'Finland', IS: 'Iceland', AT: 'Austria',
+    CH: 'Switzerland', PT: 'Portugal', PL: 'Poland', BR: 'Brazil', ZA: 'South Africa',
+    JM: 'Jamaica', MX: 'Mexico', GR: 'Greece', RU: 'Russia', KR: 'South Korea'
+  };
+  const byCountry = {};
+  clubAlbums.forEach(a => {
+    const first = (a.artist || '').split(',')[0].trim();
+    const code = clubCountries[first] || null;
+    const key = code || 'Unknown';
+    byCountry[key] = (byCountry[key] || 0) + 1;
+  });
+  const codes = Object.keys(byCountry).sort();
+  const total = codes.reduce((s, c) => s + byCountry[c], 0);
+  const colorOf = c => c === 'Unknown' ? 'var(--muted)' :
+    'var(--series-' + (codes.indexOf(c) % 8 + 1) + ')';
+  const label = c => c === 'Unknown' ? 'Unknown' : (countryName[c] || c);
+  const bar = document.getElementById('clubCountries');
+  const legend = document.getElementById('clubCountriesLegend');
+  if (total > 0) {
+    bar.setAttribute('aria-label', 'Albums by country of origin: ' +
+      codes.map(c => label(c) + ' ' + byCountry[c] + ' (' + Math.round(byCountry[c] / total * 100) + '%)').join(', '));
+    bar.innerHTML = codes.map(c => {
+      const n = byCountry[c], pct = n / total * 100, share = Math.round(pct);
+      const text = pct >= 8 ? (label(c) + ' ' + share + '%') : '';
+      return '<div class="seg" style="width:' + pct + '%; background:' + colorOf(c) + '" tabindex="0" ' +
+        'title="' + esc(label(c)) + ': ' + n + ' album' + (n === 1 ? '' : 's') + ' (' + share + '%)">' + esc(text) + '</div>';
+    }).join('');
+    legend.innerHTML = codes.map(c =>
+      '<li><span class="sw" style="background:' + colorOf(c) + '"></span>' + esc(label(c)) + ' — ' + byCountry[c] + '</li>').join('');
   }
 }
 </script>

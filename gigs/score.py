@@ -104,8 +104,8 @@ def main():
             continue
         scored = [score_act(a["name"]) | {"billing": a["billing"]} for a in g["acts"]]
         values = sorted([a["score"] for a in scored if "score" in a], reverse=True)
-        item = {k: g[k] for k in ("key", "start", "date", "time", "venue", "suburb", "address",
-                                  "free", "links", "title")}
+        item = {k: g.get(k) for k in ("key", "start", "date", "time", "venue", "suburb", "address",
+                                      "free", "links", "title", "price")}
         item["acts"] = scored
         if not values:
             item["score"] = None

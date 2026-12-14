@@ -5,7 +5,7 @@
     "name": "BO Discover Weekly",
     "desc": "",
     "current_folder_id": 0,
-    "snapshot_id": "AAAEC8zTz7y6pUlPYMZ/2Qm/rgSRT+GP"
+    "snapshot_id": "AAAEDggkD2ih63RNZk5+d0Y3AG4HagyB"
   },
   "tracks": [
     {
@@ -15165,34 +15165,6 @@
       "explicit": false
     },
     {
-      "id": "0bsWrdyxCwIlttOGkLICTH",
-      "name": "Space Train",
-      "artists": [
-        {
-          "id": "5wj6rtWtoMYXEppT7Hq07V",
-          "name": "Spiral Drive"
-        }
-      ],
-      "album": {
-        "id": "7GGYdBte34n3jsPVcuRkXG",
-        "release_date": "2021-06-25",
-        "name": "Space Train",
-        "artists": [
-          {
-            "id": "5wj6rtWtoMYXEppT7Hq07V",
-            "name": "Spiral Drive"
-          }
-        ],
-        "typ": "single",
-        "added_at": 0
-      },
-      "duration": {
-        "secs": 208,
-        "nanos": 846000000
-      },
-      "explicit": false
-    },
-    {
       "id": "2fQ9UGi1Y9l173apHckf4d",
       "name": "Make Better Friends",
       "artists": [
@@ -28201,6 +28173,90 @@
       "duration": {
         "secs": 419,
         "nanos": 315000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "2ANabGFpBWpuc8Pk2iiqnB",
+      "name": "History of the Future",
+      "artists": [
+        {
+          "id": "0VNWuGf8SMVU2AerpdhMbP",
+          "name": "The Black Angels"
+        }
+      ],
+      "album": {
+        "id": "4fx4E2Ok4sW9JKmvaWHnra",
+        "release_date": "2022-09-16",
+        "name": "Wilderness of Mirrors",
+        "artists": [
+          {
+            "id": "0VNWuGf8SMVU2AerpdhMbP",
+            "name": "The Black Angels"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 225,
+        "nanos": 280000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "6yNV6mjICQiY4aqDLBVsWN",
+      "name": "Heavy Trippin'",
+      "artists": [
+        {
+          "id": "4lypnrJxM8l7ZLtLVucEvk",
+          "name": "Nightstalker"
+        }
+      ],
+      "album": {
+        "id": "0JWaYWMwryqD352PTlKp91",
+        "release_date": "2025-03-14",
+        "name": "Return From The Point of No Return",
+        "artists": [
+          {
+            "id": "4lypnrJxM8l7ZLtLVucEvk",
+            "name": "Nightstalker"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 260,
+        "nanos": 500000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "3m8xtr1B0FGPJeaE3HJJgy",
+      "name": "Money",
+      "artists": [
+        {
+          "id": "5w4idkfqBv56aZsoXgKjQg",
+          "name": "Sasquatch"
+        }
+      ],
+      "album": {
+        "id": "2JWPUFrVvdgfhzhJVLIzaG",
+        "release_date": "2013-09-27",
+        "name": "IV",
+        "artists": [
+          {
+            "id": "5w4idkfqBv56aZsoXgKjQg",
+            "name": "Sasquatch"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 304,
+        "nanos": 896000000
       },
       "explicit": false
     }

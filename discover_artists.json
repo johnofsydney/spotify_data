@@ -1,8 +1,32 @@
 [
   {
     "rank": 1,
-    "score": 184,
-    "votes": 16,
+    "score": 199,
+    "votes": 23,
+    "name": "Lowrider",
+    "id": "2ofc2suzjVzbu2EVToSKHW",
+    "from": [
+      "King Buffalo",
+      "SLIFT",
+      "Khan"
+    ]
+  },
+  {
+    "rank": 2,
+    "score": 176,
+    "votes": 6,
+    "name": "GAUPA",
+    "id": "2xODNufQxAtc0gmDIhsjkg",
+    "from": [
+      "King Buffalo",
+      "SLIFT",
+      "All Them Witches"
+    ]
+  },
+  {
+    "rank": 3,
+    "score": 174,
+    "votes": 15,
     "name": "Elephant Tree",
     "id": "79z0Z8E5uY2Fc7HO4VGerm",
     "from": [
@@ -12,21 +36,9 @@
     ]
   },
   {
-    "rank": 2,
-    "score": 177,
-    "votes": 21,
-    "name": "Lowrider",
-    "id": "2ofc2suzjVzbu2EVToSKHW",
-    "from": [
-      "King Buffalo",
-      "Khan",
-      "Slomosa"
-    ]
-  },
-  {
-    "rank": 3,
-    "score": 175,
-    "votes": 16,
+    "rank": 4,
+    "score": 172,
+    "votes": 17,
     "name": "Samsara Blues Experiment",
     "id": "2KIzxbJeiFf6IpBFn2ZD2S",
     "from": [
@@ -36,20 +48,20 @@
     ]
   },
   {
-    "rank": 4,
-    "score": 175,
-    "votes": 16,
-    "name": "Mars Red Sky",
-    "id": "1vrCjYU0zXNXvLobueUTvQ",
+    "rank": 5,
+    "score": 169,
+    "votes": 10,
+    "name": "Stoned Jesus",
+    "id": "23lyMLxYNPS15hpVvFNptR",
     "from": [
       "King Buffalo",
-      "All Them Witches",
-      "Slomosa"
+      "SLIFT",
+      "All Them Witches"
     ]
   },
   {
-    "rank": 5,
-    "score": 166,
+    "rank": 6,
+    "score": 165,
     "votes": 11,
     "name": "Kal-El",
     "id": "0p0bJVJ56ozF6Ejhkdymcf",
@@ -60,68 +72,44 @@
     ]
   },
   {
-    "rank": 6,
-    "score": 157,
-    "votes": 16,
-    "name": "Black Rainbows",
-    "id": "6VNmsa4FPNunveA9ktg0Nb",
-    "from": [
-      "King Buffalo",
-      "Slomosa",
-      "Sasquatch"
-    ]
-  },
-  {
     "rank": 7,
-    "score": 157,
-    "votes": 5,
-    "name": "GAUPA",
-    "id": "2xODNufQxAtc0gmDIhsjkg",
+    "score": 165,
+    "votes": 16,
+    "name": "Mars Red Sky",
+    "id": "1vrCjYU0zXNXvLobueUTvQ",
     "from": [
       "King Buffalo",
       "All Them Witches",
-      "Khan"
+      "Slomosa"
     ]
   },
   {
     "rank": 8,
-    "score": 155,
-    "votes": 7,
-    "name": "Mount Hush",
-    "id": "13clfeXxTPsDsqzSlLIBZJ",
+    "score": 160,
+    "votes": 15,
+    "name": "Black Rainbows",
+    "id": "6VNmsa4FPNunveA9ktg0Nb",
     "from": [
       "King Buffalo",
-      "All Them Witches",
-      "Khan"
+      "Sasquatch",
+      "Slomosa"
     ]
   },
   {
     "rank": 9,
-    "score": 151,
-    "votes": 9,
-    "name": "Stoned Jesus",
-    "id": "23lyMLxYNPS15hpVvFNptR",
-    "from": [
-      "King Buffalo",
-      "All Them Witches",
-      "Green Lung"
-    ]
-  },
-  {
-    "rank": 10,
-    "score": 151,
-    "votes": 20,
+    "score": 146,
+    "votes": 19,
     "name": "Mothership",
     "id": "17XEg2hdvpHYNm9iSC5VOH",
     "from": [
       "King Buffalo",
-      "Valley of the Sun",
-      "Greenleaf"
+      "The Kings Of Frog Island",
+      "Valley of the Sun"
     ]
   },
   {
-    "rank": 11,
-    "score": 147,
+    "rank": 10,
+    "score": 145,
     "votes": 13,
     "name": "Savanah",
     "id": "5px2qdkpFiGN3JtSHqG4wQ",
@@ -132,8 +120,8 @@
     ]
   },
   {
-    "rank": 12,
-    "score": 144,
+    "rank": 11,
+    "score": 141,
     "votes": 12,
     "name": "David Bowie",
     "id": "0oSGxfWSnnOXhD2fKuz2Gy",
@@ -144,9 +132,21 @@
     ]
   },
   {
+    "rank": 12,
+    "score": 137,
+    "votes": 10,
+    "name": "Black Lung",
+    "id": "6nlUvNHe3PxYDLR3FyYz2H",
+    "from": [
+      "King Buffalo",
+      "Khan",
+      "Valley of the Sun"
+    ]
+  },
+  {
     "rank": 13,
-    "score": 119,
-    "votes": 5,
+    "score": 122,
+    "votes": 6,
     "name": "Tuber",
     "id": "4CCgsvOxdBae0m79AEb5pU",
     "from": [
@@ -157,19 +157,31 @@
   },
   {
     "rank": 14,
-    "score": 91,
+    "score": 90,
+    "votes": 11,
+    "name": "Sons of Arrakis",
+    "id": "1GSmsJITQDQPCWswHKyjJp",
+    "from": [
+      "SLIFT",
+      "Khan",
+      "Green Lung"
+    ]
+  },
+  {
+    "rank": 15,
+    "score": 89,
     "votes": 6,
     "name": "The Velvet Underground",
     "id": "1nJvji2KIlWSseXRSlNYsC",
     "from": [
       "Neutral Milk Hotel",
-      "The Brian Jonestown Massacre",
-      "Joy Division"
+      "Joy Division",
+      "Sonic Youth"
     ]
   },
   {
-    "rank": 15,
-    "score": 85,
+    "rank": 16,
+    "score": 84,
     "votes": 8,
     "name": "Modest Mouse",
     "id": "1yAwtBaoHLEDWAnWR87hBT",
@@ -180,20 +192,8 @@
     ]
   },
   {
-    "rank": 16,
-    "score": 81,
-    "votes": 5,
-    "name": "Pavement",
-    "id": "3inCNiUr4R6XQ3W43s9Aqi",
-    "from": [
-      "Neutral Milk Hotel",
-      "Dinosaur Jr.",
-      "Sonic Youth"
-    ]
-  },
-  {
     "rank": 17,
-    "score": 80,
+    "score": 81,
     "votes": 11,
     "name": "Aunt Cynthia's Cabin",
     "id": "66kb7d5jDmTkMSs1XcOXTQ",
@@ -206,6 +206,30 @@
   {
     "rank": 18,
     "score": 80,
+    "votes": 8,
+    "name": "Billy Idol",
+    "id": "7lzordPuZEXxwt9aoVZYmG",
+    "from": [
+      "Pink Floyd",
+      "New Order",
+      "The Clash"
+    ]
+  },
+  {
+    "rank": 19,
+    "score": 77,
+    "votes": 10,
+    "name": "The Spyrals",
+    "id": "1jCVSnyE6YOGqiKJXVRj6q",
+    "from": [
+      "Mr. Airplane Man",
+      "Magic Shoppe",
+      "Night Beats"
+    ]
+  },
+  {
+    "rank": 20,
+    "score": 77,
     "votes": 4,
     "name": "Built To Spill",
     "id": "3kbBWco9PZ5eSQsNScwG6U",
@@ -216,44 +240,32 @@
     ]
   },
   {
-    "rank": 19,
-    "score": 79,
-    "votes": 7,
-    "name": "Billy Idol",
-    "id": "7lzordPuZEXxwt9aoVZYmG",
-    "from": [
-      "Pink Floyd",
-      "New Order",
-      "The Clash"
-    ]
-  },
-  {
-    "rank": 20,
-    "score": 76,
-    "votes": 8,
-    "name": "The Police",
-    "id": "5NGO30tJxFlKixkPSgXcFE",
-    "from": [
-      "Pink Floyd",
-      "The Clash",
-      "U2"
-    ]
-  },
-  {
     "rank": 21,
-    "score": 75,
-    "votes": 14,
-    "name": "Truckfighters",
-    "id": "5X1eZAEqHcO5lYy7tgjw5h",
+    "score": 74,
+    "votes": 4,
+    "name": "Pavement",
+    "id": "3inCNiUr4R6XQ3W43s9Aqi",
     "from": [
-      "All Them Witches",
-      "Slomosa",
-      "Them Crooked Vultures"
+      "Neutral Milk Hotel",
+      "Dinosaur Jr.",
+      "Sonic Youth"
     ]
   },
   {
     "rank": 22,
-    "score": 72,
+    "score": 71,
+    "votes": 9,
+    "name": "Matt Darey",
+    "id": "20IiZT2AHU5GwnzncwJX6S",
+    "from": [
+      "Chicane",
+      "Paul van Dyk",
+      "Binary Finary"
+    ]
+  },
+  {
+    "rank": 23,
+    "score": 70,
     "votes": 6,
     "name": "Electric Light Orchestra",
     "id": "7jefIIksOi1EazgRTfW2Pk",
@@ -264,31 +276,7 @@
     ]
   },
   {
-    "rank": 23,
-    "score": 71,
-    "votes": 4,
-    "name": "Broken Social Scene",
-    "id": "7lOJ7WXyopaxri0dbOiZkd",
-    "from": [
-      "Neutral Milk Hotel",
-      "Spiritualized",
-      "The Flaming Lips"
-    ]
-  },
-  {
     "rank": 24,
-    "score": 71,
-    "votes": 7,
-    "name": "Creedence Clearwater Revival",
-    "id": "3IYUhFvPQItj6xySrBmZkd",
-    "from": [
-      "ZZ Top",
-      "Pink Floyd",
-      "Dire Straits"
-    ]
-  },
-  {
-    "rank": 25,
     "score": 70,
     "votes": 8,
     "name": "Lange",
@@ -300,19 +288,7 @@
     ]
   },
   {
-    "rank": 26,
-    "score": 70,
-    "votes": 8,
-    "name": "Matt Darey",
-    "id": "20IiZT2AHU5GwnzncwJX6S",
-    "from": [
-      "Chicane",
-      "Paul van Dyk",
-      "Binary Finary"
-    ]
-  },
-  {
-    "rank": 27,
+    "rank": 25,
     "score": 70,
     "votes": 8,
     "name": "Rank 1",
@@ -324,19 +300,7 @@
     ]
   },
   {
-    "rank": 28,
-    "score": 70,
-    "votes": 10,
-    "name": "The Spyrals",
-    "id": "1jCVSnyE6YOGqiKJXVRj6q",
-    "from": [
-      "Mr. Airplane Man",
-      "Night Beats",
-      "Magic Shoppe"
-    ]
-  },
-  {
-    "rank": 29,
+    "rank": 26,
     "score": 69,
     "votes": 8,
     "name": "Talking Heads",
@@ -348,39 +312,75 @@
     ]
   },
   {
-    "rank": 30,
+    "rank": 27,
     "score": 69,
-    "votes": 10,
-    "name": "Sons of Arrakis",
-    "id": "1GSmsJITQDQPCWswHKyjJp",
+    "votes": 4,
+    "name": "Broken Social Scene",
+    "id": "7lOJ7WXyopaxri0dbOiZkd",
     "from": [
-      "Khan",
-      "Green Lung",
-      "Slomosa"
+      "Neutral Milk Hotel",
+      "Spiritualized",
+      "The Flaming Lips"
     ]
   },
   {
-    "rank": 31,
-    "score": 67,
-    "votes": 6,
-    "name": "Tears For Fears",
-    "id": "4bthk9UfsYUYdcFyqxmSUU",
+    "rank": 28,
+    "score": 69,
+    "votes": 8,
+    "name": "The Police",
+    "id": "5NGO30tJxFlKixkPSgXcFE",
     "from": [
-      "New Order",
+      "Pink Floyd",
       "The Clash",
       "U2"
     ]
   },
   {
-    "rank": 32,
-    "score": 66,
-    "votes": 4,
+    "rank": 29,
+    "score": 68,
+    "votes": 7,
+    "name": "Creedence Clearwater Revival",
+    "id": "3IYUhFvPQItj6xySrBmZkd",
+    "from": [
+      "ZZ Top",
+      "Pink Floyd",
+      "Dire Straits"
+    ]
+  },
+  {
+    "rank": 30,
+    "score": 67,
+    "votes": 5,
     "name": "Three Drives",
     "id": "6zgVdOBoN1Fu4JGqd9SZlG",
     "from": [
       "Chicane",
       "Paul van Dyk",
       "Binary Finary"
+    ]
+  },
+  {
+    "rank": 31,
+    "score": 66,
+    "votes": 7,
+    "name": "REZN",
+    "id": "3pDqLo5LnCyCBxhKZygkfK",
+    "from": [
+      "SLIFT",
+      "Khan",
+      "Green Lung"
+    ]
+  },
+  {
+    "rank": 32,
+    "score": 66,
+    "votes": 11,
+    "name": "JES",
+    "id": "6UAyCjS0OPMd1Ham8bvs9g",
+    "from": [
+      "Chicane",
+      "Paul van Dyk",
+      "Above & Beyond"
     ]
   },
   {
@@ -397,6 +397,18 @@
   },
   {
     "rank": 34,
+    "score": 66,
+    "votes": 10,
+    "name": "Ferry Corsten",
+    "id": "2ohlvFf9PBsDELdRstPtlP",
+    "from": [
+      "Chicane",
+      "Paul van Dyk",
+      "Above & Beyond"
+    ]
+  },
+  {
+    "rank": 35,
     "score": 65,
     "votes": 3,
     "name": "Energy 52",
@@ -408,33 +420,9 @@
     ]
   },
   {
-    "rank": 35,
-    "score": 65,
-    "votes": 10,
-    "name": "JES",
-    "id": "6UAyCjS0OPMd1Ham8bvs9g",
-    "from": [
-      "Chicane",
-      "Paul van Dyk",
-      "Above & Beyond"
-    ]
-  },
-  {
     "rank": 36,
     "score": 64,
-    "votes": 9,
-    "name": "Ferry Corsten",
-    "id": "2ohlvFf9PBsDELdRstPtlP",
-    "from": [
-      "Chicane",
-      "Paul van Dyk",
-      "Above & Beyond"
-    ]
-  },
-  {
-    "rank": 37,
-    "score": 63,
-    "votes": 7,
+    "votes": 8,
     "name": "Gabriel & Dresden",
     "id": "64KfnYe81Wld2AkG4bkGIV",
     "from": [
@@ -444,8 +432,32 @@
     ]
   },
   {
+    "rank": 37,
+    "score": 63,
+    "votes": 14,
+    "name": "Truckfighters",
+    "id": "5X1eZAEqHcO5lYy7tgjw5h",
+    "from": [
+      "All Them Witches",
+      "Slomosa",
+      "Valley of the Sun"
+    ]
+  },
+  {
     "rank": 38,
-    "score": 61,
+    "score": 62,
+    "votes": 6,
+    "name": "Tears For Fears",
+    "id": "4bthk9UfsYUYdcFyqxmSUU",
+    "from": [
+      "New Order",
+      "The Clash",
+      "U2"
+    ]
+  },
+  {
+    "rank": 39,
+    "score": 60,
     "votes": 8,
     "name": "Blur",
     "id": "7MhMgCo0Bl0Kukl93PZbYS",
@@ -456,8 +468,44 @@
     ]
   },
   {
-    "rank": 39,
-    "score": 61,
+    "rank": 40,
+    "score": 59,
+    "votes": 7,
+    "name": "Reflekt",
+    "id": "1AjG4kPZtTlEhqkrLC1yno",
+    "from": [
+      "Chicane",
+      "Paul van Dyk",
+      "ATB"
+    ]
+  },
+  {
+    "rank": 41,
+    "score": 59,
+    "votes": 8,
+    "name": "YORK",
+    "id": "20L5MecnuNujUE6imrfK0Q",
+    "from": [
+      "Chicane",
+      "Paul van Dyk",
+      "Solarstone"
+    ]
+  },
+  {
+    "rank": 42,
+    "score": 58,
+    "votes": 8,
+    "name": "Fleetwood Mac",
+    "id": "08GQAI4eElDnROBrJRGE0X",
+    "from": [
+      "Pink Floyd",
+      "U2",
+      "The Cure"
+    ]
+  },
+  {
+    "rank": 43,
+    "score": 58,
     "votes": 3,
     "name": "Wilco",
     "id": "2QoU3awHVdcHS8LrZEKvSM",
@@ -468,67 +516,31 @@
     ]
   },
   {
-    "rank": 40,
-    "score": 59,
-    "votes": 7,
-    "name": "Fleetwood Mac",
-    "id": "08GQAI4eElDnROBrJRGE0X",
-    "from": [
-      "Pink Floyd",
-      "U2",
-      "The Cure"
-    ]
-  },
-  {
-    "rank": 41,
-    "score": 58,
-    "votes": 6,
-    "name": "Reflekt",
-    "id": "1AjG4kPZtTlEhqkrLC1yno",
-    "from": [
-      "Chicane",
-      "Paul van Dyk",
-      "ATB"
-    ]
-  },
-  {
-    "rank": 42,
-    "score": 58,
-    "votes": 7,
-    "name": "YORK",
-    "id": "20L5MecnuNujUE6imrfK0Q",
-    "from": [
-      "Chicane",
-      "Paul van Dyk",
-      "Solarstone"
-    ]
-  },
-  {
-    "rank": 43,
-    "score": 56,
-    "votes": 5,
-    "name": "Felix Da Housecat",
-    "id": "4rC8J4M4aOqsQSCP4yoyJI",
-    "from": [
-      "Perry Farrell",
-      "The Chemical Brothers",
-      "Groove Armada"
-    ]
-  },
-  {
     "rank": 44,
-    "score": 56,
+    "score": 58,
     "votes": 6,
+    "name": "The Walking Who",
+    "id": "2rSnDv4mgde9Nrmd29Xv4r",
+    "from": [
+      "Cari Cari",
+      "Magic Shoppe",
+      "Jack Tully & The Seers"
+    ]
+  },
+  {
+    "rank": 45,
+    "score": 57,
+    "votes": 7,
     "name": "4 Strings",
     "id": "2a0fbijQhcaj1hOFp5b3id",
     "from": [
       "Chicane",
       "Paul van Dyk",
-      "YORK"
+      "Motorcycle"
     ]
   },
   {
-    "rank": 45,
+    "rank": 46,
     "score": 56,
     "votes": 7,
     "name": "The Shins",
@@ -540,31 +552,7 @@
     ]
   },
   {
-    "rank": 46,
-    "score": 55,
-    "votes": 5,
-    "name": "The Kinks",
-    "id": "1SQRv42e4PjEYfPhS0Tk9E",
-    "from": [
-      "The Beach Boys",
-      "The Clash",
-      "Jimi Hendrix"
-    ]
-  },
-  {
     "rank": 47,
-    "score": 55,
-    "votes": 3,
-    "name": "Nico",
-    "id": "0IwlY33zbBXN7zlS9DP2Cj",
-    "from": [
-      "Neutral Milk Hotel",
-      "Elliott Smith",
-      "Fiona Apple"
-    ]
-  },
-  {
-    "rank": 48,
     "score": 54,
     "votes": 6,
     "name": "Psychic Ills",
@@ -576,9 +564,21 @@
     ]
   },
   {
+    "rank": 48,
+    "score": 54,
+    "votes": 5,
+    "name": "Deathchant",
+    "id": "540GgzaR1X4qzfRbITNlcM",
+    "from": [
+      "SLIFT",
+      "Green Lung",
+      "Slomosa"
+    ]
+  },
+  {
     "rank": 49,
-    "score": 53,
-    "votes": 4,
+    "score": 54,
+    "votes": 5,
     "name": "The Black Angels",
     "id": "0VNWuGf8SMVU2AerpdhMbP",
     "from": [
@@ -590,16 +590,29 @@
   {
     "rank": 50,
     "score": 53,
-    "votes": 2,
-    "name": "Ween",
-    "id": "3u1ulLq00Y3bfmq9FfjsPu",
+    "votes": 5,
+    "name": "The Kinks",
+    "id": "1SQRv42e4PjEYfPhS0Tk9E",
     "from": [
-      "Neutral Milk Hotel",
-      "The Flaming Lips"
+      "The Beach Boys",
+      "The Clash",
+      "Jimi Hendrix"
     ]
   },
   {
     "rank": 51,
+    "score": 53,
+    "votes": 6,
+    "name": "The Mystery Lights",
+    "id": "6AQxkjJQfz7CNjwZ5CTqJX",
+    "from": [
+      "Mr. Airplane Man",
+      "Magic Shoppe",
+      "The Brian Jonestown Massacre"
+    ]
+  },
+  {
+    "rank": 52,
     "score": 52,
     "votes": 5,
     "name": "R.E.M.",
@@ -611,20 +624,67 @@
     ]
   },
   {
-    "rank": 52,
+    "rank": 53,
     "score": 52,
-    "votes": 5,
-    "name": "Death In Vegas",
-    "id": "5aj3LEYRbuaabjjHkj5oE1",
+    "votes": 11,
+    "name": "Dozer",
+    "id": "57VFYrmiB0eCM2qXZmV96N",
     "from": [
-      "Perry Farrell",
-      "The Brian Jonestown Massacre",
-      "UNKLE"
+      "Sasquatch",
+      "Slomosa",
+      "Valley of the Sun"
     ]
   },
   {
-    "rank": 53,
-    "score": 51,
+    "rank": 54,
+    "score": 52,
+    "votes": 7,
+    "name": "Glyders",
+    "id": "3vgdmH6Q6pCVsQbDanBHoV",
+    "from": [
+      "Mr. Airplane Man",
+      "Magic Shoppe",
+      "Jack Tully & The Seers"
+    ]
+  },
+  {
+    "rank": 55,
+    "score": 50,
+    "votes": 2,
+    "name": "Ween",
+    "id": "3u1ulLq00Y3bfmq9FfjsPu",
+    "from": [
+      "Neutral Milk Hotel",
+      "The Flaming Lips"
+    ]
+  },
+  {
+    "rank": 56,
+    "score": 50,
+    "votes": 13,
+    "name": "Meniscus",
+    "id": "6h1Z9DOWJlUEN07cR3j1C6",
+    "from": [
+      "Tides From Nebula",
+      "Maserati",
+      "sleepmakeswaves"
+    ]
+  },
+  {
+    "rank": 57,
+    "score": 50,
+    "votes": 12,
+    "name": "Collapse Under The Empire",
+    "id": "34OB6veglJfOx8CzSsu0XY",
+    "from": [
+      "Tides From Nebula",
+      "Maserati",
+      "sleepmakeswaves"
+    ]
+  },
+  {
+    "rank": 58,
+    "score": 49,
     "votes": 5,
     "name": "The Doors",
     "id": "22WZ7M8sxp5THdruNY3gXt",
@@ -635,55 +695,7 @@
     ]
   },
   {
-    "rank": 54,
-    "score": 51,
-    "votes": 6,
-    "name": "The Walking Who",
-    "id": "2rSnDv4mgde9Nrmd29Xv4r",
-    "from": [
-      "Cari Cari",
-      "Magic Shoppe",
-      "Room Service"
-    ]
-  },
-  {
-    "rank": 55,
-    "score": 51,
-    "votes": 3,
-    "name": "Black Country, New Road",
-    "id": "3PP6ghmOlDl2jaKaH0avUN",
-    "from": [
-      "Neutral Milk Hotel",
-      "Elliott Smith",
-      "The Smile"
-    ]
-  },
-  {
-    "rank": 56,
-    "score": 50,
-    "votes": 3,
-    "name": "Geese",
-    "id": "0WCo84qtCKfbyIf1lqQWB4",
-    "from": [
-      "Neutral Milk Hotel",
-      "Angine de Poitrine",
-      "LCD Soundsystem"
-    ]
-  },
-  {
-    "rank": 57,
-    "score": 50,
-    "votes": 6,
-    "name": "The Mystery Lights",
-    "id": "6AQxkjJQfz7CNjwZ5CTqJX",
-    "from": [
-      "Mr. Airplane Man",
-      "The Brian Jonestown Massacre",
-      "Magic Shoppe"
-    ]
-  },
-  {
-    "rank": 58,
+    "rank": 59,
     "score": 49,
     "votes": 4,
     "name": "Depeche Mode",
@@ -695,86 +707,43 @@
     ]
   },
   {
-    "rank": 59,
-    "score": 49,
-    "votes": 2,
-    "name": "Cameron Winter",
-    "id": "0kGweFvHWUfh6oLnookVeO",
-    "from": [
-      "Neutral Milk Hotel",
-      "Elliott Smith"
-    ]
-  },
-  {
     "rank": 60,
-    "score": 49,
-    "votes": 2,
-    "name": "Car Seat Headrest",
-    "id": "5PbpKlxQE0Ktl5lcNABoFf",
+    "score": 48,
+    "votes": 10,
+    "name": "pg.lost",
+    "id": "6YK58h9BCYpFNv10fsMwoS",
     "from": [
-      "Neutral Milk Hotel",
-      "Elliott Smith"
+      "Tides From Nebula",
+      "Maserati",
+      "sleepmakeswaves"
     ]
   },
   {
     "rank": 61,
-    "score": 49,
-    "votes": 2,
-    "name": "Carissa's Wierd",
-    "id": "5VnYwYnG7QmpzQtxyubIwh",
+    "score": 48,
+    "votes": 3,
+    "name": "Black Country, New Road",
+    "id": "3PP6ghmOlDl2jaKaH0avUN",
     "from": [
       "Neutral Milk Hotel",
-      "Elliott Smith"
+      "Elliott Smith",
+      "The Smile"
     ]
   },
   {
     "rank": 62,
-    "score": 49,
-    "votes": 2,
-    "name": "Sun Kil Moon",
-    "id": "4G0XDEk7RbA4BBCTs917U9",
+    "score": 48,
+    "votes": 8,
+    "name": "Future Islands",
+    "id": "1WvvwcQx0tj6NdDhZZ2zZz",
     "from": [
-      "Neutral Milk Hotel",
-      "Elliott Smith"
+      "Arcade Fire",
+      "The National",
+      "Still Corners"
     ]
   },
   {
     "rank": 63,
-    "score": 49,
-    "votes": 2,
-    "name": "The Microphones",
-    "id": "7Ht57YadlBXcFJDK3plmhO",
-    "from": [
-      "Neutral Milk Hotel",
-      "Elliott Smith"
-    ]
-  },
-  {
-    "rank": 64,
-    "score": 49,
-    "votes": 13,
-    "name": "Meniscus",
-    "id": "6h1Z9DOWJlUEN07cR3j1C6",
-    "from": [
-      "Tides From Nebula",
-      "Maserati",
-      "sleepmakeswaves"
-    ]
-  },
-  {
-    "rank": 65,
-    "score": 49,
-    "votes": 12,
-    "name": "Collapse Under The Empire",
-    "id": "34OB6veglJfOx8CzSsu0XY",
-    "from": [
-      "Tides From Nebula",
-      "Maserati",
-      "sleepmakeswaves"
-    ]
-  },
-  {
-    "rank": 66,
     "score": 48,
     "votes": 5,
     "name": "The Verve",
@@ -786,44 +755,98 @@
     ]
   },
   {
+    "rank": 64,
+    "score": 47,
+    "votes": 6,
+    "name": "Harry Styles",
+    "id": "6KImCVD70vtIoJWnq6nGn3",
+    "from": [
+      "Taylor Swift",
+      "Sufjan Stevens",
+      "RAYE"
+    ]
+  },
+  {
+    "rank": 65,
+    "score": 47,
+    "votes": 3,
+    "name": "Geese",
+    "id": "0WCo84qtCKfbyIf1lqQWB4",
+    "from": [
+      "Neutral Milk Hotel",
+      "Angine de Poitrine",
+      "LCD Soundsystem"
+    ]
+  },
+  {
+    "rank": 66,
+    "score": 47,
+    "votes": 2,
+    "name": "Cameron Winter",
+    "id": "0kGweFvHWUfh6oLnookVeO",
+    "from": [
+      "Neutral Milk Hotel",
+      "Elliott Smith"
+    ]
+  },
+  {
     "rank": 67,
     "score": 47,
-    "votes": 10,
-    "name": "pg.lost",
-    "id": "6YK58h9BCYpFNv10fsMwoS",
+    "votes": 2,
+    "name": "Car Seat Headrest",
+    "id": "5PbpKlxQE0Ktl5lcNABoFf",
     "from": [
-      "Tides From Nebula",
-      "Maserati",
-      "sleepmakeswaves"
+      "Neutral Milk Hotel",
+      "Elliott Smith"
     ]
   },
   {
     "rank": 68,
     "score": 47,
-    "votes": 9,
-    "name": "1000mods",
-    "id": "7EgAHTw2PMP7a1tAEtue89",
+    "votes": 2,
+    "name": "Carissa's Wierd",
+    "id": "5VnYwYnG7QmpzQtxyubIwh",
     "from": [
-      "All Them Witches",
-      "Valley of the Sun",
-      "Greenleaf"
+      "Neutral Milk Hotel",
+      "Elliott Smith"
     ]
   },
   {
     "rank": 69,
     "score": 47,
-    "votes": 7,
-    "name": "Future Islands",
-    "id": "1WvvwcQx0tj6NdDhZZ2zZz",
+    "votes": 2,
+    "name": "Nico",
+    "id": "0IwlY33zbBXN7zlS9DP2Cj",
     "from": [
-      "Arcade Fire",
-      "The National",
-      "Still Corners"
+      "Neutral Milk Hotel",
+      "Elliott Smith"
     ]
   },
   {
     "rank": 70,
-    "score": 46,
+    "score": 47,
+    "votes": 2,
+    "name": "Sun Kil Moon",
+    "id": "4G0XDEk7RbA4BBCTs917U9",
+    "from": [
+      "Neutral Milk Hotel",
+      "Elliott Smith"
+    ]
+  },
+  {
+    "rank": 71,
+    "score": 47,
+    "votes": 2,
+    "name": "The Microphones",
+    "id": "7Ht57YadlBXcFJDK3plmhO",
+    "from": [
+      "Neutral Milk Hotel",
+      "Elliott Smith"
+    ]
+  },
+  {
+    "rank": 72,
+    "score": 47,
     "votes": 4,
     "name": "The Replacements",
     "id": "4WPY0N74T3KUja57xMQTZ3",
@@ -834,68 +857,8 @@
     ]
   },
   {
-    "rank": 71,
-    "score": 46,
-    "votes": 5,
-    "name": "Harry Styles",
-    "id": "6KImCVD70vtIoJWnq6nGn3",
-    "from": [
-      "Taylor Swift",
-      "Sufjan Stevens",
-      "Tame Impala"
-    ]
-  },
-  {
-    "rank": 72,
-    "score": 46,
-    "votes": 4,
-    "name": "Tom Petty",
-    "id": "2UZMlIwnkgAEDBsw1Rejkn",
-    "from": [
-      "ZZ Top",
-      "Dire Straits",
-      "Led Zeppelin"
-    ]
-  },
-  {
     "rank": 73,
     "score": 46,
-    "votes": 4,
-    "name": "Steppenwolf",
-    "id": "1WRM9i067hd2ujxxi8FI3m",
-    "from": [
-      "ZZ Top",
-      "Led Zeppelin",
-      "Jimi Hendrix"
-    ]
-  },
-  {
-    "rank": 74,
-    "score": 46,
-    "votes": 4,
-    "name": "The Who",
-    "id": "67ea9eGLXYMsO2eYQRui3w",
-    "from": [
-      "ZZ Top",
-      "Led Zeppelin",
-      "Jimi Hendrix"
-    ]
-  },
-  {
-    "rank": 75,
-    "score": 46,
-    "votes": 7,
-    "name": "Glyders",
-    "id": "3vgdmH6Q6pCVsQbDanBHoV",
-    "from": [
-      "Mr. Airplane Man",
-      "Magic Shoppe",
-      "Room Service"
-    ]
-  },
-  {
-    "rank": 76,
-    "score": 45,
     "votes": 8,
     "name": "Leech",
     "id": "21DtKSgtPS1mEUQsSl6y6Y",
@@ -906,7 +869,55 @@
     ]
   },
   {
+    "rank": 74,
+    "score": 46,
+    "votes": 5,
+    "name": "Worries And Other Plants",
+    "id": "4OSvbuo6zLLwKdf0Rp9nRc",
+    "from": [
+      "Cari Cari",
+      "Jack Tully & The Seers",
+      "Room Service"
+    ]
+  },
+  {
+    "rank": 75,
+    "score": 45,
+    "votes": 4,
+    "name": "Steppenwolf",
+    "id": "1WRM9i067hd2ujxxi8FI3m",
+    "from": [
+      "ZZ Top",
+      "Led Zeppelin",
+      "Jimi Hendrix"
+    ]
+  },
+  {
+    "rank": 76,
+    "score": 45,
+    "votes": 4,
+    "name": "The Who",
+    "id": "67ea9eGLXYMsO2eYQRui3w",
+    "from": [
+      "ZZ Top",
+      "Led Zeppelin",
+      "Jimi Hendrix"
+    ]
+  },
+  {
     "rank": 77,
+    "score": 45,
+    "votes": 4,
+    "name": "Tom Petty",
+    "id": "2UZMlIwnkgAEDBsw1Rejkn",
+    "from": [
+      "ZZ Top",
+      "Dire Straits",
+      "Led Zeppelin"
+    ]
+  },
+  {
+    "rank": 78,
     "score": 45,
     "votes": 4,
     "name": "Bruce Springsteen",
@@ -918,17 +929,19 @@
     ]
   },
   {
-    "rank": 78,
+    "rank": 79,
     "score": 45,
-    "votes": 1,
-    "name": "Avantgardet",
-    "id": "7eX1F6FIRszrebMLdM1BpQ",
+    "votes": 8,
+    "name": "Jakob",
+    "id": "0SBEeMzVANjUpI6gTQdTic",
     "from": [
-      "Les Big Byrd"
+      "Tides From Nebula",
+      "Maserati",
+      "sleepmakeswaves"
     ]
   },
   {
-    "rank": 79,
+    "rank": 80,
     "score": 45,
     "votes": 3,
     "name": "Lana Del Rey",
@@ -940,7 +953,7 @@
     ]
   },
   {
-    "rank": 80,
+    "rank": 81,
     "score": 45,
     "votes": 4,
     "name": "The Cranberries",
@@ -952,43 +965,41 @@
     ]
   },
   {
-    "rank": 81,
-    "score": 44,
-    "votes": 8,
-    "name": "Jakob",
-    "id": "0SBEeMzVANjUpI6gTQdTic",
-    "from": [
-      "Tides From Nebula",
-      "Maserati",
-      "sleepmakeswaves"
-    ]
-  },
-  {
     "rank": 82,
     "score": 44,
-    "votes": 11,
-    "name": "Dozer",
-    "id": "57VFYrmiB0eCM2qXZmV96N",
+    "votes": 1,
+    "name": "Avantgardet",
+    "id": "7eX1F6FIRszrebMLdM1BpQ",
     "from": [
-      "Slomosa",
-      "Sasquatch",
-      "Valley of the Sun"
+      "Les Big Byrd"
     ]
   },
   {
     "rank": 83,
-    "score": 43,
+    "score": 44,
     "votes": 4,
-    "name": "Iggy Pop",
-    "id": "33EUXrFKGjpUSGacqEHhU4",
+    "name": "Guns N' Roses",
+    "id": "3qm84nBOXUEQ2vnTfUTTFC",
     "from": [
-      "New Order",
-      "The Clash",
-      "Joy Division"
+      "Pink Floyd",
+      "Black Sabbath",
+      "Metallica"
     ]
   },
   {
     "rank": 84,
+    "score": 44,
+    "votes": 3,
+    "name": "Van Halen",
+    "id": "2cnMpRsOVqtPMfq7YiFE6K",
+    "from": [
+      "ZZ Top",
+      "Black Sabbath",
+      "Led Zeppelin"
+    ]
+  },
+  {
+    "rank": 85,
     "score": 43,
     "votes": 4,
     "name": "Mazzy Star",
@@ -1000,31 +1011,31 @@
     ]
   },
   {
-    "rank": 85,
-    "score": 43,
-    "votes": 3,
-    "name": "FC Kahuna",
-    "id": "1UQ5GQDdYPKgbIEn9sMiSg",
-    "from": [
-      "Perry Farrell",
-      "UNKLE",
-      "Orbital"
-    ]
-  },
-  {
     "rank": 86,
     "score": 43,
-    "votes": 3,
-    "name": "Leftfield",
-    "id": "72hqBMsw7x5jnfxxwkii8L",
+    "votes": 4,
+    "name": "Iggy Pop",
+    "id": "33EUXrFKGjpUSGacqEHhU4",
     "from": [
-      "Perry Farrell",
-      "UNKLE",
-      "Orbital"
+      "New Order",
+      "The Clash",
+      "Joy Division"
     ]
   },
   {
     "rank": 87,
+    "score": 43,
+    "votes": 4,
+    "name": "Psychic Bloom",
+    "id": "3gnvv8S9QthwVbtxiuLk0y",
+    "from": [
+      "Mr. Airplane Man",
+      "Magic Shoppe",
+      "The Confederate Dead"
+    ]
+  },
+  {
+    "rank": 88,
     "score": 42,
     "votes": 5,
     "name": "Gang Of Four",
@@ -1036,43 +1047,19 @@
     ]
   },
   {
-    "rank": 88,
-    "score": 42,
-    "votes": 4,
-    "name": "R Plus",
-    "id": "0lnAZ68xKGysVy084bTQmh",
-    "from": [
-      "Perry Farrell",
-      "Röyksopp",
-      "Beki Mari"
-    ]
-  },
-  {
     "rank": 89,
     "score": 42,
-    "votes": 3,
-    "name": "Simon & Garfunkel",
-    "id": "70cRZdQywnSFp9pnc2WTCE",
+    "votes": 12,
+    "name": "John Garcia",
+    "id": "5Hr53UjzhLt2qU7XL7OFh8",
     "from": [
-      "The Beach Boys",
-      "Dusty Springfield",
-      "The Beatles"
+      "Sasquatch",
+      "Valley of the Sun",
+      "Greenleaf"
     ]
   },
   {
     "rank": 90,
-    "score": 42,
-    "votes": 3,
-    "name": "Van Halen",
-    "id": "2cnMpRsOVqtPMfq7YiFE6K",
-    "from": [
-      "ZZ Top",
-      "Black Sabbath",
-      "Led Zeppelin"
-    ]
-  },
-  {
-    "rank": 91,
     "score": 42,
     "votes": 6,
     "name": "Band of Horses",
@@ -1084,53 +1071,79 @@
     ]
   },
   {
-    "rank": 92,
-    "score": 42,
-    "votes": 1,
-    "name": "American Football",
-    "id": "5FwydyGVcsQllnM4xM6jw4",
+    "rank": 91,
+    "score": 41,
+    "votes": 6,
+    "name": "William Orbit",
+    "id": "2AHGrNDMKFi8rHqQ8kJqfl",
     "from": [
-      "Neutral Milk Hotel"
+      "Chicane",
+      "Orbital",
+      "Leftfield"
     ]
   },
   {
-    "rank": 93,
+    "rank": 92,
     "score": 41,
-    "votes": 3,
+    "votes": 4,
     "name": "Jakatta",
     "id": "2kQ4ttxqjuXRDMmsYXHlZD",
     "from": [
       "Chicane",
       "Orbital",
-      "Groove Armada"
+      "Leftfield"
+    ]
+  },
+  {
+    "rank": 93,
+    "score": 41,
+    "votes": 9,
+    "name": "1000mods",
+    "id": "7EgAHTw2PMP7a1tAEtue89",
+    "from": [
+      "All Them Witches",
+      "Valley of the Sun",
+      "Greenleaf"
     ]
   },
   {
     "rank": 94,
-    "score": 41,
-    "votes": 6,
-    "name": "REZN",
-    "id": "3pDqLo5LnCyCBxhKZygkfK",
+    "score": 40,
+    "votes": 13,
+    "name": "Earthless",
+    "id": "0nsphA9KDqbJ64duYRoEBi",
     "from": [
-      "Khan",
-      "Green Lung",
-      "Elder"
+      "Causa Sui",
+      "The Kings Of Frog Island",
+      "Uncle Acid & The Deadbeats"
     ]
   },
   {
     "rank": 95,
     "score": 40,
-    "votes": 5,
-    "name": "Worries And Other Plants",
-    "id": "4OSvbuo6zLLwKdf0Rp9nRc",
+    "votes": 6,
+    "name": "The Everywheres",
+    "id": "5aigDdW1JMwlIHdOgn8JG6",
     "from": [
-      "Cari Cari",
-      "Room Service",
-      "Jack Tully & The Seers"
+      "Magic Shoppe",
+      "Jack Tully & The Seers",
+      "The Confederate Dead"
     ]
   },
   {
     "rank": 96,
+    "score": 40,
+    "votes": 3,
+    "name": "Hippie Death Cult",
+    "id": "4IZavjyt6nf7m5fq31pjXl",
+    "from": [
+      "SLIFT",
+      "Green Lung",
+      "Sons of Arrakis"
+    ]
+  },
+  {
+    "rank": 97,
     "score": 40,
     "votes": 4,
     "name": "Duran Duran",
@@ -1142,79 +1155,19 @@
     ]
   },
   {
-    "rank": 97,
-    "score": 40,
-    "votes": 4,
-    "name": "Lady Gaga",
-    "id": "1HY2Jd0NmPuamShAr6KMms",
-    "from": [
-      "Taylor Swift",
-      "Michael Jackson",
-      "Dua Lipa"
-    ]
-  },
-  {
     "rank": 98,
     "score": 40,
-    "votes": 5,
-    "name": "William Orbit",
-    "id": "2AHGrNDMKFi8rHqQ8kJqfl",
-    "from": [
-      "Chicane",
-      "Orbital",
-      "Sasha"
-    ]
-  },
-  {
-    "rank": 99,
-    "score": 40,
-    "votes": 15,
-    "name": "Asteroid",
-    "id": "7xpOvrTzp3BeaBJQ3LPp1n",
-    "from": [
-      "Greenleaf",
-      "The Kings Of Frog Island",
-      "Black Lung"
-    ]
-  },
-  {
-    "rank": 100,
-    "score": 40,
-    "votes": 4,
-    "name": "Psychic Bloom",
-    "id": "3gnvv8S9QthwVbtxiuLk0y",
-    "from": [
-      "Mr. Airplane Man",
-      "Magic Shoppe",
-      "The Confederate Dead"
-    ]
-  },
-  {
-    "rank": 101,
-    "score": 39,
     "votes": 3,
-    "name": "Elton John",
-    "id": "3PhoLpVuITZKcymswpck5b",
+    "name": "Simon & Garfunkel",
+    "id": "70cRZdQywnSFp9pnc2WTCE",
     "from": [
       "The Beach Boys",
-      "U2",
+      "Dusty Springfield",
       "The Beatles"
     ]
   },
   {
-    "rank": 102,
-    "score": 39,
-    "votes": 3,
-    "name": "Guns N' Roses",
-    "id": "3qm84nBOXUEQ2vnTfUTTFC",
-    "from": [
-      "Pink Floyd",
-      "Black Sabbath",
-      "Metallica"
-    ]
-  },
-  {
-    "rank": 103,
+    "rank": 99,
     "score": 39,
     "votes": 4,
     "name": "The Strokes",
@@ -1226,66 +1179,41 @@
     ]
   },
   {
-    "rank": 104,
+    "rank": 100,
     "score": 39,
-    "votes": 2,
-    "name": "Timo Maas",
-    "id": "1nN9sUUgtCl0Z9ciCLc48Q",
+    "votes": 1,
+    "name": "American Football",
+    "id": "5FwydyGVcsQllnM4xM6jw4",
     "from": [
-      "Perry Farrell",
-      "UNKLE"
+      "Neutral Milk Hotel"
     ]
   },
   {
-    "rank": 105,
+    "rank": 101,
     "score": 39,
-    "votes": 4,
-    "name": "Echo & the Bunnymen",
-    "id": "0fgYKF9Avljex0L9Wt5b8Z",
+    "votes": 8,
+    "name": "Yeah Yeah Yeahs",
+    "id": "3TNt4aUIxgfy9aoaft5Jj2",
     "from": [
-      "New Order",
-      "Joy Division",
-      "The Jesus and Mary Chain"
+      "The Chemical Brothers",
+      "Phantogram",
+      "Caesars"
     ]
   },
   {
-    "rank": 106,
+    "rank": 102,
     "score": 39,
-    "votes": 4,
-    "name": "The Psychedelic Furs",
-    "id": "0O0lrN34wrcuBenkqlEDZe",
+    "votes": 5,
+    "name": "Bad Liquor Pond",
+    "id": "7imW1gilHVtMtkH6WfLGhQ",
     "from": [
-      "New Order",
-      "Joy Division",
-      "The Jesus and Mary Chain"
+      "Magic Shoppe",
+      "Night Beats",
+      "The Confederate Dead"
     ]
   },
   {
-    "rank": 107,
-    "score": 39,
-    "votes": 4,
-    "name": "The The",
-    "id": "7cKtqv9cYVlOwnuCFH95ce",
-    "from": [
-      "New Order",
-      "Joy Division",
-      "The Jesus and Mary Chain"
-    ]
-  },
-  {
-    "rank": 108,
-    "score": 39,
-    "votes": 6,
-    "name": "Margarita Witch Cult",
-    "id": "6W9xe2luexTCcijzAN1TIK",
-    "from": [
-      "Green Lung",
-      "Slomosa",
-      "Black Lung"
-    ]
-  },
-  {
-    "rank": 109,
+    "rank": 103,
     "score": 39,
     "votes": 6,
     "name": "Galaxie 500",
@@ -1297,19 +1225,67 @@
     ]
   },
   {
-    "rank": 110,
-    "score": 38,
-    "votes": 12,
-    "name": "Earthless",
-    "id": "0nsphA9KDqbJ64duYRoEBi",
+    "rank": 104,
+    "score": 39,
+    "votes": 5,
+    "name": "Soundgarden",
+    "id": "5xUf6j4upBrXZPg6AI4MRK",
     "from": [
-      "Causa Sui",
-      "The Kings Of Frog Island",
-      "Swan Valley Heights"
+      "Black Sabbath",
+      "Pixies",
+      "Metallica"
     ]
   },
   {
-    "rank": 111,
+    "rank": 105,
+    "score": 38,
+    "votes": 4,
+    "name": "Echo & the Bunnymen",
+    "id": "0fgYKF9Avljex0L9Wt5b8Z",
+    "from": [
+      "New Order",
+      "Joy Division",
+      "The Jesus and Mary Chain"
+    ]
+  },
+  {
+    "rank": 106,
+    "score": 38,
+    "votes": 4,
+    "name": "The Psychedelic Furs",
+    "id": "0O0lrN34wrcuBenkqlEDZe",
+    "from": [
+      "New Order",
+      "Joy Division",
+      "The Jesus and Mary Chain"
+    ]
+  },
+  {
+    "rank": 107,
+    "score": 38,
+    "votes": 4,
+    "name": "The The",
+    "id": "7cKtqv9cYVlOwnuCFH95ce",
+    "from": [
+      "New Order",
+      "Joy Division",
+      "The Jesus and Mary Chain"
+    ]
+  },
+  {
+    "rank": 108,
+    "score": 38,
+    "votes": 6,
+    "name": "Felix Da Housecat",
+    "id": "4rC8J4M4aOqsQSCP4yoyJI",
+    "from": [
+      "The Chemical Brothers",
+      "Perry Farrell",
+      "Underworld"
+    ]
+  },
+  {
+    "rank": 109,
     "score": 38,
     "votes": 3,
     "name": "The Breeders",
@@ -1321,8 +1297,8 @@
     ]
   },
   {
-    "rank": 112,
-    "score": 38,
+    "rank": 110,
+    "score": 37,
     "votes": 4,
     "name": "Paul Oakenfold",
     "id": "5MO2kbaGGA2a8kL4c9qqHq",
@@ -1333,8 +1309,8 @@
     ]
   },
   {
-    "rank": 113,
-    "score": 38,
+    "rank": 111,
+    "score": 37,
     "votes": 5,
     "name": "Solarstone",
     "id": "1PfOXooPSLQhOTNZGrXM90",
@@ -1345,19 +1321,7 @@
     ]
   },
   {
-    "rank": 114,
-    "score": 37,
-    "votes": 7,
-    "name": "Yeah Yeah Yeahs",
-    "id": "3TNt4aUIxgfy9aoaft5Jj2",
-    "from": [
-      "The Chemical Brothers",
-      "Phantogram",
-      "Caesars"
-    ]
-  },
-  {
-    "rank": 115,
+    "rank": 112,
     "score": 37,
     "votes": 3,
     "name": "Fragma",
@@ -1369,7 +1333,7 @@
     ]
   },
   {
-    "rank": 116,
+    "rank": 113,
     "score": 37,
     "votes": 3,
     "name": "The Thrillseekers",
@@ -1381,14 +1345,51 @@
     ]
   },
   {
+    "rank": 114,
+    "score": 37,
+    "votes": 6,
+    "name": "Karma To Burn",
+    "id": "1tMtHqVsdmW0Yj9f4YnnHq",
+    "from": [
+      "Sasquatch",
+      "Slomosa",
+      "Valley of the Sun"
+    ]
+  },
+  {
+    "rank": 115,
+    "score": 37,
+    "votes": 3,
+    "name": "Elton John",
+    "id": "3PhoLpVuITZKcymswpck5b",
+    "from": [
+      "The Beach Boys",
+      "U2",
+      "The Beatles"
+    ]
+  },
+  {
+    "rank": 116,
+    "score": 37,
+    "votes": 9,
+    "name": "Hermano",
+    "id": "0x7UDEGg5P2hFiaQFHeXPy",
+    "from": [
+      "Sasquatch",
+      "Valley of the Sun",
+      "Greenleaf"
+    ]
+  },
+  {
     "rank": 117,
     "score": 37,
-    "votes": 2,
-    "name": "Fluke",
-    "id": "2YzUXecwzcOdlJsnpnJfkJ",
+    "votes": 3,
+    "name": "Blue Öyster Cult",
+    "id": "00tVTdpEhQQw1bqdu8RCx2",
     "from": [
-      "Perry Farrell",
-      "Orbital"
+      "Black Sabbath",
+      "Led Zeppelin",
+      "Jimi Hendrix"
     ]
   },
   {
@@ -1405,24 +1406,25 @@
   },
   {
     "rank": 119,
-    "score": 37,
-    "votes": 2,
-    "name": "Tonstartssbandht",
-    "id": "0ZoYAbDGICaSPSfTTvworW",
+    "score": 36,
+    "votes": 5,
+    "name": "Miley Cyrus",
+    "id": "5YGY8feqx7naU7z4HrwZM6",
     "from": [
-      "Papa M",
-      "Spacemen 3"
+      "Taylor Swift",
+      "RAYE",
+      "Robyn"
     ]
   },
   {
     "rank": 120,
     "score": 36,
     "votes": 2,
-    "name": "Working Men's Club",
-    "id": "7cCi9XoRu8Y1SyJ9c94fhc",
+    "name": "Tonstartssbandht",
+    "id": "0ZoYAbDGICaSPSfTTvworW",
     "from": [
-      "Perry Farrell",
-      "Andy Bell"
+      "Papa M",
+      "Spacemen 3"
     ]
   },
   {
@@ -1440,29 +1442,17 @@
   {
     "rank": 122,
     "score": 36,
-    "votes": 5,
-    "name": "Bad Liquor Pond",
-    "id": "7imW1gilHVtMtkH6WfLGhQ",
+    "votes": 6,
+    "name": "Gomer Pyle",
+    "id": "55IhkaO47bI9MsOuITMx9S",
     "from": [
-      "Night Beats",
-      "Magic Shoppe",
-      "The Warlocks"
+      "Khan",
+      "Causa Sui",
+      "Weedpecker"
     ]
   },
   {
     "rank": 123,
-    "score": 36,
-    "votes": 6,
-    "name": "Moby",
-    "id": "3OsRAKCvk37zwYcnzRf5XF",
-    "from": [
-      "The Chemical Brothers",
-      "Röyksopp",
-      "Still Corners"
-    ]
-  },
-  {
-    "rank": 124,
     "score": 36,
     "votes": 4,
     "name": "Fugazi",
@@ -1474,27 +1464,39 @@
     ]
   },
   {
-    "rank": 125,
-    "score": 35,
-    "votes": 10,
-    "name": "If These Trees Could Talk",
-    "id": "2GVzsXcXyU95u2EahzwqN7",
+    "rank": 124,
+    "score": 36,
+    "votes": 4,
+    "name": "Ariana Grande",
+    "id": "66CXWjxzNUsdJxJ2JdwvnR",
     "from": [
-      "Tides From Nebula",
-      "sleepmakeswaves",
-      "God Is An Astronaut"
+      "Taylor Swift",
+      "RAYE",
+      "Dua Lipa"
+    ]
+  },
+  {
+    "rank": 125,
+    "score": 36,
+    "votes": 5,
+    "name": "Wooden Shjips",
+    "id": "35rFgnhlSSYflP4HpC3JM0",
+    "from": [
+      "Night Beats",
+      "The Brian Jonestown Massacre",
+      "The Warlocks"
     ]
   },
   {
     "rank": 126,
-    "score": 35,
-    "votes": 3,
-    "name": "America",
-    "id": "35U9lQaRWSQISxQAB94Meo",
+    "score": 36,
+    "votes": 4,
+    "name": "sombr",
+    "id": "4G9NDjRyZFDlJKMRL8hx3S",
     "from": [
-      "Pink Floyd",
-      "Dire Straits",
-      "The Beatles"
+      "Taylor Swift",
+      "RAYE",
+      "Tame Impala"
     ]
   },
   {
@@ -1512,52 +1514,65 @@
   {
     "rank": 128,
     "score": 35,
-    "votes": 5,
-    "name": "Pulp",
-    "id": "36E7oYfz3LLRto6l2WmDcD",
+    "votes": 4,
+    "name": "Camila Cabello",
+    "id": "4nDoRrQiYLoBzwC5BhVJzF",
     "from": [
-      "The Stone Roses",
-      "The Jesus and Mary Chain",
-      "Noel Gallagher's High Flying Birds"
+      "Taylor Swift",
+      "Ed Sheeran",
+      "Dua Lipa"
     ]
   },
   {
     "rank": 129,
     "score": 35,
-    "votes": 2,
-    "name": "Peter Hook",
-    "id": "7yE0pgnhHPnPk4GZVuEpZM",
+    "votes": 10,
+    "name": "If These Trees Could Talk",
+    "id": "2GVzsXcXyU95u2EahzwqN7",
     "from": [
-      "Perry Farrell",
-      "Public Service Broadcasting"
+      "Tides From Nebula",
+      "sleepmakeswaves",
+      "God Is An Astronaut"
     ]
   },
   {
     "rank": 130,
     "score": 35,
     "votes": 4,
-    "name": "Miley Cyrus",
-    "id": "5YGY8feqx7naU7z4HrwZM6",
+    "name": "Lady Gaga",
+    "id": "1HY2Jd0NmPuamShAr6KMms",
     "from": [
       "Taylor Swift",
-      "Robyn",
+      "RAYE",
       "Dua Lipa"
     ]
   },
   {
     "rank": 131,
     "score": 35,
-    "votes": 5,
-    "name": "Wooden Shjips",
-    "id": "35rFgnhlSSYflP4HpC3JM0",
+    "votes": 3,
+    "name": "Justin Bieber",
+    "id": "1uNFoZAHBGtllmzznpCI3s",
     "from": [
-      "Night Beats",
-      "The Brian Jonestown Massacre",
-      "The Warlocks"
+      "Taylor Swift",
+      "Ed Sheeran",
+      "Post Malone"
     ]
   },
   {
     "rank": 132,
+    "score": 35,
+    "votes": 11,
+    "name": "Yawning Man",
+    "id": "2d06W6CY8NotPTPdIAgVoe",
+    "from": [
+      "Causa Sui",
+      "The Kings Of Frog Island",
+      "Elder"
+    ]
+  },
+  {
+    "rank": 133,
     "score": 35,
     "votes": 3,
     "name": "Roy Orbison",
@@ -1569,41 +1584,43 @@
     ]
   },
   {
-    "rank": 133,
-    "score": 35,
-    "votes": 1,
-    "name": "Nalin & Kane",
-    "id": "6JUsbe4yjY4fZbXTtpyfh6",
-    "from": [
-      "Chicane"
-    ]
-  },
-  {
     "rank": 134,
     "score": 35,
-    "votes": 3,
-    "name": "Fujiya & Miyagi",
-    "id": "0j2MwhbFTvquOBhs3LeIfU",
+    "votes": 7,
+    "name": "Astroqueen",
+    "id": "1Zxl7JC5lyI1JAYZyiZhAo",
     "from": [
-      "Perry Farrell",
-      "The Limiñanas",
-      "Soulwax"
+      "Sasquatch",
+      "Greenleaf",
+      "Swan Valley Heights"
     ]
   },
   {
     "rank": 135,
     "score": 35,
-    "votes": 11,
-    "name": "John Garcia",
-    "id": "5Hr53UjzhLt2qU7XL7OFh8",
+    "votes": 5,
+    "name": "The Auras",
+    "id": "7xdQekPhmhJvKUTJQDjqzt",
     "from": [
-      "Sasquatch",
-      "Valley of the Sun",
-      "Greenleaf"
+      "Magic Shoppe",
+      "The Confederate Dead",
+      "The Warlocks"
     ]
   },
   {
     "rank": 136,
+    "score": 35,
+    "votes": 4,
+    "name": "America",
+    "id": "35U9lQaRWSQISxQAB94Meo",
+    "from": [
+      "Pink Floyd",
+      "Dire Straits",
+      "The Beatles"
+    ]
+  },
+  {
+    "rank": 137,
     "score": 35,
     "votes": 4,
     "name": "Katy Perry",
@@ -1615,53 +1632,17 @@
     ]
   },
   {
-    "rank": 137,
-    "score": 34,
-    "votes": 3,
-    "name": "sombr",
-    "id": "4G9NDjRyZFDlJKMRL8hx3S",
-    "from": [
-      "Taylor Swift",
-      "Tame Impala",
-      "Lana Del Rey"
-    ]
-  },
-  {
     "rank": 138,
-    "score": 34,
-    "votes": 3,
-    "name": "Ariana Grande",
-    "id": "66CXWjxzNUsdJxJ2JdwvnR",
+    "score": 35,
+    "votes": 1,
+    "name": "Nalin & Kane",
+    "id": "6JUsbe4yjY4fZbXTtpyfh6",
     "from": [
-      "Taylor Swift",
-      "Dua Lipa",
-      "Lana Del Rey"
+      "Chicane"
     ]
   },
   {
     "rank": 139,
-    "score": 34,
-    "votes": 2,
-    "name": "Mint Royale",
-    "id": "69NjLU6rit8q9XEjL50BOj",
-    "from": [
-      "Perry Farrell",
-      "David Holmes"
-    ]
-  },
-  {
-    "rank": 140,
-    "score": 34,
-    "votes": 2,
-    "name": "Propellerheads",
-    "id": "3Z7thZHrtFvqp8OpPffPKp",
-    "from": [
-      "Perry Farrell",
-      "David Holmes"
-    ]
-  },
-  {
-    "rank": 141,
     "score": 34,
     "votes": 3,
     "name": "Selena Gomez",
@@ -1673,14 +1654,38 @@
     ]
   },
   {
+    "rank": 140,
+    "score": 34,
+    "votes": 14,
+    "name": "Asteroid",
+    "id": "7xpOvrTzp3BeaBJQ3LPp1n",
+    "from": [
+      "The Kings Of Frog Island",
+      "Greenleaf",
+      "Swan Valley Heights"
+    ]
+  },
+  {
+    "rank": 141,
+    "score": 34,
+    "votes": 6,
+    "name": "Moby",
+    "id": "3OsRAKCvk37zwYcnzRf5XF",
+    "from": [
+      "The Chemical Brothers",
+      "Röyksopp",
+      "Still Corners"
+    ]
+  },
+  {
     "rank": 142,
     "score": 34,
     "votes": 2,
-    "name": "Fischerspooner",
-    "id": "5R7K1GezC0jy24v1R2n4x3",
+    "name": "Dua Lipa",
+    "id": "6M2wZ9GZgrQXHCFfjv46we",
     "from": [
-      "Perry Farrell",
-      "Ladytron"
+      "Taylor Swift",
+      "RAYE"
     ]
   },
   {
@@ -1698,37 +1703,35 @@
   {
     "rank": 144,
     "score": 34,
-    "votes": 4,
-    "name": "Soundgarden",
-    "id": "5xUf6j4upBrXZPg6AI4MRK",
+    "votes": 2,
+    "name": "Sabrina Carpenter",
+    "id": "74KM79TiuVKeVCqs8QtB0B",
     "from": [
-      "Black Sabbath",
-      "Pixies",
-      "Metallica"
+      "Taylor Swift",
+      "RAYE"
     ]
   },
   {
     "rank": 145,
     "score": 34,
-    "votes": 3,
-    "name": "Camila Cabello",
-    "id": "4nDoRrQiYLoBzwC5BhVJzF",
+    "votes": 2,
+    "name": "Tate McRae",
+    "id": "45dkTj5sMRSjrmBSBeiHym",
     "from": [
       "Taylor Swift",
-      "Dua Lipa",
-      "Brendon Urie"
+      "RAYE"
     ]
   },
   {
     "rank": 146,
     "score": 34,
-    "votes": 3,
-    "name": "Blue Öyster Cult",
-    "id": "00tVTdpEhQQw1bqdu8RCx2",
+    "votes": 5,
+    "name": "Pulp",
+    "id": "36E7oYfz3LLRto6l2WmDcD",
     "from": [
-      "Black Sabbath",
-      "Led Zeppelin",
-      "Jimi Hendrix"
+      "The Stone Roses",
+      "The Jesus and Mary Chain",
+      "Noel Gallagher's High Flying Birds"
     ]
   },
   {
@@ -1744,25 +1747,26 @@
   },
   {
     "rank": 148,
-    "score": 34,
-    "votes": 2,
-    "name": "Justin Bieber",
-    "id": "1uNFoZAHBGtllmzznpCI3s",
+    "score": 33,
+    "votes": 5,
+    "name": "Margarita Witch Cult",
+    "id": "6W9xe2luexTCcijzAN1TIK",
     "from": [
-      "Taylor Swift",
-      "Post Malone"
+      "Green Lung",
+      "Slomosa",
+      "Psychlona"
     ]
   },
   {
     "rank": 149,
-    "score": 34,
-    "votes": 3,
-    "name": "The Greenhornes",
-    "id": "7sPZakwiHQUWkG1teFE8zv",
+    "score": 33,
+    "votes": 6,
+    "name": "Death In Vegas",
+    "id": "5aj3LEYRbuaabjjHkj5oE1",
     "from": [
-      "Mr. Airplane Man",
+      "Perry Farrell",
       "The Brian Jonestown Massacre",
-      "Mattiel"
+      "UNKLE"
     ]
   },
   {

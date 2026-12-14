@@ -111,6 +111,7 @@ Neutral Milk Hotel
 New Candys
 New Order
 Night Beats
+Nightstalker
 Nils Frahm
 Nilüfer Yanya
 Noel Gallagher's High Flying Birds
@@ -159,6 +160,7 @@ Taylor Swift
 Technicolor Skies
 The Bamboos
 The Beach Boys
+The Black Angels
 The Blackwater Fever
 The Brian Jonestown Massacre
 The Budos Band

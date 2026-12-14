@@ -5,7 +5,7 @@
     "name": "In the style of Sabbath",
     "desc": "",
     "current_folder_id": 0,
-    "snapshot_id": "AAAAFFOVAdC3n1LMoGTISXlHxdxJVWkN"
+    "snapshot_id": "AAAAFYx34qwVIHRv0gwEfGsK7nIxoOK3"
   },
   "tracks": [
     {
@@ -1073,6 +1073,34 @@
       "duration": {
         "secs": 676,
         "nanos": 273000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "6yNV6mjICQiY4aqDLBVsWN",
+      "name": "Heavy Trippin'",
+      "artists": [
+        {
+          "id": "4lypnrJxM8l7ZLtLVucEvk",
+          "name": "Nightstalker"
+        }
+      ],
+      "album": {
+        "id": "0JWaYWMwryqD352PTlKp91",
+        "release_date": "2025-03-14",
+        "name": "Return From The Point of No Return",
+        "artists": [
+          {
+            "id": "4lypnrJxM8l7ZLtLVucEvk",
+            "name": "Nightstalker"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 260,
+        "nanos": 500000000
       },
       "explicit": false
     }

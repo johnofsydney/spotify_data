@@ -1,4 +1,4 @@
-# Albums to hear in full — 2026-12-07
+# Albums to hear in full — 2026-12-14
 
 Ranked by how much I like the artist, whether the album holds their best-known
 tracks, and whether it is new. Excludes the "Elderly Gents Album Club" playlist, best ofs
@@ -6,23 +6,23 @@ and live records, and albums resting after four weeks on the list.
 
 | # | Album | Artist | Year | Why |
 | --- | --- | --- | --- | --- |
-| 1 | The Burden of Restlessness | King Buffalo | 2021 | favourite (89.2); 3 of their top tracks |
-| 2 | Iran Iraq IKEA | Les Big Byrd | 2018 | favourite (52.7); 3 of their top tracks |
-| 3 | II | Mount Hush | 2024 | new to me, via King Buffalo, All Them Witches, Khan; 3 of their top tracks |
-| 4 | 1989 (Deluxe) | Taylor Swift | 2014 | favourite (38.2); 3 of their top tracks |
-| 5 | Twenty | Chicane | 2016 | favourite (43.7); 2 of their top tracks |
-| 6 | The Big Bad Blues | Billy F Gibbons | 2018 | favourite (29.5); 4 of their top tracks |
-| 7 | Lightning At The Door | All Them Witches | 2016 | favourite (34.8); 3 of their top tracks |
-| 8 | Anaana | Cari Cari | 2018 | favourite (29); 4 of their top tracks |
-| 9 | Slomosa | Slomosa | 2020 | favourite (23.9); 5 of their top tracks |
-| 10 | Creatures | Khan | 2023 | favourite (26.5); 4 of their top tracks |
-| 11 | Nya känslor | Junior Brielle | 2026 | new to me, via Les Big Byrd; 9 of their top tracks; new release |
-| 12 | Swansong | Carcass | 1996 | favourite (30.3); 3 of their top tracks |
-| 13 | Hole of Burning Alms | Papa M | 2004 | favourite (35.5); 2 of their top tracks |
-| 14 | Noll personlig utveckling | Jonas Lundqvist | 2026 | new to me, via Les Big Byrd; 8 of their top tracks; new release |
-| 15 | Wolves | Eco | 2016 | favourite (23.7); 4 of their top tracks |
-| 16 | Vol.II | Angine de Poitrine | 2026 | favourite (14.3); 6 of their top tracks; new release |
-| 17 | Sweet Heart Sugar Love | Worries And Other Plants | 2026 | new to me, via Cari Cari, GHOSTWOMAN, José Junior; 6 of their top tracks; new release |
-| 18 | The Glitz; The Glamour | Perry Farrell | 2021 | favourite (41); 1 of their top tracks |
-| 19 | Inventions for the New Season | Maserati | 2007 | favourite (21.3); 4 of their top tracks |
-| 20 | Little Animals | Beasts Of Bourbon | 2007 | favourite (18); 5 of their top tracks |
+| 1 | The Burden of Restlessness | King Buffalo | 2021 | favourite (99.8); 3 of their top tracks |
+| 2 | Dark Waves | Black Lung | 2022 | new to me, via King Buffalo, Khan, Valley of the Sun; 8 of their top tracks |
+| 3 | Songs to Moon | Stoned Jesus | 2026 | new to me, via King Buffalo, SLIFT, All Them Witches; 4 of their top tracks; new release |
+| 4 | Fantasia | SLIFT | 2026 | favourite (23.6); 6 of their top tracks; new release |
+| 5 | Iran Iraq IKEA | Les Big Byrd | 2018 | favourite (44.3); 3 of their top tracks |
+| 6 | Myriad | GAUPA | 2022 | new to me, via King Buffalo, SLIFT, All Them Witches; 4 of their top tracks |
+| 7 | Long Distance Trip | Samsara Blues Experiment | 2010 | new to me, via King Buffalo, All Them Witches, Khan; 4 of their top tracks |
+| 8 | Deep Shades | Savanah | 2015 | new to me, via King Buffalo, Khan, Valley of the Sun; 4 of their top tracks |
+| 9 | 1989 (Deluxe) | Taylor Swift | 2014 | favourite (32.5); 3 of their top tracks |
+| 10 | Anaana | Cari Cari | 2018 | favourite (24.1); 4 of their top tracks |
+| 11 | Twenty | Chicane | 2016 | favourite (34.5); 2 of their top tracks |
+| 12 | You Forgot It In People | Broken Social Scene | 2003 | new to me, via Neutral Milk Hotel, Spiritualized, The Flaming Lips; 8 of their top tracks |
+| 13 | On Avery Island | Neutral Milk Hotel | 1996 | favourite (38.9); 1 of their top tracks |
+| 14 | The Velvet Underground & Nico 45th Anniversary | The Velvet Underground | 1967 | new to me, via Neutral Milk Hotel, Joy Division, Sonic Youth; 5 of their top tracks |
+| 15 | Hunky Dory (2015 Remaster) | David Bowie | 1971 | new to me, via The Beach Boys, Pink Floyd, New Order; 2 of their top tracks |
+| 16 | Mr. Airplane Man | Mr. Airplane Man | 2013 | favourite (17); 5 of their top tracks |
+| 17 | The Spyrals | The Spyrals | 2012 | new to me, via Mr. Airplane Man, Magic Shoppe, Night Beats; 5 of their top tracks |
+| 18 | Hole of Burning Alms | Papa M | 2004 | favourite (25.1); 2 of their top tracks |
+| 19 | Swansong | Carcass | 1996 | favourite (20.3); 3 of their top tracks |
+| 20 | Creatures | Khan | 2023 | favourite (17.1); 4 of their top tracks |

@@ -4,12 +4,12 @@ PRODID:-//spotify_data//gig picker//EN
 CALSCALE:GREGORIAN
 BEGIN:VEVENT
 UID:2027-01-21-dinosaur-jr@spotify_data
-DTSTAMP:20261208T073906Z
+DTSTAMP:20261214T004914Z
 DTSTART:20270121T083000Z
 DTEND:20270121T113000Z
 SUMMARY:Dinosaur Jr. (USA)
 LOCATION:Hordern Pavilion\, 1 Driver Ave\, Moore Park
-DESCRIPTION:Dinosaur Jr. (USA)\n\nDinosaur Jr. (USA): favourite #23\n\nhttp
+DESCRIPTION:Dinosaur Jr. (USA)\n\nDinosaur Jr. (USA): favourite #21\n\nhttp
  s://thehordern.com.au/event/dinosaur-jr/
 URL:https://thehordern.com.au/event/dinosaur-jr/
 END:VEVENT

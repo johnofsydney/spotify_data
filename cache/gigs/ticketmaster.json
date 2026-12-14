@@ -1,642 +1,6 @@
 [
  {
   "source": "ticketmaster",
-  "source_id": "1AKZkfsGkdJGtkU",
-  "start": "2026-12-08T18:00:00+11:00",
-  "date": "2026-12-08",
-  "time": "18:00",
-  "venue": "Sydney Opera House - Forecourt",
-  "venue_id": "KovZpZAaAtlA",
-  "address": "Bennelong Point (Near Circular Quay), Sydney",
-  "suburb": "Sydney",
-  "acts": [
-   {
-    "name": "Suki Waterhouse",
-    "billing": "headline"
-   },
-   {
-    "name": "On The Steps",
-    "billing": "support"
-   }
-  ],
-  "url": "https://www.ticketmaster.com.au/suki-waterhouse-sydney-08-12-2026/event/13006531E63291B6",
-  "free": false,
-  "title": "Suki Waterhouse"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17k_0a",
-  "start": "2026-12-08T19:00:00+11:00",
-  "date": "2026-12-08",
-  "time": "19:00",
-  "venue": "Liberty Hall",
-  "venue_id": "KovZ917Acfp",
-  "address": "Entertainment Quarter, Building 220, Moore Park",
-  "suburb": "Moore Park",
-  "acts": [
-   {
-    "name": "Ministry",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/ministry-farewell-australia-/199909",
-  "free": false,
-  "title": "MINISTRY 'Farewell Australia' "
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17FZxe",
-  "start": "2026-12-09T19:00:00+11:00",
-  "date": "2026-12-09",
-  "time": "19:00",
-  "venue": "Lansdowne Hotel",
-  "venue_id": "KovZ917ApQf",
-  "address": "2-6 City Rd, Chippendale, Sydney",
-  "suburb": "Sydney",
-  "acts": [
-   {
-    "name": "Hana Stretton",
-    "billing": "headline"
-   },
-   {
-    "name": "The Vernon Spring",
-    "billing": "support"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/an-evening-with-hana-stretton-the-vernon-spring-uk-/200882",
-  "free": false,
-  "title": "An evening with Hana Stretton & The Vernon Spring (UK)"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17kbPy",
-  "start": "2026-12-09T19:00:00+11:00",
-  "date": "2026-12-09",
-  "time": "19:00",
-  "venue": "The Vanguard",
-  "venue_id": "KovZpZA6JkkA",
-  "address": "42 King St, Newtown",
-  "suburb": "Newtown",
-  "acts": [
-   {
-    "name": "Nadia Reid",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/nadia-reid/198979",
-  "free": false,
-  "title": "Nadia Reid"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "177Yv0G61Na2DNl",
-  "start": "2026-12-10T18:00:00+11:00",
-  "date": "2026-12-10",
-  "time": "18:00",
-  "venue": "Sydney Opera House - Forecourt",
-  "venue_id": "KovZpZAaAtlA",
-  "address": "Bennelong Point (Near Circular Quay), Sydney",
-  "suburb": "Sydney",
-  "acts": [
-   {
-    "name": "Spacey Jane",
-    "billing": "headline"
-   },
-   {
-    "name": "Telenova",
-    "billing": "support"
-   },
-   {
-    "name": "Armlock",
-    "billing": "support"
-   },
-   {
-    "name": "On The Steps",
-    "billing": "support"
-   }
-  ],
-  "url": "https://www.ticketmaster.com.au/spacey-jane-heading-back-down-under-sydney-10-12-2026/event/130064A8C93FB8EB",
-  "free": false,
-  "title": "Spacey Jane | Heading Back Down Under Australian Tour"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17k9uf",
-  "start": "2026-12-10T19:00:00+11:00",
-  "date": "2026-12-10",
-  "time": "19:00",
-  "venue": "Oxford Art Factory",
-  "venue_id": "KovZpaovYe",
-  "address": "38-46 Oxford St, Sydney",
-  "suburb": "Sydney",
-  "acts": [
-   {
-    "name": "Steve Hogarth",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/steve-hogarth-marillion-h-natural/197354",
-  "free": false,
-  "title": "Steve Hogarth (Marillion) - H Natural"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "1AvGZ_6GkmlvPsa",
-  "start": "2026-12-10T19:00:00+11:00",
-  "date": "2026-12-10",
-  "time": "19:00",
-  "venue": "State Theatre, Sydney",
-  "venue_id": "KovZpa8Qie",
-  "address": "49 Market Street, Sydney",
-  "suburb": "Sydney",
-  "acts": [
-   {
-    "name": "The Ten Tenors",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.ticketmaster.com.au/the-ten-tenors-a-not-so-sydney-10-12-2026/event/1300647BAB065C49",
-  "free": false,
-  "title": "The TEN Tenors: A Not So Silent Night"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17FeQ3",
-  "start": "2026-12-10T21:00:00+11:00",
-  "date": "2026-12-10",
-  "time": "21:00",
-  "venue": "ivy Sydney",
-  "venue_id": "KovZ917ARtW",
-  "address": "330 George Street, Sydney",
-  "suburb": "Sydney",
-  "acts": [
-   {
-    "name": "ivy Thursdays",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/ivy-thursdays-10th-december/202692",
-  "free": false,
-  "title": "ivy Thursdays - 10th December"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "177Yv0G61N3Tjf2",
-  "start": "2026-12-11T18:00:00+11:00",
-  "date": "2026-12-11",
-  "time": "18:00",
-  "venue": "Sydney Opera House - Forecourt",
-  "venue_id": "KovZpZAaAtlA",
-  "address": "Bennelong Point (Near Circular Quay), Sydney",
-  "suburb": "Sydney",
-  "acts": [
-   {
-    "name": "Spacey Jane",
-    "billing": "headline"
-   },
-   {
-    "name": "Telenova",
-    "billing": "support"
-   },
-   {
-    "name": "Armlock",
-    "billing": "support"
-   },
-   {
-    "name": "On The Steps",
-    "billing": "support"
-   }
-  ],
-  "url": "https://www.ticketmaster.com.au/spacey-jane-heading-back-down-under-sydney-11-12-2026/event/130064A8D2FDC50F",
-  "free": false,
-  "title": "Spacey Jane | Heading Back Down Under Australian Tour"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17FZxp",
-  "start": "2026-12-11T18:00:00+11:00",
-  "date": "2026-12-11",
-  "time": "18:00",
-  "venue": "Waywards",
-  "venue_id": "KovZ917AmkG",
-  "address": "324 King St, Newtown",
-  "suburb": "Newtown",
-  "acts": [
-   {
-    "name": "Tasman Keith",
-    "billing": "headline"
-   },
-   {
-    "name": "Kobie Dee",
-    "billing": "support"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/nka-recordings-official-release-party-w-kobie-dee-and-tasman-keith/200896",
-  "free": false,
-  "title": "NKA Recordings Official Release Party w/ Kobie Dee and Tasman Keith"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17FZCo",
-  "start": "2026-12-11T19:00:00+11:00",
-  "date": "2026-12-11",
-  "time": "19:00",
-  "venue": "Oxford Art Factory",
-  "venue_id": "KovZpaovYe",
-  "address": "38-46 Oxford St, Sydney",
-  "suburb": "Sydney",
-  "acts": [
-   {
-    "name": "Shag Rock",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/shag-rock-three-deep-breaths-tour/200391",
-  "free": false,
-  "title": "Shag Rock - Three Deep Breaths Tour"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17FZ3F",
-  "start": "2026-12-11T19:30:00+11:00",
-  "date": "2026-12-11",
-  "time": "19:30",
-  "venue": "Lansdowne Hotel",
-  "venue_id": "KovZ917ApQf",
-  "address": "2-6 City Rd, Chippendale, Sydney",
-  "suburb": "Sydney",
-  "acts": [
-   {
-    "name": "jackzebra",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/jackzebra-zhuang-zhuang-tour/200488",
-  "free": false,
-  "title": "jackzebra - Zhuang Zhuang Tour"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17FeA6",
-  "start": "2026-12-11T19:30:00+11:00",
-  "date": "2026-12-11",
-  "time": "19:30",
-  "venue": "Heaps Normal Health Club",
-  "venue_id": "KovZ917AVL0",
-  "address": "2/10 Brompton Street, Marrickville",
-  "suburb": "Marrickville",
-  "acts": [
-   {
-    "name": "Anna Lunoe",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/anna-lunoe-everything-ep-launch/202147",
-  "free": false,
-  "title": "Anna Lunoe - Everything EP Launch"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17k_kv",
-  "start": "2026-12-11T21:00:00+11:00",
-  "date": "2026-12-11",
-  "time": "21:00",
-  "venue": "Liberty Hall",
-  "venue_id": "KovZ917Acfp",
-  "address": "Entertainment Quarter, Building 220, Moore Park",
-  "suburb": "Moore Park",
-  "acts": [
-   {
-    "name": "jigitz",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/jigitz-australian-tour-2026-/199181",
-  "free": false,
-  "title": "JIGITZ. Australian Tour 2026. "
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17Febw",
-  "start": "2026-12-11T21:00:00+11:00",
-  "date": "2026-12-11",
-  "time": "21:00",
-  "venue": "Chinese Laundry",
-  "venue_id": "KovZ917ARtD",
-  "address": "111 Sussex Street, Sydney",
-  "suburb": "Sydney",
-  "acts": [
-   {
-    "name": "Chinese Laundry",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/chinese-laundry-invites-bump-in-full-venue-takeover-ft-smokey-bubblin-b-uk-inafekt-uk-/202632",
-  "free": false,
-  "title": "Chinese Laundry Invites BUMP IN [FULL VENUE TAKEOVER] FT. SMOKEY BUBBLIN' B [UK] + INAFEKT [UK]"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17FvQ_",
-  "start": "2026-12-11T23:00:00+11:00",
-  "date": "2026-12-11",
-  "time": "23:00",
-  "venue": "Oxford Art Factory",
-  "venue_id": "KovZpaovYe",
-  "address": "38-46 Oxford St, Sydney",
-  "suburb": "Sydney",
-  "acts": [
-   {
-    "name": "Laura King",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/rukus-takeover-oaf/201699",
-  "free": false,
-  "title": "Rukus Takeover @ OAF"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17FZPY",
-  "start": "2026-12-12T14:30:00+11:00",
-  "date": "2026-12-12",
-  "time": "14:30",
-  "venue": "King Street Wharf",
-  "venue_id": "KovZpa8iOe",
-  "address": "The Promenade/ King Street Whrf, Sydney",
-  "suburb": "Sydney",
-  "acts": [
-   {
-    "name": "Black Traffic",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/black-traffic/200970",
-  "free": false,
-  "title": "Black Traffic"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17Fvx8",
-  "start": "2026-12-12T15:00:00+11:00",
-  "date": "2026-12-12",
-  "time": "15:00",
-  "venue": "Heaps Normal Health Club",
-  "venue_id": "KovZ917AVL0",
-  "address": "2/10 Brompton Street, Marrickville",
-  "suburb": "Marrickville",
-  "acts": [
-   {
-    "name": "Caleb Jackson",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/party-favours-caleb-jackson-all-day-long/201890",
-  "free": false,
-  "title": "Party Favours - Caleb Jackson All Day Long"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "1AKZk3oGkd5eIUm",
-  "start": "2026-12-12T17:30:00+11:00",
-  "date": "2026-12-12",
-  "time": "17:30",
-  "venue": "Sydney Opera House - Forecourt",
-  "venue_id": "KovZpZAaAtlA",
-  "address": "Bennelong Point (Near Circular Quay), Sydney",
-  "suburb": "Sydney",
-  "acts": [
-   {
-    "name": "The Amity Affliction",
-    "billing": "headline"
-   },
-   {
-    "name": "On The Steps",
-    "billing": "support"
-   }
-  ],
-  "url": "https://www.ticketmaster.com.au/the-amity-affliction-sydney-12-12-2026/event/13006491CB0A8DAE",
-  "free": false,
-  "title": "The Amity Affliction"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17k_G9",
-  "start": "2026-12-12T19:00:00+11:00",
-  "date": "2026-12-12",
-  "time": "19:00",
-  "venue": "Oxford Art Factory",
-  "venue_id": "KovZpaovYe",
-  "address": "38-46 Oxford St, Sydney",
-  "suburb": "Sydney",
-  "acts": [
-   {
-    "name": "Sophia Stel",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/sophia-stel/199317",
-  "free": false,
-  "title": "SOPHIA STEL"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17FZPZ",
-  "start": "2026-12-12T19:00:00+11:00",
-  "date": "2026-12-12",
-  "time": "19:00",
-  "venue": "Lansdowne Hotel",
-  "venue_id": "KovZ917ApQf",
-  "address": "2-6 City Rd, Chippendale, Sydney",
-  "suburb": "Sydney",
-  "acts": [
-   {
-    "name": "Dappled Cities",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/dappled-cities-granddance-20th-anniversary-shows/200940",
-  "free": false,
-  "title": "Dappled Cities - Granddance 20th Anniversary Shows"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17Fvog",
-  "start": "2026-12-12T19:00:00+11:00",
-  "date": "2026-12-12",
-  "time": "19:00",
-  "venue": "Waywards",
-  "venue_id": "KovZ917AmkG",
-  "address": "324 King St, Newtown",
-  "suburb": "Newtown",
-  "acts": [
-   {
-    "name": "FANGZ",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/fangz-the-final-tour-sydney/201475",
-  "free": false,
-  "title": "FANGZ - The Final Tour | Sydney"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17kb7y",
-  "start": "2026-12-12T19:30:00+11:00",
-  "date": "2026-12-12",
-  "time": "19:30",
-  "venue": "Manning Bar",
-  "venue_id": "KovZpaoZVe",
-  "address": "Manning Rd, Camperdown",
-  "suburb": "Camperdown",
-  "acts": [
-   {
-    "name": "Beherit",
-    "billing": "headline"
-   },
-   {
-    "name": "Portal",
-    "billing": "support"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/beherit-w-special-guests-portal/198139",
-  "free": false,
-  "title": "BEHERIT w/ special guests Portal"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17kbxk",
-  "start": "2026-12-12T21:00:00+11:00",
-  "date": "2026-12-12",
-  "time": "21:00",
-  "venue": "Liberty Hall",
-  "venue_id": "KovZ917Acfp",
-  "address": "Entertainment Quarter, Building 220, Moore Park",
-  "suburb": "Moore Park",
-  "acts": [
-   {
-    "name": "moktar",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/moktar-live-/198886",
-  "free": false,
-  "title": "moktar (LIVE)"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17Fe_d",
-  "start": "2026-12-12T21:00:00+11:00",
-  "date": "2026-12-12",
-  "time": "21:00",
-  "venue": "Chinese Laundry",
-  "venue_id": "KovZ917ARtD",
-  "address": "111 Sussex Street, Sydney",
-  "suburb": "Sydney",
-  "acts": [
-   {
-    "name": "Chinese Laundry",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/chinese-laundry-invites-caleb-jackson-friends-afterparty-in2pol-b2b-james-pepper-all-night-long-/202643",
-  "free": false,
-  "title": "Chinese Laundry Invites CALEB JACKSON & FRIENDS [AFTERPARTY] + IN2POL B2B JAMES PEPPER [ALL NIGHT LONG]"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17kbaI",
-  "start": "2026-12-12T21:00:00+11:00",
-  "date": "2026-12-12",
-  "time": "21:00",
-  "venue": "ivy Sydney",
-  "venue_id": "KovZ917ARtW",
-  "address": "330 George Street, Sydney",
-  "suburb": "Sydney",
-  "acts": [
-   {
-    "name": "Sam Divine",
-    "billing": "headline"
-   },
-   {
-    "name": "Nick Curly",
-    "billing": "support"
-   },
-   {
-    "name": "Murphy's Law",
-    "billing": "support"
-   },
-   {
-    "name": "David Penn",
-    "billing": "support"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/defected-sydney-2026/198268",
-  "free": false,
-  "title": "Defected Sydney 2026"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17k_PA",
-  "start": "2026-12-12T23:00:00+11:00",
-  "date": "2026-12-12",
-  "time": "23:00",
-  "venue": "Oxford Art Factory",
-  "venue_id": "KovZpaovYe",
-  "address": "38-46 Oxford St, Sydney",
-  "suburb": "Sydney",
-  "acts": [
-   {
-    "name": "COTTO",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/cotto-all-night-long/199945",
-  "free": false,
-  "title": "COTTO ALL NIGHT LONG"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17FeZs",
-  "start": "2026-12-13T19:00:00+11:00",
-  "date": "2026-12-13",
-  "time": "19:00",
-  "venue": "The Vanguard",
-  "venue_id": "KovZpZA6JkkA",
-  "address": "42 King St, Newtown",
-  "suburb": "Newtown",
-  "acts": [
-   {
-    "name": "Mowgli",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/mowgli/202031",
-  "free": false,
-  "title": "Mowgli"
- },
- {
-  "source": "ticketmaster",
-  "source_id": "ZFwVzcymWZ17FeaY",
-  "start": "2026-12-13T19:30:00+11:00",
-  "date": "2026-12-13",
-  "time": "19:30",
-  "venue": "Liberty Hall",
-  "venue_id": "KovZ917Acfp",
-  "address": "Entertainment Quarter, Building 220, Moore Park",
-  "suburb": "Moore Park",
-  "acts": [
-   {
-    "name": "Sina Bathaie",
-    "billing": "headline"
-   }
-  ],
-  "url": "https://www.moshtix.com.au/v2/event/sina-bathaie-white-lotus-world-tour-back-together-sydney/202270",
-  "free": false,
-  "title": "Sina Bathaie — White Lotus World Tour: Back Together - Sydney"
- },
- {
-  "source": "ticketmaster",
   "source_id": "ZFwVzcymWZ17k_bp",
   "start": "2026-12-14T19:30:00+11:00",
   "date": "2026-12-14",
@@ -649,11 +13,16 @@
    {
     "name": "Samara Cyn",
     "billing": "headline"
+   },
+   {
+    "name": "Vv Pete",
+    "billing": "support"
    }
   ],
   "url": "https://www.moshtix.com.au/v2/event/samara-cyn-the-detour/199616",
   "free": false,
-  "title": "Samara Cyn - The Detour"
+  "title": "Samara Cyn - The Detour",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -673,7 +42,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/show-me-the-body/200881",
   "free": false,
-  "title": "Show Me The Body"
+  "title": "Show Me The Body",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -693,7 +63,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/f3miii/199090",
   "free": false,
-  "title": "F3MIII"
+  "title": "F3MIII",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -713,7 +84,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/twisted-teens-usa-/199315",
   "free": false,
-  "title": "TWISTED TEENS (USA)"
+  "title": "TWISTED TEENS (USA)",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -741,7 +113,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/2016lyfe-smokedope2016-ghostfacekush-bartesianwater-/200922",
   "free": false,
-  "title": "2016LYFE [smokedope2016] + [ghostfacekush] + [BARTESIANWATER]"
+  "title": "2016LYFE [smokedope2016] + [ghostfacekush] + [BARTESIANWATER]",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -761,7 +134,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/the-gnomes/201093",
   "free": false,
-  "title": "The Gnomes"
+  "title": "The Gnomes",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -781,7 +155,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/sakr/201631",
   "free": false,
-  "title": "Sakr"
+  "title": "Sakr",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -801,7 +176,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/ivy-thursdays-17th-december/202693",
   "free": false,
-  "title": "ivy Thursdays - 17th December"
+  "title": "ivy Thursdays - 17th December",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -821,7 +197,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/-beenwasted/202520",
   "free": false,
-  "title": "#beenwasted"
+  "title": "#beenwasted",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -841,7 +218,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/hard-ons-xmas-shows-3-piece-/201997",
   "free": false,
-  "title": "Hard-Ons Xmas Shows (3-piece)"
+  "title": "Hard-Ons Xmas Shows (3-piece)",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -861,7 +239,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/chaos-in-the-cbd-all-night-long-in-dust-we-trust/201234",
   "free": false,
-  "title": "Chaos In The CBD [All Night Long] - In Dust We Trust"
+  "title": "Chaos In The CBD [All Night Long] - In Dust We Trust",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -881,7 +260,29 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/chinese-laundry-invites-fugitive-takeover-more-tba/202644",
   "free": false,
-  "title": "Chinese Laundry Invites FUGITIVE TAKEOVER + MORE TBA"
+  "title": "Chinese Laundry Invites FUGITIVE TAKEOVER + MORE TBA",
+  "price": null
+ },
+ {
+  "source": "ticketmaster",
+  "source_id": "ZFwVzcymWZ17FeOK",
+  "start": "2026-12-18T21:30:00+11:00",
+  "date": "2026-12-18",
+  "time": "21:30",
+  "venue": "ivy Sydney",
+  "venue_id": "KovZ917ARtW",
+  "address": "330 George Street, Sydney",
+  "suburb": "Sydney",
+  "acts": [
+   {
+    "name": "WAO Superclub",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.moshtix.com.au/v2/event/fri-18-dec-int-guest-dj-terry-wao-superclub/202813",
+  "free": false,
+  "title": "FRI 18 DEC - INT GUEST DJ TERRY @ WAO SUPERCLUB",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -901,7 +302,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/cryptic-shift/201693",
   "free": false,
-  "title": "CRYPTIC SHIFT"
+  "title": "CRYPTIC SHIFT",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -925,7 +327,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/teletech-pres-blk-/203214",
   "free": false,
-  "title": "Teletech pres. blk."
+  "title": "Teletech pres. blk.",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -949,7 +352,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/chinese-laundry-invites-club-sweat-ft-jackie-hollander-usa-more-tba/202645",
   "free": false,
-  "title": "Chinese Laundry Invites CLUB SWEAT FT JACKIE HOLLANDER [USA] + MORE TBA"
+  "title": "Chinese Laundry Invites CLUB SWEAT FT JACKIE HOLLANDER [USA] + MORE TBA",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -969,7 +373,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/azure-ryder/200701",
   "free": false,
-  "title": "Azure Ryder"
+  "title": "Azure Ryder",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -989,7 +394,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/ivy-thursdays-xmas-eve/202695",
   "free": false,
-  "title": "ivy Thursdays XMAS EVE "
+  "title": "ivy Thursdays XMAS EVE ",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1029,7 +435,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/nye-but-gay-2026/200034",
   "free": false,
-  "title": "NYE BUT GAY 2026"
+  "title": "NYE BUT GAY 2026",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1057,7 +464,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/the-last-dance-nye-ft-dusky-friends/196998",
   "free": false,
-  "title": "The Last Dance NYE ft Dusky & Friends"
+  "title": "The Last Dance NYE ft Dusky & Friends",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1137,7 +545,29 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/field-day-2027/199201",
   "free": false,
-  "title": "Field Day 2027"
+  "title": "Field Day 2027",
+  "price": null
+ },
+ {
+  "source": "ticketmaster",
+  "source_id": "ZFwVzcymWZ17FdbS",
+  "start": "2027-01-01T21:30:00+11:00",
+  "date": "2027-01-01",
+  "time": "21:30",
+  "venue": "ivy Sydney",
+  "venue_id": "KovZ917ARtW",
+  "address": "330 George Street, Sydney",
+  "suburb": "Sydney",
+  "acts": [
+   {
+    "name": "WAO Superclub",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.moshtix.com.au/v2/event/fri-01-jan-nyd-ft-colin-hennerz-wao-superclub/203633",
+  "free": false,
+  "title": "FRI 01 JAN - NYD ft. COLIN HENNERZ @ WAO SUPERCLUB",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1157,7 +587,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/chinese-laundry-invites-ivy-lab-farewell-tour-/202298",
   "free": false,
-  "title": "Chinese Laundry Invites IVY LAB [FAREWELL TOUR]"
+  "title": "Chinese Laundry Invites IVY LAB [FAREWELL TOUR]",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1177,7 +608,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/lost-sundays-block-party-january-3-ft-ewan-mcvicar-faster-horses-riordan-anetha-benwal-supergloss-dart-helena-lauwaert-soul-mass-transit-system-more/202316",
   "free": false,
-  "title": "Lost Sundays Block Party - January 3 ft. Ewan McVicar, Faster Horses, Riordan, Anetha, Benwal, Supergloss, DART, Helena Lauwaert, Soul Mass Transit System & more"
+  "title": "Lost Sundays Block Party - January 3 ft. Ewan McVicar, Faster Horses, Riordan, Anetha, Benwal, Supergloss, DART, Helena Lauwaert, Soul Mass Transit System & more",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1197,7 +629,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/after/199173",
   "free": false,
-  "title": "After"
+  "title": "After",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1217,7 +650,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/charlotte-plank/202543",
   "free": false,
-  "title": "Charlotte Plank"
+  "title": "Charlotte Plank",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1237,7 +671,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/the-east-pointers-australian-tour/201599",
   "free": false,
-  "title": "The East Pointers Australian Tour"
+  "title": "The East Pointers Australian Tour",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1257,7 +692,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/run-the-numbers-ft-4am-kru-uk-/200201",
   "free": false,
-  "title": "RUN THE NUMBERS ft. 4AM KRU [UK] "
+  "title": "RUN THE NUMBERS ft. 4AM KRU [UK] ",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1277,7 +713,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/chinese-laundry-invites-dj-zinc-uk-/202299",
   "free": false,
-  "title": "Chinese Laundry Invites DJ ZINC [UK]"
+  "title": "Chinese Laundry Invites DJ ZINC [UK]",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1297,7 +734,33 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/flook-australian-tour/201677",
   "free": false,
-  "title": "Flook Australian Tour"
+  "title": "Flook Australian Tour",
+  "price": null
+ },
+ {
+  "source": "ticketmaster",
+  "source_id": "ZFwVzcymWZ17Fdbf",
+  "start": "2027-01-09T21:00:00+11:00",
+  "date": "2027-01-09",
+  "time": "21:00",
+  "venue": "Oxford Art Factory",
+  "venue_id": "KovZpaovYe",
+  "address": "38-46 Oxford St, Sydney",
+  "suburb": "Sydney",
+  "acts": [
+   {
+    "name": "Soichi Terada",
+    "billing": "headline"
+   },
+   {
+    "name": "System Olympia",
+    "billing": "support"
+   }
+  ],
+  "url": "https://www.moshtix.com.au/v2/event/soichi-terada-jp-live-and-system-olympia-uk-live-/203614",
+  "free": false,
+  "title": "Soichi Terada [JP/LIVE] and System Olympia [UK/LIVE]",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1317,7 +780,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/pachyman-pr-/201177",
   "free": false,
-  "title": "Pachyman (PR)"
+  "title": "Pachyman (PR)",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1337,7 +801,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/the-preatures-all-roads-lead-to-oaf/202537",
   "free": false,
-  "title": "The Preatures :: All Roads Lead to OAF"
+  "title": "The Preatures :: All Roads Lead to OAF",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1357,7 +822,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/crime-the-city-solution-australian-acoustic-tour-2027/201159",
   "free": false,
-  "title": "Crime & the City Solution - Australian Acoustic Tour 2027"
+  "title": "Crime & the City Solution - Australian Acoustic Tour 2027",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1377,7 +843,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/start-making-sense-talking-heads-tribute-usa-/198135",
   "free": false,
-  "title": "Start Making Sense (Talking Heads Tribute) (USA)"
+  "title": "Start Making Sense (Talking Heads Tribute) (USA)",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1397,7 +864,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/h1ghr-season-in-australia-2027/202964",
   "free": false,
-  "title": "H1GHR SEASON IN AUSTRALIA 2027"
+  "title": "H1GHR SEASON IN AUSTRALIA 2027",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1417,7 +885,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/sycco-look-up-album-tour/202171",
   "free": false,
-  "title": "Sycco 'Look Up' Album Tour"
+  "title": "Sycco 'Look Up' Album Tour",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1437,7 +906,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/alex-cameron/200557",
   "free": false,
-  "title": "Alex Cameron"
+  "title": "Alex Cameron",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1457,7 +927,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/machinations-live-is-precious-tour-2027/199297",
   "free": false,
-  "title": "Machinations - 'Live is Precious' Tour 2027"
+  "title": "Machinations - 'Live is Precious' Tour 2027",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1477,7 +948,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/soen/196043",
   "free": false,
-  "title": "SOEN"
+  "title": "SOEN",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1497,7 +969,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/kyle-cooke-sydney-show-/198575",
   "free": false,
-  "title": "Kyle Cooke (Sydney Show)"
+  "title": "Kyle Cooke (Sydney Show)",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1517,7 +990,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/one-hit-gustavo-ft-tobiahs/200369",
   "free": false,
-  "title": "One Hit & Gustavo ft. Tobiahs"
+  "title": "One Hit & Gustavo ft. Tobiahs",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1537,7 +1011,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/cinema-show-the-australian-genesis-show/201786",
   "free": false,
-  "title": "Cinema Show - The Australian Genesis Show"
+  "title": "Cinema Show - The Australian Genesis Show",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1557,7 +1032,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/lowertown/202743",
   "free": false,
-  "title": "LOWERTOWN"
+  "title": "LOWERTOWN",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1577,7 +1053,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/clare-sands-ire-/202251",
   "free": false,
-  "title": "Clare Sands (IRE)"
+  "title": "Clare Sands (IRE)",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1597,7 +1074,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/honestav-sweet-american-boy-tour/196689",
   "free": false,
-  "title": "honestav - Sweet American Boy Tour"
+  "title": "honestav - Sweet American Boy Tour",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1617,7 +1095,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/flamingo-pier-live-woven-together-album-release-tour-/201798",
   "free": false,
-  "title": "FLAMINGO PIER (LIVE). WOVEN TOGETHER ALBUM RELEASE TOUR."
+  "title": "FLAMINGO PIER (LIVE). WOVEN TOGETHER ALBUM RELEASE TOUR.",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1637,7 +1116,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/beans-on-toast-australian-tour-2027/200174",
   "free": false,
-  "title": "Beans on Toast Australian Tour 2027"
+  "title": "Beans on Toast Australian Tour 2027",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1657,7 +1137,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/ogre-you-asshole/202635",
   "free": false,
-  "title": "OGRE YOU ASSHOLE"
+  "title": "OGRE YOU ASSHOLE",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1677,7 +1158,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/euphoria-2-sydney/202756",
   "free": false,
-  "title": "Euphoria 2 | Sydney"
+  "title": "Euphoria 2 | Sydney",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1697,7 +1179,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/against-the-current-till-death-and-back-australian-tour/196714",
   "free": false,
-  "title": "Against the Current - Till Death and Back Australian Tour"
+  "title": "Against the Current - Till Death and Back Australian Tour",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1717,7 +1200,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/real-young-lazy-horse-ny-usa-/201642",
   "free": false,
-  "title": "Real Young & Lazy Horse (NY, USA)"
+  "title": "Real Young & Lazy Horse (NY, USA)",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1737,7 +1221,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/daniel-allan-australian-tour-2027/200082",
   "free": false,
-  "title": "DANIEL ALLAN — AUSTRALIAN TOUR 2027"
+  "title": "DANIEL ALLAN — AUSTRALIAN TOUR 2027",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1765,7 +1250,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/tmrw-music-one-hit-pres-brighter-daze-sydney/201289",
   "free": false,
-  "title": "TMRW Music & One Hit pres. BRIGHTER DAZE Sydney"
+  "title": "TMRW Music & One Hit pres. BRIGHTER DAZE Sydney",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1785,7 +1271,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/bella-claxton-sydney-/201184",
   "free": false,
-  "title": "Bella Claxton [Sydney]"
+  "title": "Bella Claxton [Sydney]",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1805,7 +1292,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/ian-asher/202184",
   "free": false,
-  "title": "Ian Asher"
+  "title": "Ian Asher",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1825,7 +1313,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/touch-of-funk/202264",
   "free": false,
-  "title": "Touch of Funk"
+  "title": "Touch of Funk",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1853,7 +1342,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/spawnbreezie-sydney/203081",
   "free": false,
-  "title": "SPAWNBREEZIE | Sydney"
+  "title": "SPAWNBREEZIE | Sydney",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1881,7 +1371,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/free-throw-moments-before-the-wind-aus-tour-2027-with-special-guests-ben-quad-sunbleached/200574",
   "free": false,
-  "title": "Free Throw 'Moments Before The Wind' Aus Tour 2027 with special guests Ben Quad & sunbleached"
+  "title": "Free Throw 'Moments Before The Wind' Aus Tour 2027 with special guests Ben Quad & sunbleached",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1905,7 +1396,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/jack-kays/200706",
   "free": false,
-  "title": "JACK KAYS"
+  "title": "JACK KAYS",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1925,7 +1417,8 @@
   ],
   "url": "https://www.ticketmaster.com.au/jimmy-barnes-behind-the-songs-tour-sydney-27-01-2027/event/1300657AED09F8C2",
   "free": false,
-  "title": "Jimmy Barnes Behind the Songs Tour"
+  "title": "Jimmy Barnes Behind the Songs Tour",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1945,7 +1438,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/carpenter-brut-australia-tour-27-with-guests-sierra-veins/198132",
   "free": false,
-  "title": "CARPENTER BRUT AUSTRALIA-TOUR.27 with guests SIERRA VEINS "
+  "title": "CARPENTER BRUT AUSTRALIA-TOUR.27 with guests SIERRA VEINS ",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1965,7 +1459,8 @@
   ],
   "url": "https://www.ticketmaster.com.au/joe-jackson-australian-nz-tour-sydney-28-01-2027/event/130064DDAC543538",
   "free": false,
-  "title": "Joe Jackson Australian & NZ Tour"
+  "title": "Joe Jackson Australian & NZ Tour",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -1989,7 +1484,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/death-to-all-with-guests-dark-angel-mortal-sin/199493",
   "free": false,
-  "title": "DEATH TO ALL with guests Dark Angel & Mortal Sin"
+  "title": "DEATH TO ALL with guests Dark Angel & Mortal Sin",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2013,7 +1509,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/rops1-cv-the-takeover-tour/199406",
   "free": false,
-  "title": "Rops1 & CV - The Takeover Tour"
+  "title": "Rops1 & CV - The Takeover Tour",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2033,7 +1530,8 @@
   ],
   "url": "https://www.ticketmaster.com.au/joe-jackson-australian-nz-tour-sydney-29-01-2027/event/130064DDDE695CCA",
   "free": false,
-  "title": "Joe Jackson Australian & NZ Tour"
+  "title": "Joe Jackson Australian & NZ Tour",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2057,7 +1555,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/benny-benassi-fedde-le-grand/202910",
   "free": false,
-  "title": "Benny Benassi & Fedde Le Grand "
+  "title": "Benny Benassi & Fedde Le Grand ",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2077,7 +1576,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/charli-lucas/203285",
   "free": false,
-  "title": "CHARLI LUCAS"
+  "title": "CHARLI LUCAS",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2097,7 +1597,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/mc-collection-amar-baina-uu-tsagaan-sar/201618",
   "free": false,
-  "title": "MC Collection / Amar Baina uu! Tsagaan Sar"
+  "title": "MC Collection / Amar Baina uu! Tsagaan Sar",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2117,7 +1618,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/andre-soueid-presents-the-11-11-tour-ivy-sydney/202808",
   "free": false,
-  "title": "Andre Soueid presents the 11:11 Tour - Ivy Sydney"
+  "title": "Andre Soueid presents the 11:11 Tour - Ivy Sydney",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2137,7 +1639,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/corrella/200672",
   "free": false,
-  "title": "Corrella"
+  "title": "Corrella",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2157,7 +1660,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/zion-garcia-all-roads-lead-to-oaf/202563",
   "free": false,
-  "title": "Zion Garcia :: All Roads Lead to OAF "
+  "title": "Zion Garcia :: All Roads Lead to OAF ",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2177,7 +1681,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/death-angel-act-iii-australian-tour-sydney/201432",
   "free": false,
-  "title": "DEATH ANGEL - ACT III AUSTRALIAN TOUR |  SYDNEY"
+  "title": "DEATH ANGEL - ACT III AUSTRALIAN TOUR |  SYDNEY",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2197,7 +1702,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/sawyer-hill-everybody-s-home-nobody-s-happy-tour/196458",
   "free": false,
-  "title": "Sawyer Hill - Everybody's Home, Nobody's Happy Tour"
+  "title": "Sawyer Hill - Everybody's Home, Nobody's Happy Tour",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2217,7 +1723,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/joshua-idehen-uk-/202816",
   "free": false,
-  "title": "Joshua Idehen (UK) "
+  "title": "Joshua Idehen (UK) ",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2245,7 +1752,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/paleface-swiss-counterparts-fox-lake/197535",
   "free": false,
-  "title": "PALEFACE SWISS + COUNTERPARTS + FOX LAKE"
+  "title": "PALEFACE SWISS + COUNTERPARTS + FOX LAKE",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2265,7 +1773,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/deicide/200683",
   "free": false,
-  "title": "DEICIDE"
+  "title": "DEICIDE",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2289,7 +1798,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/kylesa-usa-with-special-guests-solkyri/200451",
   "free": false,
-  "title": "KYLESA (USA) with special guests SOLKYRI"
+  "title": "KYLESA (USA) with special guests SOLKYRI",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2309,7 +1819,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/drama/200671",
   "free": false,
-  "title": "DRAMA"
+  "title": "DRAMA",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2329,7 +1840,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/starjunk-95/202326",
   "free": false,
-  "title": "Starjunk 95"
+  "title": "Starjunk 95",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2349,7 +1861,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/ra-ra-viper/202539",
   "free": false,
-  "title": "RA RA VIPER"
+  "title": "RA RA VIPER",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2369,7 +1882,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/igorrr/196890",
   "free": false,
-  "title": "IGORRR"
+  "title": "IGORRR",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2389,7 +1903,8 @@
   ],
   "url": "https://www.ticketmaster.com.au/seventh-wonder-performs-fleetwood-mac-orchestrated-sydney-06-02-2027/event/130064D6AEEC6A76",
   "free": false,
-  "title": "Seventh Wonder performs Fleetwood Mac Orchestrated"
+  "title": "Seventh Wonder performs Fleetwood Mac Orchestrated",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2409,7 +1924,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/bl3ss-sydney/201808",
   "free": false,
-  "title": "BL3SS - Sydney"
+  "title": "BL3SS - Sydney",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2429,7 +1945,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/don-t-f-k-with-disco/201632",
   "free": false,
-  "title": "Don’t F**k With Disco"
+  "title": "Don’t F**k With Disco",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2449,7 +1966,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/dave-hole-legendary-bluesman-with-special-guest-mal-eastick/202837",
   "free": false,
-  "title": "Dave Hole - Legendary Bluesman with special guest: Mal Eastick "
+  "title": "Dave Hole - Legendary Bluesman with special guest: Mal Eastick ",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2469,7 +1987,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/felipe-baldomir-beach-day-world-tour/201528",
   "free": false,
-  "title": "Felipe Baldomir | Beach Day World Tour"
+  "title": "Felipe Baldomir | Beach Day World Tour",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2489,7 +2008,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/antytila/201454",
   "free": false,
-  "title": "ANTYTILA"
+  "title": "ANTYTILA",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2509,7 +2029,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/marlon-funaki-australia-tour-2027/201076",
   "free": false,
-  "title": "Marlon Funaki - Australia Tour 2027"
+  "title": "Marlon Funaki - Australia Tour 2027",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2529,7 +2050,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/marlon-funaki-australia-tour-2027/201627",
   "free": false,
-  "title": "Marlon Funaki - Australia Tour 2027"
+  "title": "Marlon Funaki - Australia Tour 2027",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2549,7 +2071,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/riley-pearce/202265",
   "free": false,
-  "title": "Riley Pearce"
+  "title": "Riley Pearce",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2569,7 +2092,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/jesse-barrera-sydney/202617",
   "free": false,
-  "title": "JESSE BARRERA | Sydney"
+  "title": "JESSE BARRERA | Sydney",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2589,7 +2113,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/horsegiirl/201944",
   "free": false,
-  "title": "horsegiirL"
+  "title": "horsegiirL",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2617,7 +2142,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/thrown-australian-tour-2027-with-boundaries-156-silence/198956",
   "free": false,
-  "title": "Thrown Australian Tour 2027 with Boundaries & 156/Silence"
+  "title": "Thrown Australian Tour 2027 with Boundaries & 156/Silence",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2637,7 +2163,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/rommulas/201682",
   "free": false,
-  "title": "rommulas"
+  "title": "rommulas",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2661,7 +2188,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/teenage-bottlerocket-usa-brendan-kelly-the-lawrence-arms-/198342",
   "free": false,
-  "title": "Teenage Bottlerocket (USA) & Brendan Kelly (The Lawrence Arms)"
+  "title": "Teenage Bottlerocket (USA) & Brendan Kelly (The Lawrence Arms)",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2681,7 +2209,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/nathan-ball-what-s-new-old-friend-australian-album-tour/202802",
   "free": false,
-  "title": "Nathan Ball - What's new old friend? Australian Album Tour"
+  "title": "Nathan Ball - What's new old friend? Australian Album Tour",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2701,7 +2230,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/tijuana-cartel-with-future-roots/201570",
   "free": false,
-  "title": "Tijuana Cartel with Future Roots"
+  "title": "Tijuana Cartel with Future Roots",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2721,7 +2251,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/the-australian-beach-boys-show/201462",
   "free": false,
-  "title": "The Australian Beach Boys Show"
+  "title": "The Australian Beach Boys Show",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2741,7 +2272,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/chicane-30-year-anniversary-tour-ivy-sydney/199771",
   "free": false,
-  "title": "CHICANE - 30 YEAR ANNIVERSARY TOUR @ IVY, SYDNEY "
+  "title": "CHICANE - 30 YEAR ANNIVERSARY TOUR @ IVY, SYDNEY ",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2761,7 +2293,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/winyah-right-here-right-now-world-tour-2027/198396",
   "free": false,
-  "title": "Winyah - Right Here, Right Now World Tour 2027"
+  "title": "Winyah - Right Here, Right Now World Tour 2027",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2781,7 +2314,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/bleech-9-3/199810",
   "free": false,
-  "title": "Bleech 9:3"
+  "title": "Bleech 9:3",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2801,7 +2335,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/violet-grohl/201684",
   "free": false,
-  "title": "Violet Grohl"
+  "title": "Violet Grohl",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2821,7 +2356,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/josh-baker-sold-out-/201392",
   "free": false,
-  "title": "Josh Baker [SOLD OUT]"
+  "title": "Josh Baker [SOLD OUT]",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2853,7 +2389,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/the-strokes-reality-awaits/200274",
   "free": false,
-  "title": "The Strokes - Reality Awaits"
+  "title": "The Strokes - Reality Awaits",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2873,7 +2410,8 @@
   ],
   "url": "https://www.ticketmaster.com.au/calvin-harris-australia-tour-2027-sydney-20-02-2027/event/1300652F8EFD20A3",
   "free": false,
-  "title": "Calvin Harris - Australia Tour 2027"
+  "title": "Calvin Harris - Australia Tour 2027",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2893,7 +2431,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/winterbourne-we-have-not-disappeared-tour/200937",
   "free": false,
-  "title": "Winterbourne | 'We Have Not Disappeared' Tour"
+  "title": "Winterbourne | 'We Have Not Disappeared' Tour",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2921,7 +2460,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/am-i-ever-gonna-see-your-face-again-50-years-on-the-angels-dragon-the-eurogliders/201032",
   "free": false,
-  "title": "AM I EVER GONNA SEE YOUR FACE AGAIN … 50 YEARS ON - THE ANGELS, DRAGON & THE EUROGLIDERS"
+  "title": "AM I EVER GONNA SEE YOUR FACE AGAIN … 50 YEARS ON - THE ANGELS, DRAGON & THE EUROGLIDERS",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2945,7 +2485,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/hockey-dad-10-years-of-boronia/202679",
   "free": false,
-  "title": "HOCKEY DAD - 10 YEARS OF BORONIA"
+  "title": "HOCKEY DAD - 10 YEARS OF BORONIA",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2965,7 +2506,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/return-to-rio-presents-guy-j/201947",
   "free": false,
-  "title": "Return to Rio Presents GUY J"
+  "title": "Return to Rio Presents GUY J",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -2985,7 +2527,8 @@
   ],
   "url": "https://www.ticketmaster.com.au/calvin-harris-australia-tour-2027-sydney-21-02-2027/event/1300652FD003AABD",
   "free": false,
-  "title": "Calvin Harris - Australia Tour 2027"
+  "title": "Calvin Harris - Australia Tour 2027",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3005,7 +2548,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/dj-shadow-celebrates-30-years-of-endtroducing-/202030",
   "free": false,
-  "title": "DJ Shadow Celebrates 30 Years of Endtroducing....."
+  "title": "DJ Shadow Celebrates 30 Years of Endtroducing.....",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3025,7 +2569,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/soundtoy-2027-oceania-tour-in-sydney-声音玩具2027澳新巡演-悉尼-/202242",
   "free": false,
-  "title": "Soundtoy 2027 Oceania Tour in Sydney (声音玩具2027澳新巡演-悉尼)"
+  "title": "Soundtoy 2027 Oceania Tour in Sydney (声音玩具2027澳新巡演-悉尼)",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3045,7 +2590,8 @@
   ],
   "url": "https://www.ticketmaster.com.au/calvin-harris-australia-tour-2027-sydney-22-02-2027/event/13006537D860BE0B",
   "free": false,
-  "title": "Calvin Harris - Australia Tour 2027"
+  "title": "Calvin Harris - Australia Tour 2027",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3065,7 +2611,29 @@
   ],
   "url": "https://www.ticketmaster.com.au/calvin-harris-australia-tour-2027-sydney-23-02-2027/event/13006537D87BBE48",
   "free": false,
-  "title": "Calvin Harris - Australia Tour 2027"
+  "title": "Calvin Harris - Australia Tour 2027",
+  "price": null
+ },
+ {
+  "source": "ticketmaster",
+  "source_id": "ZFwVzcymWZ17Fd4I",
+  "start": "2027-02-23T19:00:00+11:00",
+  "date": "2027-02-23",
+  "time": "19:00",
+  "venue": "Oxford Art Factory",
+  "venue_id": "KovZpaovYe",
+  "address": "38-46 Oxford St, Sydney",
+  "suburb": "Sydney",
+  "acts": [
+   {
+    "name": "Tinariwen",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.moshtix.com.au/v2/event/tinariwen-azawad-/203568",
+  "free": false,
+  "title": "Tinariwen (Azawad)",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3085,7 +2653,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/soja-australia-tour-2027-with-special-guest-bradamon/202927",
   "free": false,
-  "title": "SOJA Australia Tour 2027 with special guest Bradamon"
+  "title": "SOJA Australia Tour 2027 with special guest Bradamon",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3105,7 +2674,8 @@
   ],
   "url": "https://www.ticketmaster.com.au/calvin-harris-australia-tour-2027-sydney-24-02-2027/event/13006536E29698D0",
   "free": false,
-  "title": "Calvin Harris - Australia Tour 2027"
+  "title": "Calvin Harris - Australia Tour 2027",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3125,7 +2695,8 @@
   ],
   "url": "https://www.ticketmaster.com.au/electric-fields-with-the-australian-queer-haymarket-25-02-2027/event/1300657187DB87D8",
   "free": false,
-  "title": "Electric Fields with the Australian Queer Orchestra"
+  "title": "Electric Fields with the Australian Queer Orchestra",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3145,7 +2716,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/ultra-violet/201274",
   "free": false,
-  "title": "Ultra Violet"
+  "title": "Ultra Violet",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3165,7 +2737,8 @@
   ],
   "url": "https://www.ticketmaster.com.au/electric-fields-with-the-australian-queer-haymarket-26-02-2027/event/130065719642AA53",
   "free": false,
-  "title": "Electric Fields with the Australian Queer Orchestra"
+  "title": "Electric Fields with the Australian Queer Orchestra",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3185,7 +2758,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/survive-said-the-prophet-jpn-debut-australian-tour-2027/200616",
   "free": false,
-  "title": "Survive Said The Prophet (jpn) Debut Australian Tour 2027"
+  "title": "Survive Said The Prophet (jpn) Debut Australian Tour 2027",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3205,7 +2779,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/cloudy/202510",
   "free": false,
-  "title": "CLOUDY"
+  "title": "CLOUDY",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3233,7 +2808,29 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/eat-the-beat-festival-2027-alex-farell-l-zwo-negitiv-omaks-part-time-killer/202392",
   "free": false,
-  "title": "EAT THE BEAT FESTIVAL 2027 | Alex Farell, L.zwo, Negitiv, Omaks, Part Time Killer"
+  "title": "EAT THE BEAT FESTIVAL 2027 | Alex Farell, L.zwo, Negitiv, Omaks, Part Time Killer",
+  "price": null
+ },
+ {
+  "source": "ticketmaster",
+  "source_id": "ZFwVzcymWZ17FdoE",
+  "start": "2027-02-27T14:00:00+11:00",
+  "date": "2027-02-27",
+  "time": "14:00",
+  "venue": "ivy Sydney",
+  "venue_id": "KovZ917ARtW",
+  "address": "330 George Street, Sydney",
+  "suburb": "Sydney",
+  "acts": [
+   {
+    "name": "Sebastien Leger",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.moshtix.com.au/v2/event/rio-sebastien-leger/203467",
+  "free": false,
+  "title": "Rio | Sebastien Leger",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3257,7 +2854,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/citizen-halcyon-blues-australian-tour-2027-w-drug-church/194763",
   "free": false,
-  "title": "Citizen 'Halcyon Blues' Australian Tour 2027 w/ Drug Church"
+  "title": "Citizen 'Halcyon Blues' Australian Tour 2027 w/ Drug Church",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3277,7 +2875,8 @@
   ],
   "url": "https://www.ticketmaster.com.au/mark-seymour-orchestrated-haymarket-27-02-2027/event/130065740E178CA7",
   "free": false,
-  "title": "Mark Seymour Orchestrated"
+  "title": "Mark Seymour Orchestrated",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3301,7 +2900,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/faster-pussycat-gilby-clarke-sunset-strip-oz-rock-tour/203026",
   "free": false,
-  "title": "FASTER PUSSYCAT & GILBY CLARKE SUNSET STRIP OZ ROCK TOUR"
+  "title": "FASTER PUSSYCAT & GILBY CLARKE SUNSET STRIP OZ ROCK TOUR",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3321,7 +2921,29 @@
   ],
   "url": "https://www.ticketmaster.com.au/monsieur-camemberts-cohen-noir-sydney-27-02-2027/event/13006556E811D2F0",
   "free": false,
-  "title": "Monsieur Camembert's Cohen Noir"
+  "title": "Monsieur Camembert's Cohen Noir",
+  "price": null
+ },
+ {
+  "source": "ticketmaster",
+  "source_id": "ZFwVzcymWZ17Fdo0",
+  "start": "2027-02-27T19:00:00+11:00",
+  "date": "2027-02-27",
+  "time": "19:00",
+  "venue": "The Vanguard",
+  "venue_id": "KovZpZA6JkkA",
+  "address": "42 King St, Newtown",
+  "suburb": "Newtown",
+  "acts": [
+   {
+    "name": "Surely Shirley",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.moshtix.com.au/v2/event/surely-shirley/203464",
+  "free": false,
+  "title": "Surely Shirley",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3341,7 +2963,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/president/199363",
   "free": false,
-  "title": "PRESIDENT"
+  "title": "PRESIDENT",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3361,7 +2984,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/the-filthy-animals/202742",
   "free": false,
-  "title": "The Filthy Animals"
+  "title": "The Filthy Animals",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3381,7 +3005,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/chapterhouse-whirlpool-35-aus-nz-tour/200518",
   "free": false,
-  "title": "Chapterhouse - Whirlpool 35 Aus & NZ Tour"
+  "title": "Chapterhouse - Whirlpool 35 Aus & NZ Tour",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3401,7 +3026,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/james-reyne/203332",
   "free": false,
-  "title": "JAMES REYNE"
+  "title": "JAMES REYNE",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3421,7 +3047,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/bellaire-fr-/201619",
   "free": false,
-  "title": "Bellaire [FR]"
+  "title": "Bellaire [FR]",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3441,7 +3068,8 @@
   ],
   "url": "https://www.ticketmaster.com.au/mark-seymour-orchestrated-haymarket-28-02-2027/event/1300657420B3BFD1",
   "free": false,
-  "title": "Mark Seymour Orchestrated"
+  "title": "Mark Seymour Orchestrated",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3465,7 +3093,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/kings-of-leon/201554",
   "free": false,
-  "title": "Kings of Leon"
+  "title": "Kings of Leon",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3485,7 +3114,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/peter-cat-recording-co-tour-of-oz/201209",
   "free": false,
-  "title": "Peter Cat Recording Co. - Tour of Oz"
+  "title": "Peter Cat Recording Co. - Tour of Oz",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3505,7 +3135,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/salimata/201784",
   "free": false,
-  "title": "SALIMATA"
+  "title": "SALIMATA",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3525,7 +3156,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/jeff-bernat-luv-language-australia-tour-2027/202320",
   "free": false,
-  "title": "Jeff Bernat 'Luv Language' Australia Tour 2027"
+  "title": "Jeff Bernat 'Luv Language' Australia Tour 2027",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3545,7 +3177,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/maria-arnal/202234",
   "free": false,
-  "title": "Maria Arnal"
+  "title": "Maria Arnal",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3565,7 +3198,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/gavin-adcock-the-day-i-hang-it-up-2027/202426",
   "free": false,
-  "title": "Gavin Adcock: The Day I Hang It Up 2027"
+  "title": "Gavin Adcock: The Day I Hang It Up 2027",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3585,7 +3219,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/cloud-control-all-roads-lead-to-oaf/202564",
   "free": false,
-  "title": "Cloud Control :: All Roads Lead to OAF"
+  "title": "Cloud Control :: All Roads Lead to OAF",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3605,7 +3240,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/knox-s-midwest-best-australian-tour/197826",
   "free": false,
-  "title": "Knox's Midwest Best Australian Tour"
+  "title": "Knox's Midwest Best Australian Tour",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3629,7 +3265,29 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/diana-ross/202235",
   "free": false,
-  "title": "Diana Ross"
+  "title": "Diana Ross",
+  "price": null
+ },
+ {
+  "source": "ticketmaster",
+  "source_id": "ZFwVzcymWZ17FdvE",
+  "start": "2027-03-05T18:00:00+11:00",
+  "date": "2027-03-05",
+  "time": "18:00",
+  "venue": "White Bay Power Station",
+  "venue_id": "KovZ917AR_I",
+  "address": "Robert St, Rozelle",
+  "suburb": "Rozelle",
+  "acts": [
+   {
+    "name": "Hot Dub Time Machine",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.moshtix.com.au/v2/event/hot-dub-rave-machine/203067",
+  "free": false,
+  "title": "HOT DUB RAVE MACHINE",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3649,7 +3307,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/rageflower-the-split-the-atom-tour/202233",
   "free": false,
-  "title": "RAGEFLOWER - The Split The Atom Tour"
+  "title": "RAGEFLOWER - The Split The Atom Tour",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3673,7 +3332,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/the-smith-street-band-dz-deathrays-the-great-australian-rock-n-roll-show-/202162",
   "free": false,
-  "title": "THE SMITH STREET BAND & DZ DEATHRAYS | \"THE GREAT AUSTRALIAN ROCK 'N' ROLL SHOW\""
+  "title": "THE SMITH STREET BAND & DZ DEATHRAYS | \"THE GREAT AUSTRALIAN ROCK 'N' ROLL SHOW\"",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3693,7 +3353,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/c-o-f-f-i-n-out-in-oslo-australian-tour-sydney/199480",
   "free": false,
-  "title": "C.O.F.F.I.N ‘Out In Oslo’ Australian Tour | Sydney"
+  "title": "C.O.F.F.I.N ‘Out In Oslo’ Australian Tour | Sydney",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3721,7 +3382,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/glitterbox-sydney-2027/200370",
   "free": false,
-  "title": "Glitterbox Sydney 2027"
+  "title": "Glitterbox Sydney 2027",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3741,7 +3403,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/gorgon-city/202595",
   "free": false,
-  "title": "GORGON CITY"
+  "title": "GORGON CITY",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3769,7 +3432,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/tmrw-music-pres-sasha-john-digweed-sydney/200332",
   "free": false,
-  "title": "TMRW Music pres. SASHA & JOHN DIGWEED, Sydney"
+  "title": "TMRW Music pres. SASHA & JOHN DIGWEED, Sydney",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3789,7 +3453,8 @@
   ],
   "url": "https://www.ticketmaster.com.au/smokie-uk-greatest-hits-tour-sydney-06-03-2027/event/1300650BC5873D51",
   "free": false,
-  "title": "Smokie (UK) Greatest Hits Tour"
+  "title": "Smokie (UK) Greatest Hits Tour",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3809,7 +3474,8 @@
   ],
   "url": "https://www.ticketmaster.com.au/mardi-gras-party-sydney-06-03-2027/event/25006564A94C5658",
   "free": false,
-  "title": "Mardi Gras PARTY"
+  "title": "Mardi Gras PARTY",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3837,7 +3503,29 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/laneway/200936",
   "free": false,
-  "title": "Laneway"
+  "title": "Laneway",
+  "price": null
+ },
+ {
+  "source": "ticketmaster",
+  "source_id": "ZFwVzcymWZ17Fdpv",
+  "start": "2027-03-07T21:00:00+11:00",
+  "date": "2027-03-07",
+  "time": "21:00",
+  "venue": "Plaza Hotel Sydney",
+  "venue_id": "KovZ917ASRQ",
+  "address": "600 George St, Sydney",
+  "suburb": "Sydney",
+  "acts": [
+   {
+    "name": "Hybrid Minds",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.moshtix.com.au/v2/event/hybrid-minds-sydney/203581",
+  "free": false,
+  "title": "HYBRID MINDS - SYDNEY",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3857,7 +3545,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/dove-ellis/202600",
   "free": false,
-  "title": "DOVE ELLIS"
+  "title": "DOVE ELLIS",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3877,7 +3566,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/midlake-australian-tour/201815",
   "free": false,
-  "title": "Midlake Australian Tour"
+  "title": "Midlake Australian Tour",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3897,7 +3587,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/rules-as-soon-as-i-get-home-/202795",
   "free": false,
-  "title": "RULES - 'AS SOON AS I GET HOME'"
+  "title": "RULES - 'AS SOON AS I GET HOME'",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3917,7 +3608,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/maelo-ruiz/202104",
   "free": false,
-  "title": "MAELO RUIZ"
+  "title": "MAELO RUIZ",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3937,7 +3629,8 @@
   ],
   "url": "https://www.ticketmaster.com.au/lise-sarahs-disco-club-march-2027-darling-harbour-13-03-2027/event/1300657BA363BD8F",
   "free": false,
-  "title": "Lise & Sarah's DISCO CLUB: March 2027"
+  "title": "Lise & Sarah's DISCO CLUB: March 2027",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3957,7 +3650,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/strawberry-guy/202522",
   "free": false,
-  "title": "Strawberry Guy"
+  "title": "Strawberry Guy",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3977,7 +3671,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/soso-the-victory-lap-tour-sydney/202764",
   "free": false,
-  "title": "SoSo — The Victory Lap Tour | SYDNEY"
+  "title": "SoSo — The Victory Lap Tour | SYDNEY",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -3997,7 +3692,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/joshua-burnside/201888",
   "free": false,
-  "title": "Joshua Burnside"
+  "title": "Joshua Burnside",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4017,7 +3713,29 @@
   ],
   "url": "https://www.ticketmaster.com.au/the-fab-four-sydney-13-03-2027/event/130064A5E7D989B9",
   "free": false,
-  "title": "The Fab Four"
+  "title": "The Fab Four",
+  "price": null
+ },
+ {
+  "source": "ticketmaster",
+  "source_id": "ZFwVzcymWZ17Fd3v",
+  "start": "2027-03-13T20:00:00+11:00",
+  "date": "2027-03-13",
+  "time": "20:00",
+  "venue": "The Roundhouse UNSW",
+  "venue_id": "KovZpZAadIlA",
+  "address": "University of New South Wales, Kensington",
+  "suburb": "Kensington",
+  "acts": [
+   {
+    "name": "Malugi",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.moshtix.com.au/v2/event/malugi-sydney-/203481",
+  "free": false,
+  "title": "Malugi [Sydney]",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4037,7 +3755,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/gia-margaret-usa-/202068",
   "free": false,
-  "title": "Gia Margaret (USA)"
+  "title": "Gia Margaret (USA)",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4057,7 +3776,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/aaron-rowe-st-patrick-s-day-/201395",
   "free": false,
-  "title": "AARON ROWE (St. Patrick's Day)"
+  "title": "AARON ROWE (St. Patrick's Day)",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4077,7 +3797,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/converge-sydney-w-guests-extortion-ends-in-tragedy-lo-/202128",
   "free": false,
-  "title": "CONVERGE | SYDNEY w/ guests EXTORTION & ENDS IN TRAGEDY + LO!"
+  "title": "CONVERGE | SYDNEY w/ guests EXTORTION & ENDS IN TRAGEDY + LO!",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4097,7 +3818,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/camrinwatsin-irl-2027-st-paddy-s-party/203107",
   "free": false,
-  "title": "CamrinWatsin [IRL] | 2027 St Paddy's Party"
+  "title": "CamrinWatsin [IRL] | 2027 St Paddy's Party",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4117,7 +3839,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/falling-flying-15-year-anniversary/202214",
   "free": false,
-  "title": "Falling & Flying 15 year Anniversary"
+  "title": "Falling & Flying 15 year Anniversary",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4141,7 +3864,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/respect-the-rock-australian-tour-w-the-hellacopters-gluecifer/197916",
   "free": false,
-  "title": "RESPECT THE ROCK - AUSTRALIAN TOUR w/ THE HELLACOPTERS + GLUECIFER"
+  "title": "RESPECT THE ROCK - AUSTRALIAN TOUR w/ THE HELLACOPTERS + GLUECIFER",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4161,7 +3885,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/jamie-mcintyre/201913",
   "free": false,
-  "title": "Jamie McIntyre"
+  "title": "Jamie McIntyre",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4181,7 +3906,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/falling-flying-15-year-anniversary/201485",
   "free": false,
-  "title": "Falling & Flying 15 Year Anniversary"
+  "title": "Falling & Flying 15 Year Anniversary",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4201,7 +3927,8 @@
   ],
   "url": "https://www.ticketmaster.com.au/an-evening-with-celtic-thunder-sydney-19-03-2027/event/1300653180891D62",
   "free": false,
-  "title": "An evening with CELTIC THUNDER"
+  "title": "An evening with CELTIC THUNDER",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4225,7 +3952,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/20-years-young-the-early-november-and-hellogoodbye-2027-australia-tour-sydney/200099",
   "free": false,
-  "title": "20 Years Young | The Early November and Hellogoodbye 2027 Australia Tour | Sydney "
+  "title": "20 Years Young | The Early November and Hellogoodbye 2027 Australia Tour | Sydney ",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4245,7 +3973,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/el-plan-de-la-mariposa-australia-tour-2027/201914",
   "free": false,
-  "title": "El Plan de la Mariposa – Australia Tour 2027"
+  "title": "El Plan de la Mariposa – Australia Tour 2027",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4265,7 +3994,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/heists-hell-i-made-australian-tour-2027-sydney/202346",
   "free": false,
-  "title": "HEISTS - HELL I MADE AUSTRALIAN TOUR 2027 - SYDNEY"
+  "title": "HEISTS - HELL I MADE AUSTRALIAN TOUR 2027 - SYDNEY",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4289,7 +4019,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/soul-asylum-ugly-kid-joe-australia-2027/199277",
   "free": false,
-  "title": "Soul Asylum + Ugly Kid Joe Australia 2027"
+  "title": "Soul Asylum + Ugly Kid Joe Australia 2027",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4309,7 +4040,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/falling-flying-15-year-anniversary/201502",
   "free": false,
-  "title": "Falling & Flying 15 Year Anniversary"
+  "title": "Falling & Flying 15 Year Anniversary",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4329,7 +4061,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/slow-pilot-belgium-performing-the-songs-of-jeff-buckley/201264",
   "free": false,
-  "title": "Slow Pilot (Belgium) - Performing the songs of Jeff Buckley"
+  "title": "Slow Pilot (Belgium) - Performing the songs of Jeff Buckley",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4349,7 +4082,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/newton-faulkner-20-years-of-hand-built-by-robots/202357",
   "free": false,
-  "title": "NEWTON FAULKNER | 20 YEARS OF HAND BUILT BY ROBOTS"
+  "title": "NEWTON FAULKNER | 20 YEARS OF HAND BUILT BY ROBOTS",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4369,7 +4103,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/babes-in-canyon-us-with-special-guest-anna-smyrk/200328",
   "free": false,
-  "title": "Babes In Canyon (US) with special guest Anna Smyrk"
+  "title": "Babes In Canyon (US) with special guest Anna Smyrk",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4397,7 +4132,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/ben-ottewell-ian-ball-from-gomez/200356",
   "free": false,
-  "title": "BEN OTTEWELL & IAN BALL from GOMEZ"
+  "title": "BEN OTTEWELL & IAN BALL from GOMEZ",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4417,7 +4153,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/widowspeak-usa-/202623",
   "free": false,
-  "title": "Widowspeak (USA) "
+  "title": "Widowspeak (USA) ",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4437,7 +4174,104 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/bess-atwell-australian-tour/201487",
   "free": false,
-  "title": "Bess Atwell Australian Tour"
+  "title": "Bess Atwell Australian Tour",
+  "price": null
+ },
+ {
+  "source": "ticketmaster",
+  "source_id": "ZFwVzcymWZ17FdoN",
+  "start": "2027-03-26T14:00:00+11:00",
+  "date": "2027-03-26",
+  "time": "14:00",
+  "venue": "King Street Wharf",
+  "venue_id": "KovZpa8iOe",
+  "address": "The Promenade/ King Street Whrf, Sydney",
+  "suburb": "Sydney",
+  "acts": [
+   {
+    "name": "Skepsis",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.moshtix.com.au/v2/event/skepsis-t-lex-good-friday-boat-party-sydney/203463",
+  "free": false,
+  "title": "Skepsis + T-Lex | Good Friday Boat Party, Sydney",
+  "price": null
+ },
+ {
+  "source": "ticketmaster",
+  "source_id": "ZFwVzcymWZ17FdAV",
+  "start": "2027-03-27T16:00:00+11:00",
+  "date": "2027-03-27",
+  "time": "16:00",
+  "venue": "Selina's at Coogee Bay Hotel",
+  "venue_id": "KovZ917AcQJ",
+  "address": "253 Coogee Bay Rd, Coogee",
+  "suburb": "Coogee",
+  "acts": [
+   {
+    "name": "DICE",
+    "billing": "headline"
+   },
+   {
+    "name": "LAUNDRY DAY",
+    "billing": "support"
+   },
+   {
+    "name": "Selfish Sons",
+    "billing": "support"
+   },
+   {
+    "name": "Willowbank Grove",
+    "billing": "support"
+   }
+  ],
+  "url": "https://www.moshtix.com.au/v2/event/gettaround-2027-featuring-dice-laundry-day-us-selfish-sons-dizzy-days-and-willowbank-grove/203174",
+  "free": false,
+  "title": "Gettaround 2027 featuring Dice, Laundry Day (US), Selfish Sons, Dizzy Days and Willowbank Grove",
+  "price": null
+ },
+ {
+  "source": "ticketmaster",
+  "source_id": "1AKZkpeGkd6d5Tk",
+  "start": "2027-03-30T20:00:00+11:00",
+  "date": "2027-03-30",
+  "time": "20:00",
+  "venue": "Sydney Opera House - Concert Hall",
+  "venue_id": "KovZpZAaAtEA",
+  "address": "Bennelong Point (Near Circular Quay), Sydney",
+  "suburb": "Sydney",
+  "acts": [
+   {
+    "name": "Paul Simon",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.ticketmaster.com.au/paul-simon-a-quiet-celebration-sydney-30-03-2027/event/13006582C70CBFC6",
+  "free": false,
+  "title": "Paul Simon - A Quiet Celebration",
+  "price": null
+ },
+ {
+  "source": "ticketmaster",
+  "source_id": "1AKZkpeGkd4IHHB",
+  "start": "2027-03-31T20:00:00+11:00",
+  "date": "2027-03-31",
+  "time": "20:00",
+  "venue": "Sydney Opera House - Concert Hall",
+  "venue_id": "KovZpZAaAtEA",
+  "address": "Bennelong Point (Near Circular Quay), Sydney",
+  "suburb": "Sydney",
+  "acts": [
+   {
+    "name": "Paul Simon",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.ticketmaster.com.au/paul-simon-a-quiet-celebration-sydney-31-03-2027/event/13006582D5A3CF3A",
+  "free": false,
+  "title": "Paul Simon - A Quiet Celebration",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4457,7 +4291,29 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/ruby-gill-fishin-tour/201371",
   "free": false,
-  "title": "Ruby Gill Fishin’ Tour"
+  "title": "Ruby Gill Fishin’ Tour",
+  "price": null
+ },
+ {
+  "source": "ticketmaster",
+  "source_id": "ZFwVzcymWZ17Fdo9",
+  "start": "2027-04-01T19:30:00+11:00",
+  "date": "2027-04-01",
+  "time": "19:30",
+  "venue": "Oxford Art Factory",
+  "venue_id": "KovZpaovYe",
+  "address": "38-46 Oxford St, Sydney",
+  "suburb": "Sydney",
+  "acts": [
+   {
+    "name": "Arab Strap",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.moshtix.com.au/v2/event/arab-strap-uk-/203457",
+  "free": false,
+  "title": "Arab Strap [UK]",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4501,7 +4357,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/ministry-of-sound-testament-sydney/202103",
   "free": false,
-  "title": "Ministry of Sound: Testament, Sydney"
+  "title": "Ministry of Sound: Testament, Sydney",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4521,7 +4378,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/devin-townsend/202202",
   "free": false,
-  "title": "DEVIN TOWNSEND"
+  "title": "DEVIN TOWNSEND",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4545,7 +4403,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/the-bexblu-paul-stephan-always-moving-world-tour/202562",
   "free": false,
-  "title": "The Bexblu & Paul Stephan \"Always Moving\" World Tour"
+  "title": "The Bexblu & Paul Stephan \"Always Moving\" World Tour",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4565,7 +4424,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/sparta-usa-australian-tour/201460",
   "free": false,
-  "title": "SPARTA (USA) Australian Tour"
+  "title": "SPARTA (USA) Australian Tour",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4585,7 +4445,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/the-grogans-kiss-me-stupid-album-tour/202502",
   "free": false,
-  "title": "The Grogans ‘Kiss Me Stupid’ Album Tour"
+  "title": "The Grogans ‘Kiss Me Stupid’ Album Tour",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4605,7 +4466,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/mahalia-barnes-the-soul-mates-the-revival-tour-night-1-/201795",
   "free": false,
-  "title": "Mahalia Barnes + The Soul Mates - The Revival Tour *NIGHT 1*"
+  "title": "Mahalia Barnes + The Soul Mates - The Revival Tour *NIGHT 1*",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4625,7 +4487,29 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/future-static-ornaments-memories-tour-sydney-with-special-guests/202462",
   "free": false,
-  "title": "Future Static | Ornaments & Memories Tour | Sydney With special guests "
+  "title": "Future Static | Ornaments & Memories Tour | Sydney With special guests ",
+  "price": null
+ },
+ {
+  "source": "ticketmaster",
+  "source_id": "ZFwVzcymWZ17Fduz",
+  "start": "2027-04-09T20:00:00+10:00",
+  "date": "2027-04-09",
+  "time": "20:00",
+  "venue": "The Roundhouse UNSW",
+  "venue_id": "KovZpZAadIlA",
+  "address": "University of New South Wales, Kensington",
+  "suburb": "Kensington",
+  "acts": [
+   {
+    "name": "WhoMadeWho",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.moshtix.com.au/v2/event/whomadewho-sydney-2027/203378",
+  "free": false,
+  "title": "WhoMadeWho Sydney 2027 ",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4645,7 +4529,29 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/ted-mulry-gang-50-years-of-rock-n-roll-/201017",
   "free": false,
-  "title": "Ted Mulry Gang - \"50 Years of Rock N Roll\""
+  "title": "Ted Mulry Gang - \"50 Years of Rock N Roll\"",
+  "price": null
+ },
+ {
+  "source": "ticketmaster",
+  "source_id": "ZFwVzcymWZ17Fd40",
+  "start": "2027-04-10T19:00:00+10:00",
+  "date": "2027-04-10",
+  "time": "19:00",
+  "venue": "Metro Theatre",
+  "venue_id": "KovZpafHUe",
+  "address": "624 George Street, Sydney",
+  "suburb": "Sydney",
+  "acts": [
+   {
+    "name": "Nick Ward",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.moshtix.com.au/v2/event/nick-ward-year-of-the-snake/203564",
+  "free": false,
+  "title": "Nick Ward: Year Of The Snake",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4665,7 +4571,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/mahalia-barnes-the-soul-mates-the-revival-tour-night-2-/201797",
   "free": false,
-  "title": "Mahalia Barnes + The Soul Mates - The Revival Tour *NIGHT 2*"
+  "title": "Mahalia Barnes + The Soul Mates - The Revival Tour *NIGHT 2*",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4685,7 +4592,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/portair-gathering-dust-tour-sydney/203363",
   "free": false,
-  "title": "Portair | Gathering Dust Tour | Sydney"
+  "title": "Portair | Gathering Dust Tour | Sydney",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4705,7 +4613,71 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/the-sharp-live-loud-2027-/203179",
   "free": false,
-  "title": "The Sharp \"Live & Loud 2027\""
+  "title": "The Sharp \"Live & Loud 2027\"",
+  "price": null
+ },
+ {
+  "source": "ticketmaster",
+  "source_id": "1AKZkpeGkd4MiWi",
+  "start": "2027-04-12T20:00:00+10:00",
+  "date": "2027-04-12",
+  "time": "20:00",
+  "venue": "Sydney Opera House - Concert Hall",
+  "venue_id": "KovZpZAaAtEA",
+  "address": "Bennelong Point (Near Circular Quay), Sydney",
+  "suburb": "Sydney",
+  "acts": [
+   {
+    "name": "Paul Simon",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.ticketmaster.com.au/paul-simon-a-quiet-celebration-sydney-12-04-2027/event/13006582D5DECF6C",
+  "free": false,
+  "title": "Paul Simon - A Quiet Celebration",
+  "price": null
+ },
+ {
+  "source": "ticketmaster",
+  "source_id": "1AKZkpeGkd4MiWm",
+  "start": "2027-04-13T20:00:00+10:00",
+  "date": "2027-04-13",
+  "time": "20:00",
+  "venue": "Sydney Opera House - Concert Hall",
+  "venue_id": "KovZpZAaAtEA",
+  "address": "Bennelong Point (Near Circular Quay), Sydney",
+  "suburb": "Sydney",
+  "acts": [
+   {
+    "name": "Paul Simon",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.ticketmaster.com.au/paul-simon-a-quiet-celebration-sydney-13-04-2027/event/13006582D5DECF6E",
+  "free": false,
+  "title": "Paul Simon - A Quiet Celebration",
+  "price": null
+ },
+ {
+  "source": "ticketmaster",
+  "source_id": "ZFwVzcymWZ17FduS",
+  "start": "2027-04-15T19:00:00+10:00",
+  "date": "2027-04-15",
+  "time": "19:00",
+  "venue": "The Factory Theatre",
+  "venue_id": "KovZpZAEnJaA",
+  "address": "105 Victoria Road, Marrickville",
+  "suburb": "Marrickville",
+  "acts": [
+   {
+    "name": "ThxSoMch",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.moshtix.com.au/v2/event/thxsomch-sydney-/203373",
+  "free": false,
+  "title": "ThxSoMch [Sydney]",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4725,7 +4697,8 @@
   ],
   "url": "https://www.ticketmaster.com.au/diana-krall-australia-new-zealand-tour-sydney-15-04-2027/event/13006570DD6FCD9B",
   "free": false,
-  "title": "Diana Krall | Australia & New Zealand Tour 2027"
+  "title": "Diana Krall | Australia & New Zealand Tour 2027",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4745,7 +4718,8 @@
   ],
   "url": "https://www.ticketmaster.com.au/diana-krall-australia-new-zealand-tour-sydney-16-04-2027/event/1300657183517F05",
   "free": false,
-  "title": "Diana Krall | Australia & New Zealand Tour 2027"
+  "title": "Diana Krall | Australia & New Zealand Tour 2027",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4765,7 +4739,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/david-mccredie/202331",
   "free": false,
-  "title": "David McCredie"
+  "title": "David McCredie",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4789,7 +4764,8 @@
   ],
   "url": "https://www.ticketmaster.com.au/james-reyne-sydney-17-04-2027/event/130065797CF02B27",
   "free": false,
-  "title": "James Reyne"
+  "title": "James Reyne",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4809,7 +4785,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/the-delines-usa-/200986",
   "free": false,
-  "title": "THE DELINES (USA)"
+  "title": "THE DELINES (USA)",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4829,7 +4806,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/the-lottery-winners-australia-tour/201640",
   "free": false,
-  "title": "The Lottery Winners Australia Tour"
+  "title": "The Lottery Winners Australia Tour",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4849,7 +4827,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/mono/194093",
   "free": false,
-  "title": "MONO"
+  "title": "MONO",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4869,7 +4848,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/mr-cutts-australia-tour/202642",
   "free": false,
-  "title": "Mr Cutts Australia Tour "
+  "title": "Mr Cutts Australia Tour ",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4889,7 +4869,29 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/anika-de-/195764",
   "free": false,
-  "title": "ANIKA (DE)"
+  "title": "ANIKA (DE)",
+  "price": null
+ },
+ {
+  "source": "ticketmaster",
+  "source_id": "ZFwVzcymWZ17FeQ7",
+  "start": "2027-04-25T18:00:00+10:00",
+  "date": "2027-04-25",
+  "time": "18:00",
+  "venue": "Oxford Art Factory",
+  "venue_id": "KovZpaovYe",
+  "address": "38-46 Oxford St, Sydney",
+  "suburb": "Sydney",
+  "acts": [
+   {
+    "name": "Mr Cutts",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.moshtix.com.au/v2/event/mr-cutts-australia-tour-second-show-/202684",
+  "free": false,
+  "title": "Mr Cutts Australia Tour [SECOND SHOW]",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4909,7 +4911,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/maddie-zahm-everything-all-the-time-australian-tour/202834",
   "free": false,
-  "title": "Maddie Zahm 'Everything All The Time' Australian Tour"
+  "title": "Maddie Zahm 'Everything All The Time' Australian Tour",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4929,7 +4932,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/talib-kweli-usa-/198926",
   "free": false,
-  "title": "Talib Kweli (USA)"
+  "title": "Talib Kweli (USA)",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4949,7 +4953,33 @@
   ],
   "url": "https://www.ticketmaster.com.au/chocolate-starfish-bat-out-of-hell-sydney-01-05-2027/event/130065559D4546E0",
   "free": false,
-  "title": "Chocolate Starfish - Bat Out of Hell"
+  "title": "Chocolate Starfish - Bat Out of Hell",
+  "price": null
+ },
+ {
+  "source": "ticketmaster",
+  "source_id": "ZFwVzcymWZ17FdGp",
+  "start": "2027-05-02T19:30:00+10:00",
+  "date": "2027-05-02",
+  "time": "19:30",
+  "venue": "Liberty Hall",
+  "venue_id": "KovZ917Acfp",
+  "address": "Entertainment Quarter, Building 220, Moore Park",
+  "suburb": "Moore Park",
+  "acts": [
+   {
+    "name": "Seb Lowe",
+    "billing": "headline"
+   },
+   {
+    "name": "Kate Couriel",
+    "billing": "support"
+   }
+  ],
+  "url": "https://www.moshtix.com.au/v2/event/seb-lowe/203316",
+  "free": false,
+  "title": "SEB LOWE",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4969,7 +4999,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/dylan-are-we-playing-live-yet-/202534",
   "free": false,
-  "title": "Dylan - Are we playing live yet ?"
+  "title": "Dylan - Are we playing live yet ?",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -4989,7 +5020,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/naethan-apollo-australia-2027-sydney/201337",
   "free": false,
-  "title": "Naethan Apollo | Australia 2027 | Sydney"
+  "title": "Naethan Apollo | Australia 2027 | Sydney",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -5009,7 +5041,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/devon-allman-project/202637",
   "free": false,
-  "title": "DEVON ALLMAN PROJECT"
+  "title": "DEVON ALLMAN PROJECT",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -5029,7 +5062,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/royal-crown-revue-royal-crown-revue-meets-gunhild-carling-australia-2027-tour/203114",
   "free": false,
-  "title": "Royal Crown Revue Royal Crown Revue Meets Gunhild Carling Australia 2027 Tour"
+  "title": "Royal Crown Revue Royal Crown Revue Meets Gunhild Carling Australia 2027 Tour",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -5049,7 +5083,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/british-india-20-years-of-guillotine-anniversary-tour-/203013",
   "free": false,
-  "title": "British India ‘20 Years of Guillotine Anniversary Tour'"
+  "title": "British India ‘20 Years of Guillotine Anniversary Tour'",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -5069,7 +5104,8 @@
   ],
   "url": "https://www.ticketmaster.com.au/micky-dolenz-60-years-of-the-sydney-14-05-2027/event/13006512EE64775E",
   "free": false,
-  "title": "Micky Dolenz: 60 YEARS OF THE MONKEES"
+  "title": "Micky Dolenz: 60 YEARS OF THE MONKEES",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -5089,7 +5125,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/elder/197668",
   "free": false,
-  "title": "ELDER"
+  "title": "ELDER",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -5109,7 +5146,29 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/linda-smith-us-australian-debut/202383",
   "free": false,
-  "title": "Linda Smith (US) Australian Debut"
+  "title": "Linda Smith (US) Australian Debut",
+  "price": null
+ },
+ {
+  "source": "ticketmaster",
+  "source_id": "ZFwVzcymWZ17Fd83",
+  "start": "2027-05-21T19:30:00+10:00",
+  "date": "2027-05-21",
+  "time": "19:30",
+  "venue": "Bridge Hotel",
+  "venue_id": "KovZ917AaY0",
+  "address": "119 Victoria Rd, Rozelle",
+  "suburb": "Rozelle",
+  "acts": [
+   {
+    "name": "Pseudo Echo",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.moshtix.com.au/v2/event/pseudo-echo-analog-dreams-2027/203412",
+  "free": false,
+  "title": "Pseudo Echo \"Analog Dreams\" 2027",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -5129,7 +5188,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/reliqa-high-risk-thoughts-tour-sydney/202730",
   "free": false,
-  "title": "Reliqa | High Risk Thoughts Tour | Sydney "
+  "title": "Reliqa | High Risk Thoughts Tour | Sydney ",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -5149,7 +5209,29 @@
   ],
   "url": "https://www.ticketmaster.com.au/the-king-of-pop-show-michael-sydney-22-05-2027/event/1300656CE127F2BE",
   "free": false,
-  "title": "The King Of Pop Show - Michael Jackson Live Concert Experience"
+  "title": "The King Of Pop Show - Michael Jackson Live Concert Experience",
+  "price": null
+ },
+ {
+  "source": "ticketmaster",
+  "source_id": "ZFwVzcymWZ17Fd8K",
+  "start": "2027-05-22T19:30:00+10:00",
+  "date": "2027-05-22",
+  "time": "19:30",
+  "venue": "Bridge Hotel",
+  "venue_id": "KovZ917AaY0",
+  "address": "119 Victoria Rd, Rozelle",
+  "suburb": "Rozelle",
+  "acts": [
+   {
+    "name": "Pseudo Echo",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.moshtix.com.au/v2/event/pseudo-echo-analog-dreams-2027/203413",
+  "free": false,
+  "title": "Pseudo Echo \"Analog Dreams\" 2027",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -5169,7 +5251,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/men-without-hats-you-can-dance-if-you-want-tour/200249",
   "free": false,
-  "title": "MEN WITHOUT HATS | You Can Dance If You Want Tour"
+  "title": "MEN WITHOUT HATS | You Can Dance If You Want Tour",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -5189,7 +5272,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/baby-lasagna-end-the-party-tour-sydney/202673",
   "free": false,
-  "title": "Baby Lasagna | End The Party Tour | Sydney"
+  "title": "Baby Lasagna | End The Party Tour | Sydney",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -5209,7 +5293,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/sekou/202926",
   "free": false,
-  "title": "SEKOU"
+  "title": "SEKOU",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -5229,7 +5314,29 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/tonight-alive-farewell-tour-2027/203054",
   "free": false,
-  "title": "Tonight Alive Farewell Tour 2027 "
+  "title": "Tonight Alive Farewell Tour 2027 ",
+  "price": null
+ },
+ {
+  "source": "ticketmaster",
+  "source_id": "ZFwVzcymWZ17FdGY",
+  "start": "2027-06-27T19:00:00+10:00",
+  "date": "2027-06-27",
+  "time": "19:00",
+  "venue": "Liberty Hall",
+  "venue_id": "KovZ917Acfp",
+  "address": "Entertainment Quarter, Building 220, Moore Park",
+  "suburb": "Moore Park",
+  "acts": [
+   {
+    "name": "Tonight Alive",
+    "billing": "headline"
+   }
+  ],
+  "url": "https://www.moshtix.com.au/v2/event/tonight-alive-farewell-tour-2027/203330",
+  "free": false,
+  "title": "Tonight Alive Farewell Tour 2027 ",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -5249,7 +5356,8 @@
   ],
   "url": "https://www.ticketmaster.com.au/leo-sayer-thunder-down-underagain-2027-sydney-17-07-2027/event/13006577D212BC2F",
   "free": false,
-  "title": "Leo Sayer Thunder Down Under...Again! 2027 Tour"
+  "title": "Leo Sayer Thunder Down Under...Again! 2027 Tour",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -5269,7 +5377,8 @@
   ],
   "url": "https://www.ticketmaster.com.au/the-rock-orchestra-sydney-21-07-2027/event/13006564EBEFE996",
   "free": false,
-  "title": "The Rock Orchestra"
+  "title": "The Rock Orchestra",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -5289,7 +5398,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/crush40-speed-of-sound-world-tour/196569",
   "free": false,
-  "title": "Crush40: Speed of Sound World Tour"
+  "title": "Crush40: Speed of Sound World Tour",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -5309,7 +5419,8 @@
   ],
   "url": "https://www.ticketmaster.com.au/elvis-orchestrated-an-american-trilogy-sydney-10-09-2027/event/13006583CEF9F27C",
   "free": false,
-  "title": "Elvis Orchestrated - An American Trilogy"
+  "title": "Elvis Orchestrated - An American Trilogy",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -5333,7 +5444,8 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/carcass-uk-putrefying-down-under-w-brujeria-usa-/195387",
   "free": false,
-  "title": "CARCASS (UK) 'Putrefying Down Under' w/ Brujeria (USA)"
+  "title": "CARCASS (UK) 'Putrefying Down Under' w/ Brujeria (USA)",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -5353,7 +5465,8 @@
   ],
   "url": "https://www.ticketmaster.com.au/powderfinger-live-2027-sydney-01-10-2027/event/13006547DA5AAE36",
   "free": false,
-  "title": "Powderfinger - Live 2027"
+  "title": "Powderfinger - Live 2027",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -5373,7 +5486,8 @@
   ],
   "url": "https://www.ticketmaster.com.au/powderfinger-live-2027-sydney-02-10-2027/event/13006548D977A674",
   "free": false,
-  "title": "Powderfinger - Live 2027"
+  "title": "Powderfinger - Live 2027",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -5393,7 +5507,8 @@
   ],
   "url": "https://www.ticketmaster.com.au/powderfinger-live-2027-sydney-04-10-2027/event/13006548D9E0A6D5",
   "free": false,
-  "title": "Powderfinger - Live 2027"
+  "title": "Powderfinger - Live 2027",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -5413,7 +5528,8 @@
   ],
   "url": "https://www.ticketmaster.com.au/powderfinger-live-2027-sydney-06-10-2027/event/13006548DA04A6EC",
   "free": false,
-  "title": "Powderfinger - Live 2027"
+  "title": "Powderfinger - Live 2027",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -5433,7 +5549,8 @@
   ],
   "url": "https://www.ticketmaster.com.au/powderfinger-live-2027-sydney-08-10-2027/event/13006548DA27A707",
   "free": false,
-  "title": "Powderfinger - Live 2027"
+  "title": "Powderfinger - Live 2027",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -5453,7 +5570,8 @@
   ],
   "url": "https://www.ticketmaster.com.au/powderfinger-live-2027-sydney-09-10-2027/event/13006548DA55A736",
   "free": false,
-  "title": "Powderfinger - Live 2027"
+  "title": "Powderfinger - Live 2027",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -5473,7 +5591,8 @@
   ],
   "url": "https://www.ticketmaster.com.au/passenger-wild-love-tour-sydney-30-10-2027/event/1300651279E01525",
   "free": false,
-  "title": "Passenger - Wild Love Tour"
+  "title": "Passenger - Wild Love Tour",
+  "price": null
  },
  {
   "source": "ticketmaster",
@@ -5493,6 +5612,7 @@
   ],
   "url": "https://www.moshtix.com.au/v2/event/taxiride-ft-jason-singh-celebrate-25-years-of-garage-mahal-/199960",
   "free": false,
-  "title": "TAXIRIDE ft. Jason Singh \"Celebrate 25 Years of Garage Mahal\""
+  "title": "TAXIRIDE ft. Jason Singh \"Celebrate 25 Years of Garage Mahal\"",
+  "price": null
  }
 ]

@@ -132,6 +132,7 @@
 12x  Gaz Coombes
 12x  Interpol
 12x  Jean-Michel Jarre
+12x  The Black Angels
 12x  The Cure
 12x  Triangle Singular
 12x  Ty Segall
@@ -173,7 +174,6 @@
 10x  Protoculture
 10x  Pumarosa
 10x  Quantum Fantay
-10x  The Black Angels
 9x  A Place To Bury Strangers
 9x  All India Radio
 9x  Cari Cari
@@ -483,7 +483,6 @@
 5x  Siena Root
 5x  SLIFT
 5x  Spencer Brown
-5x  Spiral Drive
 5x  Squarepusher
 5x  Stereolab
 5x  SUUNS
@@ -686,6 +685,7 @@
 4x  Sneaker Pimps
 4x  Solomon Grey
 4x  Spacemen 3
+4x  Spiral Drive
 4x  Spoon
 4x  Squid
 4x  SQÜRL
@@ -988,6 +988,7 @@
 3x  Nevermen
 3x  New Model Army
 3x  Nick Muir
+3x  Nightstalker
 3x  Nordmann
 3x  North Mississippi Allstars
 3x  NYOS
@@ -1833,6 +1834,7 @@
 2x  Salem's Pot
 2x  Sama’ Abdulhadi
 2x  Sarah Longfield
+2x  Sasquatch
 2x  Saybia
 2x  SCALER
 2x  Scattle

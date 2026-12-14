@@ -32,6 +32,9 @@ python3 bin/top_artists.py
 ./bin/yearly_artists.sh
 ./bin/playlist_artists.sh
 ./bin/club_contributors.py
+# Network, but only hits MusicBrainz for names not already cached, and skips
+# cleanly past its own rate limit - never worth failing the run over.
+python3 bin/club_countries.py || echo "CLUB COUNTRIES LOOKUP FAILED - page keeps last week's data"
 ./bin/artist_details.sh "${ARTIST_LIMIT:-99999}"
 ./bin/sync_playlist_weights.sh
 ./bin/favourite_artists.sh

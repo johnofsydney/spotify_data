@@ -5,7 +5,7 @@
     "name": "Modern Psychedelia",
     "desc": "",
     "current_folder_id": 0,
-    "snapshot_id": "AAAAD6Mf8by1Rn5Jt+DfXTd6E42ZNX5I"
+    "snapshot_id": "AAAAEAkMpZ7ZK1K2Lc4+LrAPad+jCL3a"
   },
   "tracks": [
     {
@@ -385,6 +385,34 @@
       "duration": {
         "secs": 291,
         "nanos": 612000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "2ANabGFpBWpuc8Pk2iiqnB",
+      "name": "History of the Future",
+      "artists": [
+        {
+          "id": "0VNWuGf8SMVU2AerpdhMbP",
+          "name": "The Black Angels"
+        }
+      ],
+      "album": {
+        "id": "4fx4E2Ok4sW9JKmvaWHnra",
+        "release_date": "2022-09-16",
+        "name": "Wilderness of Mirrors",
+        "artists": [
+          {
+            "id": "0VNWuGf8SMVU2AerpdhMbP",
+            "name": "The Black Angels"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 225,
+        "nanos": 280000000
       },
       "explicit": false
     }

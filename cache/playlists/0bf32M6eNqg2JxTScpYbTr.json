@@ -5,7 +5,7 @@
     "name": "BO Heavy",
     "desc": "",
     "current_folder_id": 0,
-    "snapshot_id": "AAAANyit8CSUoPO32pkNQ+Wq7aDHdpEz"
+    "snapshot_id": "AAAAOT3wb9dA05S8QA5EzEGUK6PHsxMb"
   },
   "tracks": [
     {
@@ -1449,6 +1449,62 @@
       "duration": {
         "secs": 204,
         "nanos": 807000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "6yNV6mjICQiY4aqDLBVsWN",
+      "name": "Heavy Trippin'",
+      "artists": [
+        {
+          "id": "4lypnrJxM8l7ZLtLVucEvk",
+          "name": "Nightstalker"
+        }
+      ],
+      "album": {
+        "id": "0JWaYWMwryqD352PTlKp91",
+        "release_date": "2025-03-14",
+        "name": "Return From The Point of No Return",
+        "artists": [
+          {
+            "id": "4lypnrJxM8l7ZLtLVucEvk",
+            "name": "Nightstalker"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 260,
+        "nanos": 500000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "3m8xtr1B0FGPJeaE3HJJgy",
+      "name": "Money",
+      "artists": [
+        {
+          "id": "5w4idkfqBv56aZsoXgKjQg",
+          "name": "Sasquatch"
+        }
+      ],
+      "album": {
+        "id": "2JWPUFrVvdgfhzhJVLIzaG",
+        "release_date": "2013-09-27",
+        "name": "IV",
+        "artists": [
+          {
+            "id": "5w4idkfqBv56aZsoXgKjQg",
+            "name": "Sasquatch"
+          }
+        ],
+        "typ": "album",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 304,
+        "nanos": 896000000
       },
       "explicit": false
     }

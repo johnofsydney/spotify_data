@@ -1,5 +1,5 @@
 {
- "fetched": "2026-12-07",
+ "fetched": "2026-12-14",
  "windows": {
   "short_term": [
    {
@@ -9,78 +9,78 @@
    },
    {
     "rank": 2,
-    "id": "2DS5RPK5A2GQTucYlgsQdE",
-    "name": "Perry Farrell"
-   },
-   {
-    "rank": 3,
     "id": "06D0YfeNZgBA7XWQ79Y42R",
     "name": "King Buffalo"
    },
    {
-    "rank": 4,
+    "rank": 3,
     "id": "5GxyeQagayzZOg4UwffQlD",
     "name": "Chicane"
    },
    {
-    "rank": 5,
+    "rank": 4,
     "id": "0ey6crPk5fXQWkq21iPTMV",
     "name": "Cari Cari"
    },
    {
-    "rank": 6,
+    "rank": 5,
     "id": "0x9HCT7ZZlOEfLSVCDi5SO",
     "name": "SLIFT"
    },
    {
-    "rank": 7,
-    "id": "69Iibc3uQ7x2vDeZxTwKCw",
-    "name": "Billy F Gibbons"
+    "rank": 6,
+    "id": "5w4idkfqBv56aZsoXgKjQg",
+    "name": "Sasquatch"
    },
    {
-    "rank": 8,
+    "rank": 7,
     "id": "6rDUd9tXAjOceaW2oc9ISP",
     "name": "Mr. Airplane Man"
    },
    {
-    "rank": 9,
-    "id": "1lYT0A0LV5DUfxr6doRP3d",
-    "name": "The Stone Roses"
+    "rank": 8,
+    "id": "4lypnrJxM8l7ZLtLVucEvk",
+    "name": "Nightstalker"
    },
    {
-    "rank": 10,
+    "rank": 9,
     "id": "4MXUO7sVCaFgFjoTI5ox5c",
     "name": "Sufjan Stevens"
    },
    {
-    "rank": 11,
+    "rank": 10,
     "id": "60iO2Q2Y86BXH2slA0u73N",
     "name": "Magic Shoppe"
    },
    {
-    "rank": 12,
+    "rank": 11,
     "id": "4Z8W4fKeB5YxbusRsdQVPb",
     "name": "Radiohead"
    },
    {
-    "rank": 13,
+    "rank": 12,
     "id": "0S7Zur2g8YhqlzqtlYStli",
     "name": "Television"
    },
    {
+    "rank": 13,
+    "id": "13clfeXxTPsDsqzSlLIBZJ",
+    "name": "Mount Hush"
+   },
+   {
     "rank": 14,
-    "id": "2hO4YtXUFJiUYS2uYFvHNK",
-    "name": "Traveling Wilburys"
+    "id": "1lYT0A0LV5DUfxr6doRP3d",
+    "name": "The Stone Roses"
    },
    {
     "rank": 15,
-    "id": "29Wmfm1CojrjQ3aQP0FI65",
-    "name": "All Them Witches"
+    "id": "2ApaG60P4r0yhBoDCGD8YG",
+    "name": "Elliott Smith"
    },
    {
     "rank": 16,
-    "id": "2ApaG60P4r0yhBoDCGD8YG",
-    "name": "Elliott Smith"
+    "id": "7oZLKL1GjYiaAgssXsLmW8",
+    "name": "DOPE LEMON"
    },
    {
     "rank": 17,
@@ -89,185 +89,185 @@
    },
    {
     "rank": 18,
-    "id": "4zYQWYmtimAEmI6WWEzGfO",
-    "name": "Them Crooked Vultures"
+    "id": "3u4HBuoQ4dgPBzX2Q9uf5S",
+    "name": "Red Fang"
    },
    {
     "rank": 19,
-    "id": "7oZLKL1GjYiaAgssXsLmW8",
-    "name": "DOPE LEMON"
-   },
-   {
-    "rank": 20,
     "id": "0IpDaO9A1OW1h0YChKzVaX",
     "name": "Grinderman"
    },
    {
-    "rank": 21,
+    "rank": 20,
     "id": "5yV1qdnmxyIYiSFB02wpDj",
     "name": "The Postal Service"
    },
    {
-    "rank": 22,
-    "id": "3fMbdgg4jU18AjLCKBhRSm",
-    "name": "Michael Jackson"
-   },
-   {
-    "rank": 23,
+    "rank": 21,
     "id": "3ihmiCsHK3zqlZRIZRubev",
     "name": "The Warlocks"
    },
    {
-    "rank": 24,
-    "id": "40DqL6Tv84cKT2pH2NMs9r",
-    "name": "Roger Waters"
-   },
-   {
-    "rank": 25,
+    "rank": 22,
     "id": "4oaeeg5wpF9gntUtHLiD4A",
     "name": "Slumberhaze"
    },
    {
-    "rank": 26,
-    "id": "0uAnwMXg0tsGQsOdVwudkb",
-    "name": "Colourbox"
-   },
-   {
-    "rank": 27,
-    "id": "1OwarW4LEHnoep20ixRA0y",
-    "name": "Robert Plant"
-   },
-   {
-    "rank": 28,
-    "id": "3g2kUQ6tHLLbmkV7T4GPtL",
-    "name": "Fiona Apple"
-   },
-   {
-    "rank": 29,
-    "id": "4OaZ3OVtUjUoDLebvwegAT",
-    "name": "ONLY THE SEA SLUGS"
-   },
-   {
-    "rank": 30,
-    "id": "4YsP5zmteLQ7etNjHAOu30",
-    "name": "Midlake"
-   },
-   {
-    "rank": 31,
-    "id": "5w4idkfqBv56aZsoXgKjQg",
-    "name": "Sasquatch"
-   },
-   {
-    "rank": 32,
+    "rank": 23,
     "id": "6gsBw4t8TrthXud4nC0Iba",
     "name": "Jack Tully & The Seers"
    },
    {
-    "rank": 33,
-    "id": "6nlUvNHe3PxYDLR3FyYz2H",
-    "name": "Black Lung"
+    "rank": 24,
+    "id": "0uAnwMXg0tsGQsOdVwudkb",
+    "name": "Colourbox"
    },
    {
-    "rank": 34,
+    "rank": 25,
+    "id": "4OaZ3OVtUjUoDLebvwegAT",
+    "name": "ONLY THE SEA SLUGS"
+   },
+   {
+    "rank": 26,
+    "id": "4YsP5zmteLQ7etNjHAOu30",
+    "name": "Midlake"
+   },
+   {
+    "rank": 27,
     "id": "5Nu7E1g3TYTdB4LuX7qvtu",
     "name": "The Confederate Dead"
    },
    {
-    "rank": 35,
+    "rank": 28,
     "id": "2uUXIzIj1xEIyauiajWeyo",
     "name": "Room Service"
    },
    {
-    "rank": 36,
+    "rank": 29,
+    "id": "5M52tdBnJaKSvOpJGz8mfZ",
+    "name": "Black Sabbath"
+   },
+   {
+    "rank": 30,
     "id": "0Iv00ucAIqr5KVS7bXGFa9",
     "name": "Ozric Tentacles"
    },
    {
-    "rank": 37,
+    "rank": 31,
     "id": "0giNJusra3rJ7fNjvjbjQ9",
     "name": "Red Desert"
    },
    {
-    "rank": 38,
+    "rank": 32,
+    "id": "3KdXhEwbqFHfNfSk7L9E87",
+    "name": "Baroness"
+   },
+   {
+    "rank": 33,
     "id": "4qQyS8N0BHNkGQRi8xsha8",
     "name": "Maserati"
    },
    {
-    "rank": 39,
+    "rank": 34,
     "id": "6jP9Z7o6WlbYvKUOeO5SbP",
     "name": "Goat"
    },
    {
-    "rank": 40,
+    "rank": 35,
     "id": "2CKaDZ1Yo8YnWega9IeUzB",
     "name": "Booka Shade"
    },
    {
-    "rank": 41,
+    "rank": 36,
     "id": "3g2slv6elrXxGnXqy7Q2ap",
     "name": "Les Big Byrd"
    },
    {
-    "rank": 42,
+    "rank": 37,
     "id": "4FTDSkWpchgZy2axPEGDJW",
     "name": "Van She"
    },
    {
-    "rank": 43,
-    "id": "0K0RNxYGidPzp5RJzXj9TE",
-    "name": "Essáy"
-   },
-   {
-    "rank": 44,
+    "rank": 38,
     "id": "16PcI6JjJuUfPlsX8Ffvfl",
     "name": "Uncle Acid & The Deadbeats"
    },
    {
-    "rank": 45,
-    "id": "4fSPtBgFPZzygkY6MehwQ7",
-    "name": "The Libertines"
-   },
-   {
-    "rank": 46,
-    "id": "6LBCQo20ri3tsvbsWWLmr6",
-    "name": "Powderfinger"
-   },
-   {
-    "rank": 47,
+    "rank": 39,
     "id": "58HjcrZgkKUaldPPK7BuDX",
     "name": "Khan"
    },
    {
-    "rank": 48,
-    "id": "3WrFJ7ztbogyGnTHbHJFl2",
-    "name": "The Beatles"
+    "rank": 40,
+    "id": "0K0RNxYGidPzp5RJzXj9TE",
+    "name": "Essáy"
    },
    {
-    "rank": 49,
+    "rank": 41,
+    "id": "4fSPtBgFPZzygkY6MehwQ7",
+    "name": "The Libertines"
+   },
+   {
+    "rank": 42,
+    "id": "7mO0JGOATH8fVHvgCdZsXh",
+    "name": "Kylesa"
+   },
+   {
+    "rank": 43,
     "id": "4wo1267SJuUfHgasdlfNfc",
     "name": "The Raconteurs"
    },
    {
-    "rank": 50,
+    "rank": 44,
+    "id": "72hqBMsw7x5jnfxxwkii8L",
+    "name": "Leftfield"
+   },
+   {
+    "rank": 45,
     "id": "7DZ9xBelM79Mlk3Weia4oD",
     "name": "Motorcycle"
+   },
+   {
+    "rank": 46,
+    "id": "29Wmfm1CojrjQ3aQP0FI65",
+    "name": "All Them Witches"
+   },
+   {
+    "rank": 47,
+    "id": "4IEpQR24sUgq6BQw2MdZIy",
+    "name": "GHOSTWOMAN"
+   },
+   {
+    "rank": 48,
+    "id": "6I96egIonnFBY26MprKYKb",
+    "name": "Masters Of Reality"
+   },
+   {
+    "rank": 49,
+    "id": "66kb7d5jDmTkMSs1XcOXTQ",
+    "name": "Aunt Cynthia's Cabin"
+   },
+   {
+    "rank": 50,
+    "id": "0zfT626RwO6zN3RDYeRit5",
+    "name": "Black Label Society"
    }
   ],
   "medium_term": [
    {
     "rank": 1,
+    "id": "06D0YfeNZgBA7XWQ79Y42R",
+    "name": "King Buffalo"
+   },
+   {
+    "rank": 2,
     "id": "30uiS1n3uIGXJEYFR1GVDy",
     "name": "The Brian Jonestown Massacre"
    },
    {
-    "rank": 2,
+    "rank": 3,
     "id": "6ZWMXMg25PGVCaoYZXQSyn",
     "name": "Papa M"
-   },
-   {
-    "rank": 3,
-    "id": "06D0YfeNZgBA7XWQ79Y42R",
-    "name": "King Buffalo"
    },
    {
     "rank": 4,
@@ -326,13 +326,13 @@
    },
    {
     "rank": 15,
-    "id": "2DS5RPK5A2GQTucYlgsQdE",
-    "name": "Perry Farrell"
+    "id": "5gqhueRUZEa7VDnQt4HODp",
+    "name": "Nils Frahm"
    },
    {
     "rank": 16,
-    "id": "5gqhueRUZEa7VDnQt4HODp",
-    "name": "Nils Frahm"
+    "id": "2DS5RPK5A2GQTucYlgsQdE",
+    "name": "Perry Farrell"
    },
    {
     "rank": 17,
@@ -346,53 +346,53 @@
    },
    {
     "rank": 19,
-    "id": "0yNLKJebCb8Aueb54LYya3",
-    "name": "New Order"
-   },
-   {
-    "rank": 20,
-    "id": "3WrFJ7ztbogyGnTHbHJFl2",
-    "name": "The Beatles"
-   },
-   {
-    "rank": 21,
     "id": "4LEiUm1SRbFMgfqnQTwUbQ",
     "name": "Bon Iver"
    },
    {
-    "rank": 22,
+    "rank": 20,
     "id": "2MIoyDjdxCUdnV59UqbJGk",
     "name": "Green Lung"
    },
    {
-    "rank": 23,
+    "rank": 21,
     "id": "1TAcaMoUlvLpTUzh18TzDY",
     "name": "Causa Sui"
    },
    {
-    "rank": 24,
+    "rank": 22,
+    "id": "0yNLKJebCb8Aueb54LYya3",
+    "name": "New Order"
+   },
+   {
+    "rank": 23,
     "id": "0ey6crPk5fXQWkq21iPTMV",
     "name": "Cari Cari"
    },
    {
-    "rank": 25,
+    "rank": 24,
     "id": "37wnCBVoqmetYih8Y7tkmi",
     "name": "The Kings Of Frog Island"
    },
    {
-    "rank": 26,
+    "rank": 25,
     "id": "10gzBoINW3cLJfZUka8Zoe",
     "name": "Above & Beyond"
    },
    {
-    "rank": 27,
+    "rank": 26,
     "id": "69Iibc3uQ7x2vDeZxTwKCw",
     "name": "Billy F Gibbons"
    },
    {
-    "rank": 28,
+    "rank": 27,
     "id": "0EnDtiDrCgklr97QMJOSPv",
     "name": "sleepmakeswaves"
+   },
+   {
+    "rank": 28,
+    "id": "22bE4uQ6baNwSHPVcDxLCe",
+    "name": "The Rolling Stones"
    },
    {
     "rank": 29,
@@ -401,28 +401,28 @@
    },
    {
     "rank": 30,
-    "id": "22bE4uQ6baNwSHPVcDxLCe",
-    "name": "The Rolling Stones"
-   },
-   {
-    "rank": 31,
     "id": "1lYT0A0LV5DUfxr6doRP3d",
     "name": "The Stone Roses"
    },
    {
-    "rank": 32,
+    "rank": 31,
     "id": "0x9HCT7ZZlOEfLSVCDi5SO",
     "name": "SLIFT"
    },
    {
-    "rank": 33,
+    "rank": 32,
     "id": "4qQyS8N0BHNkGQRi8xsha8",
     "name": "Maserati"
    },
    {
-    "rank": 34,
+    "rank": 33,
     "id": "53B8p4TVFXCtarwosey71M",
     "name": "Eco"
+   },
+   {
+    "rank": 34,
+    "id": "3WrFJ7ztbogyGnTHbHJFl2",
+    "name": "The Beatles"
    },
    {
     "rank": 35,
@@ -461,48 +461,48 @@
    },
    {
     "rank": 42,
+    "id": "5w4idkfqBv56aZsoXgKjQg",
+    "name": "Sasquatch"
+   },
+   {
+    "rank": 43,
     "id": "1eClJfHLoDI4rZe5HxzBFv",
     "name": "INXS"
    },
    {
-    "rank": 43,
+    "rank": 44,
     "id": "4tZwfgrHOc3mvqYlEYSvVi",
     "name": "Daft Punk"
    },
    {
-    "rank": 44,
+    "rank": 45,
     "id": "6rDUd9tXAjOceaW2oc9ISP",
     "name": "Mr. Airplane Man"
    },
    {
-    "rank": 45,
+    "rank": 46,
     "id": "1uQWmt1OhuHGRKmZ2ZcL6p",
     "name": "Explosions In The Sky"
    },
    {
-    "rank": 46,
+    "rank": 47,
     "id": "5INjqkS1o8h1imAzPqGZBb",
     "name": "Tame Impala"
    },
    {
-    "rank": 47,
+    "rank": 48,
     "id": "2ZfogSsOWP4mVfEqfpLXCt",
     "name": "The Church"
    },
    {
-    "rank": 48,
+    "rank": 49,
     "id": "6WoTvA9qinpHtSRJuldYh6",
     "name": "The Fall"
    },
    {
-    "rank": 49,
+    "rank": 50,
     "id": "2SrWifjYv7b5tR8EzEmn1x",
     "name": "Golden Features"
-   },
-   {
-    "rank": 50,
-    "id": "60iO2Q2Y86BXH2slA0u73N",
-    "name": "Magic Shoppe"
    }
   ],
   "long_term": [
@@ -513,13 +513,13 @@
    },
    {
     "rank": 2,
-    "id": "06HL4z0CvFAxyc27GXpf02",
-    "name": "Taylor Swift"
+    "id": "06D0YfeNZgBA7XWQ79Y42R",
+    "name": "King Buffalo"
    },
    {
     "rank": 3,
-    "id": "06D0YfeNZgBA7XWQ79Y42R",
-    "name": "King Buffalo"
+    "id": "06HL4z0CvFAxyc27GXpf02",
+    "name": "Taylor Swift"
    },
    {
     "rank": 4,
@@ -568,73 +568,73 @@
    },
    {
     "rank": 13,
+    "id": "3WrFJ7ztbogyGnTHbHJFl2",
+    "name": "The Beatles"
+   },
+   {
+    "rank": 14,
     "id": "2cCUtGK9sDU2EoElnk0GNB",
     "name": "The National"
    },
    {
-    "rank": 14,
+    "rank": 15,
     "id": "3K9muOlJVKLgH4SIwwZiDe",
     "name": "Self Esteem"
    },
    {
-    "rank": 15,
+    "rank": 16,
     "id": "22bE4uQ6baNwSHPVcDxLCe",
     "name": "The Rolling Stones"
    },
    {
-    "rank": 16,
+    "rank": 17,
     "id": "6ZWMXMg25PGVCaoYZXQSyn",
     "name": "Papa M"
    },
    {
-    "rank": 17,
+    "rank": 18,
     "id": "2CKaDZ1Yo8YnWega9IeUzB",
     "name": "Booka Shade"
    },
    {
-    "rank": 18,
+    "rank": 19,
     "id": "30uiS1n3uIGXJEYFR1GVDy",
     "name": "The Brian Jonestown Massacre"
    },
    {
-    "rank": 19,
+    "rank": 20,
     "id": "10gzBoINW3cLJfZUka8Zoe",
     "name": "Above & Beyond"
    },
    {
-    "rank": 20,
+    "rank": 21,
     "id": "5GxyeQagayzZOg4UwffQlD",
     "name": "Chicane"
    },
    {
-    "rank": 21,
+    "rank": 22,
     "id": "0vTVU0KH0CVzijsoKGsTPl",
     "name": "Barry Can't Swim"
    },
    {
-    "rank": 22,
+    "rank": 23,
     "id": "2Mjr7nb7vY7AQwxGskDlM7",
     "name": "Greenleaf"
    },
    {
-    "rank": 23,
+    "rank": 24,
     "id": "07dZirN9KFAGIHeBvSDfuO",
     "name": "Night Beats"
    },
    {
-    "rank": 24,
+    "rank": 25,
     "id": "1ltDgA6tV4utKM6y1BOYIE",
     "name": "Estiva"
    },
    {
-    "rank": 25,
+    "rank": 26,
     "id": "7ijTl8zn2jzAk8XuWOKTZ2",
     "name": "GB3 AU"
-   },
-   {
-    "rank": 26,
-    "id": "3WrFJ7ztbogyGnTHbHJFl2",
-    "name": "The Beatles"
    },
    {
     "rank": 27,
@@ -683,78 +683,78 @@
    },
    {
     "rank": 36,
-    "id": "3ChjGRo4LfuJy7uXo0uQG5",
-    "name": "Rafael Osmo"
-   },
-   {
-    "rank": 37,
     "id": "3kjuyTCjPG1WMFCiyc5IuB",
     "name": "Arcade Fire"
    },
    {
-    "rank": 38,
+    "rank": 37,
     "id": "6qyi8X6MdP1lu6B1K6yh3h",
     "name": "Silversun Pickups"
    },
    {
-    "rank": 39,
+    "rank": 38,
     "id": "5nPOO9iTcrs9k6yFffPxjH",
     "name": "Röyksopp"
    },
    {
-    "rank": 40,
+    "rank": 39,
     "id": "1Yox196W7bzVNZI7RBaPnf",
     "name": "Megadeth"
    },
    {
-    "rank": 41,
+    "rank": 40,
     "id": "3uP1cpcy1q0stG3utL7tZS",
     "name": "October Drift"
    },
    {
-    "rank": 42,
-    "id": "0f38k6IM0q7Je0QihLXpD8",
-    "name": "Weekend Heroes"
-   },
-   {
-    "rank": 43,
+    "rank": 41,
     "id": "0l7GXb53ndWn97ul8Hpfzd",
     "name": "Slomosa"
    },
    {
-    "rank": 44,
+    "rank": 42,
     "id": "1l9d7B8W0IHy3LqWsxP2SH",
     "name": "Phantogram"
    },
    {
-    "rank": 45,
-    "id": "53B8p4TVFXCtarwosey71M",
-    "name": "Eco"
-   },
-   {
-    "rank": 46,
+    "rank": 43,
     "id": "29Wmfm1CojrjQ3aQP0FI65",
     "name": "All Them Witches"
    },
    {
-    "rank": 47,
+    "rank": 44,
+    "id": "53B8p4TVFXCtarwosey71M",
+    "name": "Eco"
+   },
+   {
+    "rank": 45,
     "id": "5gqhueRUZEa7VDnQt4HODp",
     "name": "Nils Frahm"
    },
    {
-    "rank": 48,
+    "rank": 46,
+    "id": "3ChjGRo4LfuJy7uXo0uQG5",
+    "name": "Rafael Osmo"
+   },
+   {
+    "rank": 47,
     "id": "776Uo845nYHJpNaStv1Ds4",
     "name": "Jimi Hendrix"
    },
    {
-    "rank": 49,
+    "rank": 48,
     "id": "4LEiUm1SRbFMgfqnQTwUbQ",
     "name": "Bon Iver"
    },
    {
-    "rank": 50,
+    "rank": 49,
     "id": "1TAcaMoUlvLpTUzh18TzDY",
     "name": "Causa Sui"
+   },
+   {
+    "rank": 50,
+    "id": "1IQ2e1buppatiN1bxUVkrk",
+    "name": "Slayer"
    }
   ]
  }

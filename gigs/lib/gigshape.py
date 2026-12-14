@@ -13,9 +13,11 @@ USER_AGENT = "spotify_data gig picker (github.com/johnofsydney/spotify_data)"
 
 
 def gig(source, source_id, start, venue, acts, *, venue_id=None, address=None,
-        suburb=None, url=None, free=False, title=None):
+        suburb=None, url=None, free=False, title=None, price=None):
     """start: an aware ISO 8601 datetime string, e.g. 2026-11-14T20:00:00+11:00.
-    acts: [{"name": str, "billing": "headline" | "support"}], headliners first."""
+    acts: [{"name": str, "billing": "headline" | "support"}], headliners first.
+    price: a display string like "$35-$60", or None when the source does not
+    carry ticket prices (true of every source but Ticketmaster today)."""
     return {
         "source": source,
         "source_id": str(source_id),
@@ -30,6 +32,7 @@ def gig(source, source_id, start, venue, acts, *, venue_id=None, address=None,
         "url": url,
         "free": bool(free),
         "title": title,
+        "price": price,
     }
 
 
