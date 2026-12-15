@@ -167,7 +167,8 @@ h2:first-of-type { margin-top: 36px; }
 .rowhead button:hover, .rowhead button:focus-visible { color: var(--fg); }
 .rowhead button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .rowhead .arrow { display: inline-block; width: 0.9em; color: var(--accent); }
-.venuerow { grid-template-columns: 54px 1fr auto; }
+.venuerow { grid-template-columns: 70px 1fr auto; }
+.venuerow .rank { font-size: 13px; white-space: nowrap; }
 .row {
   display: grid; grid-template-columns: 34px 1fr auto; gap: 12px;
   align-items: baseline; padding: 11px 4px; border-bottom: 1px solid var(--line);
@@ -196,6 +197,7 @@ h3.subhead { font-size: 15px; margin: 28px 0 6px; }
 a.artist { color: inherit; text-decoration: none; }
 a.artist:hover { text-decoration: underline; text-decoration-color: var(--accent); }
 .meta a.artist { border-bottom: 1px dotted var(--line); }
+.note.wide { max-width: none; }
 .note.todo { margin-top: 14px; color: var(--fg); }
 .note.todo .rank { color: var(--muted); font-size: 12px; }
 /* Rows with an artist from the album club playlist, in every table. */
@@ -317,7 +319,7 @@ name or a line to follow one artist; a dashed line marks a change of weights,
 where positions jump for reasons that are not listening. Below the floor means
 outside the top 50.</p>
 <div id="bump" class="bump"></div>
-<p class="note" id="rankSummary"></p>
+<div class="note wide" id="rankSummary"></div>
 </div>
 <div id="unfollowedsection" hidden>
 <h3 class="subhead">3. Not followed yet</h3>
@@ -464,6 +466,15 @@ const artistLink = (name, id) => {
 };
 const linkList = names => [].concat(names).map(n => artistLink(n)).join(', ');
 const esc = s => String(s).replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+// Australian-style display date from an ISO yyyy-mm-dd string, e.g. "18th Dec".
+const months = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];
+const fmtDate = iso => {
+  const d = new Date(iso + 'T00:00:00');
+  const day = d.getDate();
+  const suffix = (day % 10 === 1 && day !== 11) ? 'st' : (day % 10 === 2 && day !== 12) ? 'nd' :
+    (day % 10 === 3 && day !== 13) ? 'rd' : 'th';
+  return months[d.getMonth()] + ' ' + day + suffix;
+};
 // A labelled-column header for a .row list: unsorted (data's own order) until
 // a heading is tapped, then sorts by it; tapping again reverses.
 const sortableSection = (headId, listId, columns, data, renderRow, emptyMsg) => {
@@ -640,9 +651,12 @@ document.getElementById('favs').innerHTML = favs.map(a => {
   const top20 = favs.slice(0, 20).map(a => a.name);
   const rankAt = (n, i) => (hist.ranks[n] || [])[i] ?? null;
   const prevTop20 = Object.keys(hist.ranks).filter(n => rankAt(n, prev) !== null && rankAt(n, prev) <= 20);
+  // "New" means genuinely new to the chart (outside the top 50 last run), not
+  // just outside the top 20 - someone who dipped to #24 and is back at #17
+  // climbed, they were never off the graph.
   const changes = top20.map(n => ({name: n, now: rankAt(n, cur), was: rankAt(n, prev)}));
-  const entries = changes.filter(c => c.was === null || c.was > 20).map(c => c.name);
-  const moved = changes.filter(c => c.was !== null && c.was <= 20 && c.now !== c.was);
+  const entries = changes.filter(c => c.was === null).map(c => c.name);
+  const moved = changes.filter(c => c.was !== null && c.now !== c.was);
   const climbed = moved.filter(c => c.now < c.was).sort((a, b) => (b.was - b.now) - (a.was - a.now));
   const fell = moved.filter(c => c.now > c.was).sort((a, b) => (b.now - b.was) - (a.now - a.was));
   const dropped = prevTop20.filter(n => !top20.includes(n));
@@ -652,7 +666,8 @@ document.getElementById('favs').innerHTML = favs.map(a => {
   if (climbed.length) bits.push('Up: ' + climbed.slice(0, 5).map(rankTag).join(', ') + '.');
   if (fell.length) bits.push('Down: ' + fell.slice(0, 5).map(rankTag).join(', ') + '.');
   if (dropped.length) bits.push('Dropped out of the top 20: ' + dropped.map(esc).join(', ') + '.');
-  document.getElementById('rankSummary').innerHTML = bits.length ? bits.join(' ') :
+  document.getElementById('rankSummary').innerHTML = bits.length ?
+    bits.map(b => { const i = b.indexOf(': '); return '<div><b>' + b.slice(0, i) + ':</b> ' + b.slice(i + 2) + '</div>'; }).join('') :
     'No change in the top 20 since last run.';
 })();
 // Following is not scored (it docks whoever I have not got round to yet), so
@@ -695,7 +710,7 @@ sortableSection('newbandshead', 'newbands', [
   'Nothing fits right now.');
 
 document.getElementById('venuegigs').innerHTML = venueGigs.length ? venueGigs.map(g =>
-  '<div class="row venuerow"><div class="rank">' + esc(g.date.slice(5)) + '</div>' +
+  '<div class="row venuerow"><div class="rank">' + esc(fmtDate(g.date)) + '</div>' +
   '<div><div class="name">' + esc(g.title) + '</div>' +
   '<div class="meta">' + esc(g.venue) + ' &middot; ' + esc(g.time) +
   (g.acts.length > 1 ? ' &middot; with ' + g.acts.slice(1).map(esc).join(', ') : '') + '</div></div>' +
