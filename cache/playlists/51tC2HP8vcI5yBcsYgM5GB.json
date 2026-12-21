@@ -5,7 +5,7 @@
     "name": "The Blues",
     "desc": "",
     "current_folder_id": 0,
-    "snapshot_id": "AAAAFor15WDhmg2hxzRBx2i7sIv4ssXC"
+    "snapshot_id": "AAAAF4kWQ97tMjQdF+0Mvb8bx1jFtDs0"
   },
   "tracks": [
     {
@@ -104,7 +104,7 @@
       "album": {
         "id": "2bNjljctm6ynfp9Xzdy7RI",
         "release_date": "1971",
-        "name": "Getting Ready... (World)",
+        "name": "Getting Ready...",
         "artists": [
           {
             "id": "5dCuFngSPyOOnTAvrC7v2s",
@@ -565,6 +565,34 @@
       "duration": {
         "secs": 177,
         "nanos": 93000000
+      },
+      "explicit": false
+    },
+    {
+      "id": "7IUokcojGB1qGL2rBztGn8",
+      "name": "Lady Love Divine",
+      "artists": [
+        {
+          "id": "5Npr4HpRE8YlsisRjN9T8h",
+          "name": "Philip Sayce"
+        }
+      ],
+      "album": {
+        "id": "0k04S34xvowUrOCGtn49xd",
+        "release_date": "2023-11-10",
+        "name": "Lady Love Divine",
+        "artists": [
+          {
+            "id": "5Npr4HpRE8YlsisRjN9T8h",
+            "name": "Philip Sayce"
+          }
+        ],
+        "typ": "single",
+        "added_at": 0
+      },
+      "duration": {
+        "secs": 184,
+        "nanos": 897000000
       },
       "explicit": false
     }

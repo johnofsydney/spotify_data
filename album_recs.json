@@ -2,17 +2,17 @@
   {
     "artist": "King Buffalo",
     "artist_id": "06D0YfeNZgBA7XWQ79Y42R",
-    "album": "The Burden of Restlessness",
-    "id": "031668YzIc2Lxmb8FiR8d9",
-    "year": "2021",
-    "key": "06D0YfeNZgBA7XWQ79Y42R|the burden of restlessness",
+    "album": "Dead Star",
+    "id": "61xzWO2b7xmrvLm4C3M36t",
+    "year": "2020",
+    "key": "06D0YfeNZgBA7XWQ79Y42R|dead star",
     "source": "known",
-    "artist_weight": 99.8,
-    "hits": 3,
+    "artist_weight": 100,
+    "hits": 1,
     "new": false,
-    "known_tracks": 7,
+    "known_tracks": 6,
     "from": [],
-    "score": 54.9,
+    "score": 35,
     "rank": 1
   },
   {
@@ -23,16 +23,16 @@
     "year": "2022",
     "key": "6nlUvNHe3PxYDLR3FyYz2H|dark waves",
     "source": "new",
-    "artist_weight": 27.5,
+    "artist_weight": 26.4,
     "hits": 8,
     "new": false,
     "known_tracks": 1,
     "from": [
       "King Buffalo",
       "Khan",
-      "Valley of the Sun"
+      "Mount Hush"
     ],
-    "score": 28.9,
+    "score": 27.7,
     "rank": 2
   },
   {
@@ -43,7 +43,7 @@
     "year": "2026",
     "key": "23lyMLxYNPS15hpVvFNptR|songs to moon",
     "source": "new",
-    "artist_weight": 34,
+    "artist_weight": 31.8,
     "hits": 4,
     "new": true,
     "known_tracks": 0,
@@ -52,7 +52,7 @@
       "SLIFT",
       "All Them Witches"
     ],
-    "score": 27.6,
+    "score": 25.9,
     "rank": 3
   },
   {
@@ -63,49 +63,13 @@
     "year": "2026",
     "key": "0x9HCT7ZZlOEfLSVCDi5SO|fantasia",
     "source": "known",
-    "artist_weight": 23.6,
+    "artist_weight": 23.8,
     "hits": 6,
     "new": true,
     "known_tracks": 0,
     "from": [],
-    "score": 25.1,
+    "score": 25.3,
     "rank": 4
-  },
-  {
-    "artist": "Les Big Byrd",
-    "artist_id": "3g2slv6elrXxGnXqy7Q2ap",
-    "album": "Iran Iraq IKEA",
-    "id": "4zuNBuG2Mzf7pBEYYXGoeU",
-    "year": "2018",
-    "key": "3g2slv6elrXxGnXqy7Q2ap|iran iraq ikea",
-    "source": "known",
-    "artist_weight": 44.3,
-    "hits": 3,
-    "new": false,
-    "known_tracks": 2,
-    "from": [],
-    "score": 24.4,
-    "rank": 5
-  },
-  {
-    "artist": "GAUPA",
-    "artist_id": "2xODNufQxAtc0gmDIhsjkg",
-    "album": "Myriad",
-    "id": "3wGofyxNWI01dZbQV97czC",
-    "year": "2022",
-    "key": "2xODNufQxAtc0gmDIhsjkg|myriad",
-    "source": "new",
-    "artist_weight": 35.4,
-    "hits": 4,
-    "new": false,
-    "known_tracks": 0,
-    "from": [
-      "King Buffalo",
-      "SLIFT",
-      "All Them Witches"
-    ],
-    "score": 23,
-    "rank": 6
   },
   {
     "artist": "Samsara Blues Experiment",
@@ -115,17 +79,17 @@
     "year": "2010",
     "key": "2KIzxbJeiFf6IpBFn2ZD2S|long distance trip",
     "source": "new",
-    "artist_weight": 34.6,
+    "artist_weight": 34.9,
     "hits": 4,
     "new": false,
     "known_tracks": 0,
     "from": [
       "King Buffalo",
-      "All Them Witches",
-      "Khan"
+      "Khan",
+      "All Them Witches"
     ],
-    "score": 22.5,
-    "rank": 7
+    "score": 22.7,
+    "rank": 5
   },
   {
     "artist": "Savanah",
@@ -135,17 +99,17 @@
     "year": "2015",
     "key": "5px2qdkpFiGN3JtSHqG4wQ|deep shades",
     "source": "new",
-    "artist_weight": 29.1,
+    "artist_weight": 30,
     "hits": 4,
     "new": false,
     "known_tracks": 1,
     "from": [
       "King Buffalo",
       "Khan",
-      "Valley of the Sun"
+      "Nightstalker"
     ],
-    "score": 18.9,
-    "rank": 8
+    "score": 19.5,
+    "rank": 6
   },
   {
     "artist": "Taylor Swift",
@@ -161,7 +125,7 @@
     "known_tracks": 7,
     "from": [],
     "score": 17.9,
-    "rank": 9
+    "rank": 7
   },
   {
     "artist": "Cari Cari",
@@ -171,13 +135,29 @@
     "year": "2018",
     "key": "0ey6crPk5fXQWkq21iPTMV|anaana",
     "source": "known",
-    "artist_weight": 24.1,
+    "artist_weight": 26,
     "hits": 4,
     "new": false,
     "known_tracks": 3,
     "from": [],
-    "score": 15.7,
-    "rank": 10
+    "score": 16.9,
+    "rank": 8
+  },
+  {
+    "artist": "Les Big Byrd",
+    "artist_id": "3g2slv6elrXxGnXqy7Q2ap",
+    "album": "Kattguld - The PNKSLM Singles Volume 1 (2014-2018)",
+    "id": "3RkWdQNyUxN3OSFDJUqXub",
+    "year": "2025",
+    "key": "3g2slv6elrXxGnXqy7Q2ap|kattguld - the pnkslm singles volume 1 (2014-2018)",
+    "source": "known",
+    "artist_weight": 48.2,
+    "hits": 1,
+    "new": false,
+    "known_tracks": 0,
+    "from": [],
+    "score": 16.9,
+    "rank": 9
   },
   {
     "artist": "Chicane",
@@ -187,89 +167,29 @@
     "year": "2016",
     "key": "5GxyeQagayzZOg4UwffQlD|twenty",
     "source": "known",
-    "artist_weight": 34.5,
+    "artist_weight": 37,
     "hits": 2,
     "new": false,
     "known_tracks": 0,
     "from": [],
-    "score": 15.5,
-    "rank": 11
+    "score": 16.7,
+    "rank": 10
   },
   {
-    "artist": "Broken Social Scene",
-    "artist_id": "7lOJ7WXyopaxri0dbOiZkd",
-    "album": "You Forgot It In People",
-    "id": "6nL0U84JsEJ0cRsGCnsDnJ",
-    "year": "2003",
-    "key": "7lOJ7WXyopaxri0dbOiZkd|you forgot it in people",
-    "source": "new",
-    "artist_weight": 13.9,
-    "hits": 8,
-    "new": false,
-    "known_tracks": 0,
-    "from": [
-      "Neutral Milk Hotel",
-      "Spiritualized",
-      "The Flaming Lips"
-    ],
-    "score": 14.6,
-    "rank": 12
-  },
-  {
-    "artist": "Neutral Milk Hotel",
-    "artist_id": "2ooIqOf4X2uz4mMptXCtie",
-    "album": "On Avery Island",
-    "id": "1r4wYf0rQKB2sVdHkNPBnI",
-    "year": "1996",
-    "key": "2ooIqOf4X2uz4mMptXCtie|on avery island",
+    "artist": "Khan",
+    "artist_id": "58HjcrZgkKUaldPPK7BuDX",
+    "album": "Creatures",
+    "id": "28qugPX0f8bKESOgEscAPt",
+    "year": "2023",
+    "key": "58HjcrZgkKUaldPPK7BuDX|creatures",
     "source": "known",
-    "artist_weight": 38.9,
-    "hits": 1,
+    "artist_weight": 22.9,
+    "hits": 4,
     "new": false,
-    "known_tracks": 0,
+    "known_tracks": 4,
     "from": [],
-    "score": 13.6,
-    "rank": 13
-  },
-  {
-    "artist": "The Velvet Underground",
-    "artist_id": "1nJvji2KIlWSseXRSlNYsC",
-    "album": "The Velvet Underground & Nico 45th Anniversary",
-    "id": "4xwx0x7k6c5VuThz5qVqmV",
-    "year": "1967",
-    "key": "1nJvji2KIlWSseXRSlNYsC|the velvet underground & nico 45th anniversary",
-    "source": "new",
-    "artist_weight": 17.9,
-    "hits": 5,
-    "new": false,
-    "known_tracks": 0,
-    "from": [
-      "Neutral Milk Hotel",
-      "Joy Division",
-      "Sonic Youth"
-    ],
-    "score": 13.4,
-    "rank": 14
-  },
-  {
-    "artist": "David Bowie",
-    "artist_id": "0oSGxfWSnnOXhD2fKuz2Gy",
-    "album": "Hunky Dory (2015 Remaster)",
-    "id": "6fQElzBNTiEMGdIeY0hy5l",
-    "year": "1971",
-    "key": "0oSGxfWSnnOXhD2fKuz2Gy|hunky dory",
-    "source": "new",
-    "artist_weight": 28.3,
-    "hits": 2,
-    "new": false,
-    "known_tracks": 0,
-    "from": [
-      "The Beach Boys",
-      "Pink Floyd",
-      "New Order"
-    ],
-    "score": 12.8,
-    "rank": 15
+    "score": 14.9,
+    "rank": 11
   },
   {
     "artist": "Mr. Airplane Man",
@@ -279,33 +199,29 @@
     "year": "2013",
     "key": "6rDUd9tXAjOceaW2oc9ISP|mr. airplane man",
     "source": "known",
-    "artist_weight": 17,
+    "artist_weight": 17.9,
     "hits": 5,
     "new": false,
     "known_tracks": 0,
     "from": [],
-    "score": 12.8,
-    "rank": 16
+    "score": 13.4,
+    "rank": 12
   },
   {
-    "artist": "The Spyrals",
-    "artist_id": "1jCVSnyE6YOGqiKJXVRj6q",
-    "album": "The Spyrals",
-    "id": "03fO4womIgJcznyFq0Qba0",
-    "year": "2012",
-    "key": "1jCVSnyE6YOGqiKJXVRj6q|the spyrals",
-    "source": "new",
-    "artist_weight": 15.5,
-    "hits": 5,
+    "artist": "All Them Witches",
+    "artist_id": "29Wmfm1CojrjQ3aQP0FI65",
+    "album": "Lightning At The Door",
+    "id": "0cnaB1TFkjeoV5MGY5DctG",
+    "year": "2016",
+    "key": "29Wmfm1CojrjQ3aQP0FI65|lightning at the door",
+    "source": "known",
+    "artist_weight": 22.3,
+    "hits": 3,
     "new": false,
     "known_tracks": 1,
-    "from": [
-      "Mr. Airplane Man",
-      "Magic Shoppe",
-      "Night Beats"
-    ],
-    "score": 11.6,
-    "rank": 17
+    "from": [],
+    "score": 12.3,
+    "rank": 13
   },
   {
     "artist": "Papa M",
@@ -321,7 +237,7 @@
     "known_tracks": 2,
     "from": [],
     "score": 11.3,
-    "rank": 18
+    "rank": 14
   },
   {
     "artist": "Carcass",
@@ -337,22 +253,94 @@
     "known_tracks": 1,
     "from": [],
     "score": 11.2,
+    "rank": 15
+  },
+  {
+    "artist": "Sasquatch",
+    "artist_id": "5w4idkfqBv56aZsoXgKjQg",
+    "album": "Maneuvers",
+    "id": "6sTgaFY1UhfQfbkmn3SaSB",
+    "year": "2017",
+    "key": "5w4idkfqBv56aZsoXgKjQg|maneuvers",
+    "source": "known",
+    "artist_weight": 16.9,
+    "hits": 4,
+    "new": false,
+    "known_tracks": 0,
+    "from": [],
+    "score": 11,
+    "rank": 16
+  },
+  {
+    "artist": "Pink Floyd",
+    "artist_id": "0k17h0D3J5VfsdmQ1iZtE9",
+    "album": "The Dark Side of the Moon",
+    "id": "4LH4d3cOWNNsVw41Gqt2kv",
+    "year": "1973",
+    "key": "0k17h0D3J5VfsdmQ1iZtE9|the dark side of the moon",
+    "source": "known",
+    "artist_weight": 16.7,
+    "hits": 4,
+    "new": false,
+    "known_tracks": 0,
+    "from": [],
+    "score": 10.9,
+    "rank": 17
+  },
+  {
+    "artist": "Broken Social Scene",
+    "artist_id": "7lOJ7WXyopaxri0dbOiZkd",
+    "album": "You Forgot It In People",
+    "id": "6nL0U84JsEJ0cRsGCnsDnJ",
+    "year": "2003",
+    "key": "7lOJ7WXyopaxri0dbOiZkd|you forgot it in people",
+    "source": "new",
+    "artist_weight": 10.2,
+    "hits": 8,
+    "new": false,
+    "known_tracks": 0,
+    "from": [
+      "Neutral Milk Hotel",
+      "Spiritualized",
+      "The Flaming Lips"
+    ],
+    "score": 10.7,
+    "rank": 18
+  },
+  {
+    "artist": "David Bowie",
+    "artist_id": "0oSGxfWSnnOXhD2fKuz2Gy",
+    "album": "Hunky Dory (2015 Remaster)",
+    "id": "6fQElzBNTiEMGdIeY0hy5l",
+    "year": "1971",
+    "key": "0oSGxfWSnnOXhD2fKuz2Gy|hunky dory",
+    "source": "new",
+    "artist_weight": 23.7,
+    "hits": 2,
+    "new": false,
+    "known_tracks": 0,
+    "from": [
+      "The Beach Boys",
+      "Pink Floyd",
+      "New Order"
+    ],
+    "score": 10.6,
     "rank": 19
   },
   {
-    "artist": "Khan",
-    "artist_id": "58HjcrZgkKUaldPPK7BuDX",
-    "album": "Creatures",
-    "id": "28qugPX0f8bKESOgEscAPt",
-    "year": "2023",
-    "key": "58HjcrZgkKUaldPPK7BuDX|creatures",
+    "artist": "Dinosaur Jr.",
+    "artist_id": "267VY6GX5LyU5c9M85ECZQ",
+    "album": "You're Living All Over Me",
+    "id": "3peMqhMZ1HT8N4lvSS3GPu",
+    "year": "1987",
+    "key": "267VY6GX5LyU5c9M85ECZQ|you're living all over me",
     "source": "known",
-    "artist_weight": 17.1,
+    "artist_weight": 16.3,
     "hits": 4,
     "new": false,
-    "known_tracks": 4,
+    "known_tracks": 0,
     "from": [],
-    "score": 11.1,
+    "score": 10.6,
     "rank": 20
   }
 ]

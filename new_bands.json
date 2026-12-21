@@ -1,75 +1,63 @@
 [
  {
-  "name": "Neutral Milk Hotel",
-  "recent": 1.0,
-  "score": 38.9,
-  "rank": 3
- },
- {
   "name": "The Brian Jonestown Massacre",
   "recent": 0.98,
-  "score": 10.9,
-  "rank": 58
+  "score": 11.8,
+  "rank": 40
  },
  {
   "name": "Cari Cari",
-  "recent": 0.94,
-  "score": 24.1,
-  "rank": 7
+  "recent": 0.96,
+  "score": 26,
+  "rank": 6
  },
  {
   "name": "SLIFT",
-  "recent": 0.92,
-  "score": 23.6,
+  "recent": 0.94,
+  "score": 23.8,
   "rank": 8
+ },
+ {
+  "name": "Mr. Airplane Man",
+  "recent": 0.92,
+  "score": 17.9,
+  "rank": 17
  },
  {
   "name": "Sasquatch",
   "recent": 0.9,
-  "score": 15,
-  "rank": 25
+  "score": 16.9,
+  "rank": 19
  },
  {
-  "name": "Mr. Airplane Man",
-  "recent": 0.88,
-  "score": 17,
-  "rank": 18
+  "name": "Neutral Milk Hotel",
+  "recent": 0.9,
+  "score": 29.7,
+  "rank": 5
  },
  {
   "name": "Nightstalker",
-  "recent": 0.86,
-  "score": 12.5,
-  "rank": 35
- },
- {
-  "name": "Sufjan Stevens",
-  "recent": 0.84,
-  "score": 10.8,
-  "rank": 59
+  "recent": 0.88,
+  "score": 12.7,
+  "rank": 36
  },
  {
   "name": "Magic Shoppe",
-  "recent": 0.82,
-  "score": 12.1,
-  "rank": 37
+  "recent": 0.86,
+  "score": 12.7,
+  "rank": 35
  },
  {
   "name": "Beasts Of Bourbon",
   "recent": 0.82,
   "score": 12.1,
-  "rank": 36
+  "rank": 37
  },
  {
-  "name": "Television",
+  "name": "DOPE LEMON",
   "recent": 0.78,
-  "score": 8.7,
-  "rank": 65
- },
- {
-  "name": "Mount Hush",
-  "recent": 0.76,
-  "score": 11.4,
-  "rank": 42
+  "score": 10.1,
+  "rank": 62
  },
  {
   "name": "Night Beats",
@@ -78,10 +66,16 @@
   "rank": 38
  },
  {
-  "name": "Elliott Smith",
-  "recent": 0.72,
-  "score": 8,
+  "name": "Red Fang",
+  "recent": 0.74,
+  "score": 8.2,
   "rank": 67
+ },
+ {
+  "name": "Mount Hush",
+  "recent": 0.72,
+  "score": 9.5,
+  "rank": 64
  },
  {
   "name": "Nils Frahm",
@@ -90,93 +84,69 @@
   "rank": 68
  },
  {
-  "name": "DOPE LEMON",
+  "name": "Grinderman",
   "recent": 0.7,
-  "score": 9.3,
-  "rank": 63
+  "score": 7.8,
+  "rank": 69
  },
  {
-  "name": "Red Fang",
+  "name": "High On Fire",
+  "recent": 0.68,
+  "score": 7.6,
+  "rank": 70
+ },
+ {
+  "name": "The Warlocks",
   "recent": 0.66,
   "score": 7.3,
-  "rank": 71
- },
- {
-  "name": "Grinderman",
-  "recent": 0.64,
-  "score": 7.1,
-  "rank": 74
+  "rank": 72
  },
  {
   "name": "Bon Iver",
   "recent": 0.64,
   "score": 10.1,
-  "rank": 60
+  "rank": 63
  },
  {
-  "name": "The Postal Service",
+  "name": "Ozric Tentacles",
   "recent": 0.62,
   "score": 6.9,
-  "rank": 76
+  "rank": 78
  },
  {
-  "name": "The Warlocks",
+  "name": "Red Desert",
   "recent": 0.6,
   "score": 6.7,
-  "rank": 80
+  "rank": 81
  },
  {
   "name": "Causa Sui",
   "recent": 0.6,
   "score": 9,
-  "rank": 64
+  "rank": 65
  },
  {
-  "name": "Slumberhaze",
+  "name": "Baroness",
   "recent": 0.58,
   "score": 6.4,
-  "rank": 83
- },
- {
-  "name": "Jack Tully & The Seers",
-  "recent": 0.56,
-  "score": 7.7,
-  "rank": 69
- },
- {
-  "name": "Colourbox",
-  "recent": 0.54,
-  "score": 6,
-  "rank": 85
+  "rank": 82
  },
  {
   "name": "The Kings Of Frog Island",
   "recent": 0.54,
   "score": 6,
-  "rank": 86
- },
- {
-  "name": "ONLY THE SEA SLUGS",
-  "recent": 0.52,
-  "score": 5.8,
-  "rank": 90
- },
- {
-  "name": "Above & Beyond",
-  "recent": 0.52,
-  "score": 5.8,
-  "rank": 89
- },
- {
-  "name": "Midlake",
-  "recent": 0.5,
-  "score": 6.5,
-  "rank": 82
+  "rank": 85
  },
  {
   "name": "Billy F Gibbons",
+  "recent": 0.52,
+  "score": 10.3,
+  "rank": 61
+ },
+ {
+  "name": "Van She",
   "recent": 0.5,
-  "score": 10,
-  "rank": 62
+  "score": 5.6,
+  "rank": 88
  }
 ]

@@ -1760,6 +1760,7 @@
 2x  pHader
 2x  Pharrell Williams
 2x  Phil France
+2x  Philip Sayce
 2x  Philip Selway
 2x  Philippa Nihill
 2x  Piano Interrupted
@@ -2019,6 +2020,7 @@
 2x  The Toxic Avenger
 2x  The Twilight Singers
 2x  The Umlauts
+2x  The Velvet Underground
 2x  The Virginmarys
 2x  The Waterboys
 2x  The Wave Pictures
@@ -4105,6 +4107,7 @@
 1x  Nick Nicely
 1x  Nicklas Sørensen
 1x  Nicky Elisabeth
+1x  Nico
 1x  Nico Muhly
 1x  Nicolai Dunger
 1x  Nicolas Jaar
@@ -4286,7 +4289,6 @@
 1x  PHILDEL
 1x  Philharmonia Orchestra
 1x  Philip Robinson
-1x  Philip Sayce
 1x  Philip Sheppard
 1x  Phillip Boa And The Voodooclub
 1x  Phobophobes
@@ -5099,7 +5101,6 @@
 1x  The Undertones
 1x  The Units
 1x  The Velvelettes
-1x  The Velvet Underground
 1x  The Vintage Caravan
 1x  The Void Pacific Choir
 1x  The Walker Brothers

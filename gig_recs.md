@@ -1,26 +1,30 @@
-# Gigs — 2026-12-14
+# Gigs — 2026-12-21
 
 ## New announcements
 
 | Date | Score | Line-up | Venue | Why |
 | --- | --- | --- | --- | --- |
+| 2027-03-09 17:00 | 4.5 | Angine de Poitrine (CAN) | Enmore Theatre | Angine de Poitrine (CAN): favourite #97 |
+| 2027-03-28 18:30 | 4.5 | Cam Cole (USA) | Factory Floor @ Factory Theatre | Cam Cole (USA): favourite #98 |
+| 2027-09-18 19:00 | 16.3 | Dinosaur Jr. (USA) | Enmore Theatre | Dinosaur Jr. (USA): favourite #22 |
 
 ## Coming up
 
 | Date | Score | Line-up | Venue | Why |
 | --- | --- | --- | --- | --- |
-| 2027-01-21 19:30 | 15.7 | Dinosaur Jr. (USA) | Hordern Pavilion | Dinosaur Jr. (USA): favourite #21 |
 
 ## Further out
 
 | Date | Score | Line-up | Venue | Why |
 | --- | --- | --- | --- | --- |
-| 2027-04-01 19:00 | 23.6 | Russian Circles (USA) / Slift (FRA) / Squat Club | Metro Theatre | Slift (FRA): favourite #8 |
-| 2027-04-07 19:30 | 16.1 | Billy Idol (UK) | Hordern Pavilion | Billy Idol (UK): like Pink Floyd, New Order, The Clash |
-| 2027-05-14 19:00 | 18.4 | Elder (USA) / Khan | Manning Bar | Elder (USA): favourite #107; Khan: favourite #17 |
-| 2027-08-30 19:30 | 20.3 | Carcass (UK) / Brujeria (USA) | Liberty Hall | Carcass (UK): favourite #10 |
-| 2027-09-11 20:00 | 20.3 | Carcass / Brujeria | Liberty Hall | Carcass: favourite #10 |
+| 2027-03-09 17:00 | 4.5 | Angine de Poitrine (CAN) | Enmore Theatre | Angine de Poitrine (CAN): favourite #97 |
+| 2027-03-28 18:30 | 4.5 | Cam Cole (USA) | Factory Floor @ Factory Theatre | Cam Cole (USA): favourite #98 |
+| 2027-04-01 19:00 | 32.7 | Russian Circles (USA) / Slift (FRA) / Squat Club | Metro Theatre | Russian Circles (USA): like King Buffalo, SLIFT, Tides From Nebula; Slift (FRA): favourite #8 |
+| 2027-05-14 19:00 | 24.2 | Elder (USA) / Khan | Manning Bar | Elder (USA): favourite #103; Khan: favourite #9 |
+| 2027-08-30 19:30 | 21.0 | Carcass (UK) / Brujeria (USA) | Liberty Hall | Carcass (UK): favourite #12; Brujeria (USA): like Carcass (guess) |
+| 2027-09-11 20:00 | 21.0 | Carcass / Brujeria | Liberty Hall | Carcass: favourite #12; Brujeria: like Carcass (guess) |
+| 2027-09-18 19:00 | 16.3 | Dinosaur Jr. (USA) | Enmore Theatre | Dinosaur Jr. (USA): favourite #22 |
 
-## No data (275)
+## No data (84)
 
 Acts Spotify cannot place yet. Listed on the page; not repeated here.

@@ -20,6 +20,19 @@ report_result() {
 }
 trap report_result EXIT
 
+# RunAtLoad fires this on every login/wake, not just the Monday slot, so skip
+# unless the last successful run is overdue - the calendar trigger is always
+# at least 7 days past the last one and so is never blocked by this.
+last_run_epoch="$(git log -1 --grep='^Refresh exports' --format=%ct 2>/dev/null || true)"
+if [ -n "$last_run_epoch" ]; then
+  days_since=$(( ( $(date +%s) - last_run_epoch ) / 86400 ))
+  if [ "$days_since" -lt 6 ]; then
+    echo "=== refresh $(date '+%F %T') - skipped, last run $days_since day(s) ago ==="
+    trap - EXIT
+    exit 0
+  fi
+fi
+
 echo "=== refresh $(date '+%F %T') ==="
 notify "Starting..."
 
