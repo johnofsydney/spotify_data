@@ -167,7 +167,7 @@ h2:first-of-type { margin-top: 36px; }
 .rowhead button:hover, .rowhead button:focus-visible { color: var(--fg); }
 .rowhead button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 .rowhead .arrow { display: inline-block; width: 0.9em; color: var(--accent); }
-.venuerow { grid-template-columns: 70px 1fr auto; }
+.venuerow { grid-template-columns: 88px 1fr auto; }
 .venuerow .rank { font-size: 13px; white-space: nowrap; }
 .row {
   display: grid; grid-template-columns: 34px 1fr auto; gap: 12px;
