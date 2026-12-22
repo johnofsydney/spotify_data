@@ -44,10 +44,16 @@ python3 bin/top_artists.py
 ./bin/alltime_artists.sh
 ./bin/yearly_artists.sh
 # Wrapped season: nudge towards the deep-dives playlist rather than building
-# it here, since picking which artists make it is an interactive confirm.
-this_wrap="$root/cache/yearly/$(date +%Y).json"
-[ -f "$this_wrap" ] && [ "$(date +%m)" -ge 11 ] && \
-  echo "note: $(date +%Y) wrap is in - run ./bin/wrapped_playlist.sh to build this year's deep-dives playlist"
+# it here, since picking which artists make it is an interactive confirm. A
+# real notification, not just a log line, and repeated every run - once a
+# year is easy to let slip - until wrapped_playlist.sh's own marker shows it
+# has actually been built.
+this_year="$(date +%Y)"
+if [ -f "$root/cache/yearly/$this_year.json" ] && [ "$(date +%m)" -ge 11 ] \
+    && [ ! -f "$root/history/wrapped_$this_year.done" ]; then
+  echo "note: $this_year wrap is in - run ./bin/wrapped_playlist.sh to build this year's deep-dives playlist"
+  notify "$this_year wrap is in - run wrapped_playlist.sh for this year's deep-dives playlist"
+fi
 ./bin/playlist_artists.sh
 ./bin/club_contributors.py
 # Network, but only hits MusicBrainz for names not already cached, and skips

@@ -1,13 +1,14 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-# Once a year, when "Your Top Songs <year>" drops: a playlist of the artists
-# that wrap shows as a debut (no earlier wrap), a few tracks each, spread
+# Once a year, when "Your Top Songs <year>" drops: a playlist of this year's
+# new_bands.json deep dives, confirmed by hand, a few tracks each, spread
 # across whichever albums of theirs I actually played. Interactive - run by
-# hand, not from refresh.sh, since it asks which artists to keep.
+# hand, not from refresh.sh, since every artist needs a yes/no.
 #
-# bin/wrapped_discoveries.py does the selection and the confirmation prompt;
-# this script only talks to Spotify.
+# bin/wrapped_discoveries.py does the selection and the confirmation prompts;
+# this script only talks to Spotify and marks the year done so refresh.sh
+# stops nudging about it.
 
 root="$(cd "$(dirname "$0")/.." && pwd)"
 
@@ -30,3 +31,6 @@ tracks=$(python3 "$root/bin/wrapped_discoveries.py")
 public=0
 [ "${WRAPPED_PLAYLIST_PUBLIC:-0}" = "1" ] && public=1
 sync_playlist "$name" "$description" "$public" <<< "$tracks"
+
+mkdir -p "$root/history"
+touch "$root/history/wrapped_$year.done"
